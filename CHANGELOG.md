@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-29 Giving guide social images
+
+Why: social set for the December giving guide (Facebook, Instagram, Google Business, LinkedIn).
+- `assets/img/social/give-back-dec-2026/`: 4:5 feed card (`-feed-v4.jpg`) and 9:16 story card (`-reel-v3.jpg`), Christmas version of the blog card's volunteer scene. Handle at top centre per `SOPs/blog-thumbnail-sop.md` (DEC-20261129-01: never move an element to fix readability; fix the plate).
+
 ## 2026-11-28 Huronia Transition Homes wishlist on the giving guide
 
 Why: Jonathan Wallace asked to add the Huronia Transition Homes (Rosewood) Amazon wishlist.

@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-30: Private page for 5 Meadowbrook Boulevard, Tiny
+
+Why: Jonathan Wallace approved the page for Faranak Norouzian.
+- Added /eval/5-meadowbrook-blvd from the supplied folder, unchanged. Opinion is $1,050,000 to $1,150,000, November 30, 2026. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-11-30: Listing pages vs REALTOR.ca sync
 
 Why: Monday listing check against REALTOR.ca.

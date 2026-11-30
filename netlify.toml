@@ -1755,3 +1755,24 @@
   to = "/"
   status = 302
   force = true
+
+# Private client evaluation (5 Meadowbrook Blvd, Tiny).
+# Do not add this URL to the nav, sitemap.xml, or llms.txt. The page is noindex.
+# force is on because eval/5-meadowbrook-blvd/ is a real directory (the PDFs live there).
+[[redirects]]
+  from = "/eval/5-meadowbrook-blvd"
+  to = "/eval/5-meadowbrook-blvd/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/5-meadowbrook-blvd/"
+  to = "/eval/5-meadowbrook-blvd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/5-meadowbrook-blvd/index.html"
+  to = "/eval/5-meadowbrook-blvd"
+  status = 301
+  force = true

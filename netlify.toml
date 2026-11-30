@@ -273,23 +273,6 @@
   force = true
 
 [[redirects]]
-  from = "/listings/47-georgias-walk-tay"
-  to = "/listings/47-georgias-walk-tay.html"
-  status = 200
-
-[[redirects]]
-  from = "/listings/47-georgias-walk-tay/"
-  to = "/listings/47-georgias-walk-tay"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/listings/47-georgias-walk-tay.html"
-  to = "/listings/47-georgias-walk-tay"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/listings/421-midland-avenue-midland"
   to = "/listings/421-midland-avenue-midland.html"
   status = 200
@@ -1754,3 +1737,21 @@
   status = 301
   force = true
 
+# 47 Georgias Walk disabled 2026-11-30 (no longer on REALTOR.ca). Reversible: remove these and restore the 200 rewrite plus 301s for this slug.
+[[redirects]]
+  from = "/listings/47-georgias-walk-tay"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/listings/47-georgias-walk-tay/"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/listings/47-georgias-walk-tay.html"
+  to = "/"
+  status = 302
+  force = true

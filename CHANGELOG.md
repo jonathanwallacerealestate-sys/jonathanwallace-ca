@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-30: Faris Team listings add two and drop seven
+
+Why: daily Faris Team listings sync with REALTOR.ca.
+- Added 1780 Methodist Point Road, Tiny. Price $2,050,000, 1 + 2 bedrooms, 4 bathrooms, House, MLS S14203834, REALTOR.ca ID 30538168.
+- Added 46 Fourth Street, Midland. Price $499,900, 3 + 1 bedrooms, 3 bathrooms, House, MLS S14183502, REALTOR.ca ID 30516109. Town labels match the existing Tiny and Midland cards. Bedroom counts use the same "n + n" spacing as the other cards.
+- Removed seven listings confirmed gone from REALTOR.ca by MLS and address search: 107 Stillwater Crescent, Blue Mountains, MLS X14114262 (the file stored the Blue Mountains X prefix; REALTOR.ca ID 30441165); Block C Part 1 Tiny Beaches Road N, Tiny, MLS S14095142 (30420014); 47 Georgias Walk, Tay (Victoria Harbour), MLS S13839488 (30340107); 44 Jeffery Street, Penetanguishene, MLS S13818770 (30316798); 365 Robins Point Road, Tay (Victoria Harbour), MLS S13719356 (30205528); 6 Midves Court, Springwater (Midhurst), MLS S13673582 (30153822); 3870 Darling Island Road, Severn (Port Severn), MLS S13610356 (30084351).
+- Faris Team cards on /listings/ go from 61 to 56. The file updated date is 2026-11-30. Both 301 Concession 4 Road E cards stay (MLS S14175336 Retail and MLS S14170994 Agriculture). No other prices changed. Jonathan Wallace's own featured listings are unchanged.
+
 ## 2026-11-29 Giving guide social images
 
 Why: social set for the December giving guide (Facebook, Instagram, Google Business, LinkedIn).

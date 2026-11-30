@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-30: Listing pages vs REALTOR.ca sync
+
+Why: Monday listing check against REALTOR.ca.
+- 20 Rue Eric, Tiny: MLS number S13851424 to S14212288 (relist, price unchanged at $895,000). Updated the page, listing data files and llms.txt.
+- 47 Georgias Walk, Tay (MLS S13839488): no longer on REALTOR.ca by MLS and address search, so the page now 302 redirects to the homepage. The HTML file is kept. Reversible: remove the three 302 rules in netlify.toml and restore the 200 rewrite plus 301s.
+- 775 Ontario Street, Midland is live again on REALTOR.ca as S14147868 at $599,900 under another Faris Team agent. Page stays disabled; no change made.
+
 ## 2026-11-30: Faris Team listings add two and drop seven
 
 Why: daily Faris Team listings sync with REALTOR.ca.

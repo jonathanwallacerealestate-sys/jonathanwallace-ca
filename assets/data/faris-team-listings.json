@@ -1,10 +1,32 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-11-30",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (61 after skipping Jonathan's own).",
+  "note": "Full Faris Team set on /listings/ (56 after skipping Jonathan's own).",
   "listings": [
+    {
+      "address": "1780 Methodist Point Road",
+      "town": "Tiny",
+      "price": 2050000,
+      "beds": "1 + 2",
+      "baths": "4",
+      "type": "House",
+      "mls": "S14203834",
+      "url": "https://www.realtor.ca/real-estate/30538168/1780-methodist-point-road-tiny-rural-tiny",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639312111590970000/reb82/highres/4/s14203834_1.jpg"
+    },
+    {
+      "address": "46 Fourth Street",
+      "town": "Midland",
+      "price": 499900,
+      "beds": "3 + 1",
+      "baths": "3",
+      "type": "House",
+      "mls": "S14183502",
+      "url": "https://www.realtor.ca/real-estate/30516109/46-fourth-street-midland",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639304234905500000/reb82/highres/2/s14183502_1.jpg"
+    },
     {
       "address": "301 Concession 4 Road E",
       "town": "Tiny",
@@ -182,17 +204,6 @@
       "imageUrl": "https://cdn.realtor.ca/listings/TS639287120810370000/reb82/highres/4/s14121734_1.jpg"
     },
     {
-      "address": "107 Stillwater Crescent",
-      "town": "Blue Mountains",
-      "price": 1289999,
-      "beds": "2 + 2",
-      "baths": "3",
-      "type": "House",
-      "mls": "X14114262",
-      "url": "https://www.realtor.ca/real-estate/30441165/107-stillwater-crescent-blue-mountains",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639284439780370000/reb82/highres/2/x14114262_1.jpg"
-    },
-    {
       "address": "45 Marina Village Drive",
       "town": "Georgian Bay (Baxter)",
       "price": 425000,
@@ -224,17 +235,6 @@
       "mls": "X14102150",
       "url": "https://www.realtor.ca/real-estate/30427612/301-10-bay-street-e-blue-mountains",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639281796177430000/reb82/highres/0/x14102150_1.jpg"
-    },
-    {
-      "address": "Block C Part 1 Tiny Beaches Road N",
-      "town": "Tiny",
-      "price": 154900,
-      "beds": "",
-      "baths": "",
-      "type": "Vacant land",
-      "mls": "S14095142",
-      "url": "https://www.realtor.ca/real-estate/30420014/block-c-part-1-tiny-beaches-road-n-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639280244707070000/reb82/highres/2/s14095142_1.jpg"
     },
     {
       "address": "51 Beck Boulevard",
@@ -380,17 +380,6 @@
       "imageUrl": "https://cdn.realtor.ca/listings/TS639263793052630000/reb82/highres/0/s13844980_1.jpg"
     },
     {
-      "address": "47 Georgias Walk",
-      "town": "Tay (Victoria Harbour)",
-      "price": 669900,
-      "beds": "2 + 2",
-      "baths": "2",
-      "type": "House",
-      "mls": "S13839488",
-      "url": "https://www.realtor.ca/real-estate/30340107/47-georgias-walk-tay-victoria-harbour",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639262820307330000/reb82/highres/8/s13839488_1.jpg"
-    },
-    {
       "address": "19 Bourgeois Beach Road",
       "town": "Tay (Victoria Harbour)",
       "price": 175000,
@@ -422,17 +411,6 @@
       "mls": "S13827442",
       "url": "https://www.realtor.ca/real-estate/30326904/lt-4-glenn-howard-court-tiny-rural-tiny",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639259270847830000/reb82/highres/2/s13827442_1.jpg"
-    },
-    {
-      "address": "44 Jeffery Street",
-      "town": "Penetanguishene",
-      "price": 699900,
-      "beds": "2 + 2",
-      "baths": "2",
-      "type": "House",
-      "mls": "S13818770",
-      "url": "https://www.realtor.ca/real-estate/30316798/44-jeffery-street-penetanguishene",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639257615858070000/reb82/highres/0/s13818770_1.jpg"
     },
     {
       "address": "1697 Champlain Road",
@@ -611,17 +589,6 @@
       "imageUrl": "https://cdn.realtor.ca/listings/TS639239526146700000/reb82/highres/6/n13737126_1.jpg"
     },
     {
-      "address": "365 Robins Point Road",
-      "town": "Tay (Victoria Harbour)",
-      "price": 469900,
-      "beds": "3",
-      "baths": "1",
-      "type": "House",
-      "mls": "S13719356",
-      "url": "https://www.realtor.ca/real-estate/30205528/365-robins-point-road-tay-victoria-harbour",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639234413901600000/reb82/highres/6/s13719356_1.jpg"
-    },
-    {
       "address": "Ph7 - 111 Worsley Street",
       "town": "Barrie (City Centre)",
       "price": 395000,
@@ -631,28 +598,6 @@
       "mls": "S13712928",
       "url": "https://www.realtor.ca/real-estate/30198174/ph7-111-worsley-street-barrie-city-centre",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639233334293670000/reb82/highres/8/s13712928_1.jpg"
-    },
-    {
-      "address": "6 Midves Court",
-      "town": "Springwater (Midhurst)",
-      "price": 3150000,
-      "beds": "4 + 1",
-      "baths": "6",
-      "type": "House",
-      "mls": "S13673582",
-      "url": "https://www.realtor.ca/real-estate/30153822/6-midves-court-springwater-midhurst",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639222410347200000/reb82/highres/2/s13673582_1.jpg"
-    },
-    {
-      "address": "3870 Darling Island Road",
-      "town": "Severn (Port Severn)",
-      "price": 1799900,
-      "beds": "3",
-      "baths": "3",
-      "type": "House",
-      "mls": "S13610356",
-      "url": "https://www.realtor.ca/real-estate/30084351/3870-darling-island-road-severn-port-severn",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639216255636070000/reb82/highres/6/s13610356_1.jpg"
     },
     {
       "address": "Pcl 88-1 Sec M21; Lt 88 Pl M21 Tiny",

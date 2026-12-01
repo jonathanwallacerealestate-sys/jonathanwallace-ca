@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-30: Private page for 254 Macartney Street, Midland
+
+Why: Jonathan Wallace approved the page for Gregory and Bernice Gemmell.
+- Added /eval/254-macartney-st from the supplied folder, unchanged. Opinion is $525,000 to $600,000, November 30, 2026. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-11-30: Private page for 5 Meadowbrook Boulevard, Tiny
 
 Why: Jonathan Wallace approved the page for Faranak Norouzian.

@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-11-30: Private page for Lot 18 Lakeland Drive, Tiny (draft, awaiting approval)
+
+Why: Jonathan Wallace asked for a private letter of opinion page for Tanya Treviranus, in the approved private evaluation format, so she can compare 2026 sales of similar-size lots with the lots for sale.
+- Added /eval/lot-18-lakeland-drive: opinion $159,900 to $169,900, suggested list price no higher than $179,900, November 30, 2026. Nine 2026 sales and 41 lots for sale, from REALM, pulled November 30, 2026. No photos. Letter of opinion, comparables and combined PDFs. Noindex header and pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-11-30: Private page for 254 Macartney Street, Midland
 
 Why: Jonathan Wallace approved the page for Gregory and Bernice Gemmell.

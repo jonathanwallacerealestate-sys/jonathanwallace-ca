@@ -281,3 +281,13 @@
   X-Robots-Tag: noindex, nofollow
 /eval/254-macartney-st*
   X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/lot-18-lakeland-drive
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive/
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive/*
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive*
+  X-Robots-Tag: noindex, nofollow

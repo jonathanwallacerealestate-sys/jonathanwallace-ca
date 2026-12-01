@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-01: Faris Team listings add one, relist one, drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca.
+- Added 857 Birchwood Drive, Midland. Price $439,900, 3 + 1 bedrooms, 2 bathrooms, House, MLS S14220492, REALTOR.ca ID 30556643. Bedroom count uses the same "n + n" spacing as the other cards. The highres photo returns HTTP 200.
+- 11 Churchlea Mews, Orillia was relisted. MLS S14129834 to S14220444, price $637,500 to $589,900, REALTOR.ca URL now ID 30556525. Still 3 bedrooms, 3 bathrooms, Townhouse. The previous highres photo still returns HTTP 200. The new listing's photo URL could not be read from REALTOR.ca (the page is blocked here), so the existing image URL is unchanged.
+- Removed 1720 Tay Point Road, Penetanguishene, MLS S13844980 (REALTOR.ca ID 30346096). The REALTOR.ca page 404s as no longer existing, and MLS and address searches are empty.
+- Faris Team cards on /listings/ stay at 56 (one added, one removed). The file updated date is 2026-12-01. No other listings changed.
+- Two Tiny vacant-land cards were left as stored. The office search now shows REALTOR.ca IDs 30557732 (PCL 88-1 SEC M21; LT 88 PL M21 TINY, $179,900) and 30557730 (LT 13 PL 1207 TINY, $219,900). The file still points at IDs 29889825 (MLS S13432212) and 29889828 (MLS S13432270). New MLS numbers were not confirmed, so those cards were not edited.
+
 ## 2026-11-30: Private page for 254 Macartney Street, Midland
 
 Why: Jonathan Wallace approved the page for Gregory and Bernice Gemmell.

@@ -12,6 +12,16 @@ Why: daily Faris Team listings sync with REALTOR.ca.
 - Faris Team cards on /listings/ stay at 56 (one added, one removed). The file updated date is 2026-12-01. No other listings changed.
 - Two Tiny vacant-land cards were left as stored. The office search now shows REALTOR.ca IDs 30557732 (PCL 88-1 SEC M21; LT 88 PL M21 TINY, $179,900) and 30557730 (LT 13 PL 1207 TINY, $219,900). The file still points at IDs 29889825 (MLS S13432212) and 29889828 (MLS S13432270). New MLS numbers were not confirmed, so those cards were not edited.
 
+## 2026-11-30: Lot 18 Lakeland Drive comps widened to 10 km
+
+Why: Jonathan Wallace asked for every vacant lot within 10 km of the lot, any size, sold in 2026 or for sale now.
+- Updated /eval/lot-18-lakeland-drive and the comparables PDFs: 10 sales and 40 lots for sale, from REALM, pulled November 30, 2026. Opinion stays $159,900 to $169,900, suggested list price no higher than $179,900. No listing photos on file; cards use the text fallback. Noindex header and pretty-URL redirects unchanged. Jonathan Wallace approved the page as is.
+
+## 2026-11-30: Private page for Lot 18 Lakeland Drive, Tiny
+
+Why: Jonathan Wallace asked for a private letter of opinion page for Tanya Treviranus, in the approved private evaluation format, so she can compare 2026 sales of similar-size lots with the lots for sale.
+- Added /eval/lot-18-lakeland-drive: opinion $159,900 to $169,900, suggested list price no higher than $179,900, November 30, 2026. Nine 2026 sales and 41 lots for sale, from REALM, pulled November 30, 2026. No photos. Letter of opinion, comparables and combined PDFs. Noindex header and pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-11-30: Private page for 254 Macartney Street, Midland
 
 Why: Jonathan Wallace approved the page for Gregory and Bernice Gemmell.

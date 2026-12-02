@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-01: Weekly market update, November 23 to 29, 2026
+
+Why: weekly Simcoe County market update from the brokerage's weekly stats.
+- Added /blog-market-update-nov-23-29-2026.html ("Midland Real Estate: Fewest New Listings of 2026 as a December Rate Hike Looms"), with card image assets/img/market-nov-23-29-2026-card.jpg (Artlist render styled after Jonathan Wallace's photo).
+- blog.html: new post in the LATEST MARKET UPDATE slot; Nov 16 to 22 moved to the top of MARKET UPDATES ARCHIVE; Blog ItemList JSON-LD rebuilt from the visible card order.
+- Homepage cards synced with scripts/sync_home_slots.py. sitemap.xml, llms.txt and the /market-update-latest redirects point to the new post.
+
 ## 2026-12-01: Faris Team listings add one, relist one, drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca.

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (56 after skipping Jonathan's own).",
+  "note": "Full Faris Team set on /listings/ (55 after skipping Jonathan's own).",
   "listings": [
     {
       "address": "857 Birchwood Drive",
@@ -232,9 +232,9 @@
       "beds": "2",
       "baths": "2",
       "type": "House",
-      "mls": "S14108136",
-      "url": "https://www.realtor.ca/real-estate/30434323/1490-champlain-road-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639282800745100000/reb82/highres/6/s14108136_1.jpg"
+      "mls": "S14195958",
+      "url": "https://www.realtor.ca/real-estate/30529781/1490-champlain-road-tiny-rural-tiny",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639306955905900000/reb82/highres/8/s14195958_1.jpg"
     },
     {
       "address": "301 - 10 Bay Street E",
@@ -523,17 +523,6 @@
       "imageUrl": "https://cdn.realtor.ca/listings/TS639247175000600000/reb82/highres/0/s13770830_1.jpg"
     },
     {
-      "address": "2104 Newton Street",
-      "town": "Tay",
-      "price": 899000,
-      "beds": "3",
-      "baths": "3",
-      "type": "House",
-      "mls": "S13767534",
-      "url": "https://www.realtor.ca/real-estate/30260520/2104-newton-street-tay-rural-tay",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639246474619530000/reb82/highres/4/s13767534_1.jpg"
-    },
-    {
       "address": "77 Stans Circle",
       "town": "Midland",
       "price": 105900,
@@ -595,9 +584,9 @@
       "beds": "1 + 1",
       "baths": "1",
       "type": "Condo / apartment",
-      "mls": "S13712928",
-      "url": "https://www.realtor.ca/real-estate/30198174/ph7-111-worsley-street-barrie-city-centre",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639233334293670000/reb82/highres/8/s13712928_1.jpg"
+      "mls": "S14209520",
+      "url": "https://www.realtor.ca/real-estate/30544736/ph7-111-worsley-street-barrie-city-centre",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639311996121870000/reb82/highres/0/s14209520_1.jpg"
     },
     {
       "address": "Pcl 88-1 Sec M21; Lt 88 Pl M21 Tiny",
@@ -606,9 +595,9 @@
       "beds": "",
       "baths": "",
       "type": "Vacant land",
-      "mls": "S13432212",
-      "url": "https://www.realtor.ca/real-estate/29889825/pcl-88-1-sec-m21-lt-88-pl-m21-tiny-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639167802568130000/reb82/highres/2/s13432212_1.jpg"
+      "mls": "S14221566",
+      "url": "https://www.realtor.ca/real-estate/30557732/pcl-88-1-sec-m21-lt-88-pl-m21-tiny-tiny-rural-tiny",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639316459838030000/reb82/highres/6/s14221566_1.jpg"
     },
     {
       "address": "Lt 13 Pl 1207 Tiny",
@@ -617,9 +606,9 @@
       "beds": "",
       "baths": "",
       "type": "Vacant land",
-      "mls": "S13432270",
-      "url": "https://www.realtor.ca/real-estate/29889828/lt-13-pl-1207-tiny-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639251570406870000/reb82/highres/0/s13432270_1.jpg"
+      "mls": "S14221554",
+      "url": "https://www.realtor.ca/real-estate/30557730/lt-13-pl-1207-tiny-tiny-rural-tiny",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639316459835930000/reb82/highres/4/s14221554_1.jpg"
     }
   ]
 }

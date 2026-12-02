@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-02: Faris Team listings relist four, drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca. Four listings were relisted under new MLS numbers at the same price. 2104 Newton Street, Tay is gone.
+- Pcl 88-1 Sec M21; Lt 88 Pl M21 Tiny ($179,900, vacant land): MLS S13432212 to S14221566, REALTOR.ca URL now ID 30557732. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- Lt 13 Pl 1207 Tiny ($219,900, vacant land): MLS S13432270 to S14221554, REALTOR.ca URL now ID 30557730. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200. This closes the December 1 note that left these two Tiny lots on the old MLS numbers because the new numbers were not confirmed.
+- Ph7 - 111 Worsley Street, Barrie ($395,000, condo): MLS S13712928 to S14209520, REALTOR.ca URL now ID 30544736. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- 1490 Champlain Road, Tiny ($974,900, house): MLS S14108136 to S14195958, REALTOR.ca URL now ID 30529781. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- Removed 2104 Newton Street, Tay, MLS S13767534 (REALTOR.ca ID 30260520). The REALTOR.ca page 404s as no longer existing, and MLS and address searches are empty.
+- Faris Team cards on /listings/ go from 56 to 55. The file updated date is 2026-12-02, and the file note count is 55. No other listings changed.
+
 ## 2026-12-01: Weekly market update, November 23 to 29, 2026
 
 Why: weekly Simcoe County market update from the brokerage's weekly stats.

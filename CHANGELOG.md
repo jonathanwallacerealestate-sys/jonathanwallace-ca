@@ -3,6 +3,10 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-02: Disable 2104 Newton Street listing page
+
+Why: scheduled listing pages check. REALTOR.ca MLS S13767534 returns "no longer exists" and an address search finds nothing. Page file kept; /listings/2104-newton-street-tay and .html now 302 to the homepage in netlify.toml. Reversible by restoring the 200 rewrite and 301s. No other site links pointed to the page.
+
 ## 2026-12-02: Faris Team listings relist four, drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca. Four listings were relisted under new MLS numbers at the same price. 2104 Newton Street, Tay is gone.

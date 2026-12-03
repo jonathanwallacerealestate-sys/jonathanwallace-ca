@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+
+## 2026-12-03: Own photos and clip on answer pages (AIL-32, draft PR)
+
+Why: AIL-32 asks for Jonathan Wallace's own photos and short video on the top waterfront and area answer pages, so image and voice AI searches can match them.
+- Added six real, unaltered Faris Photography MLS photos (shoreline types, canal frontage, shore path) as WebP at 720 and 1200 px with srcset, width and height, lazy loading, plain alt text and short captions: /blog-buying-waterfront-georgian-bay (rock shelf, sand pocket, canal), /blog-who-owns-the-beach-tiny-township (lawn to rock, shore footpath), /tiny-township-real-estate (sand aerial, rock shelf).
+- /blog-selling-waterfront-tiny-township: embedded the existing Straight Answers waterfront clip (poster, preload none) with a link to its transcript page.
+- No AI-altered images, so no RECO label needed. No addresses in alt text or captions. Dates, lastmod and schema untouched (no content claims changed).
+- Gaps (no footage on file): septic and well setups, road types and winter access, Midland and Penetanguishene village streets.
+
 ## 2026-12-02: Faris Team listings relist four, drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca. Four listings were relisted under new MLS numbers at the same price. 2104 Newton Street, Tay is gone.

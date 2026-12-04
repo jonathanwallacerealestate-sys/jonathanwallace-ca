@@ -3,6 +3,10 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-04: 8 Joliet Crescent listing page disabled
+
+Why: MLS S13792562 ($874,900) is no longer on REALTOR.ca (MLS and address searches empty). Reversible disable: page file kept; /listings/8-joliet-crescent-tiny (slash, .html) now 302 to /.
+
 ## 2026-12-04: Faris Team listings drop two
 
 Why: daily Faris Team listings sync with REALTOR.ca. Two listings are no longer on REALTOR.ca. MLS and address searches are both empty.

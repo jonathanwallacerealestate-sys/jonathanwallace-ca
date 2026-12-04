@@ -344,21 +344,23 @@
   status = 302
   force = true
 
+# 8 Joliet Crescent disabled 2026-12-04 (no longer on REALTOR.ca). Reversible: change these back to the 200 rewrite and 301s to undo.
 [[redirects]]
   from = "/listings/8-joliet-crescent-tiny"
-  to = "/listings/8-joliet-crescent-tiny.html"
-  status = 200
+  to = "/"
+  status = 302
+  force = true
 
 [[redirects]]
   from = "/listings/8-joliet-crescent-tiny/"
-  to = "/listings/8-joliet-crescent-tiny"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/listings/8-joliet-crescent-tiny.html"
-  to = "/listings/8-joliet-crescent-tiny"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]

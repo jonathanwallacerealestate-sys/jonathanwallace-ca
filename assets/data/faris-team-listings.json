@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (55 after skipping Jonathan's own).",
+  "note": "Full Faris Team set on /listings/ (53 after skipping Jonathan's own).",
   "listings": [
     {
       "address": "857 Birchwood Drive",
@@ -457,17 +457,6 @@
       "imageUrl": "https://cdn.realtor.ca/listings/TS639254107999870000/reb82/highres/6/s13805656_1.jpg"
     },
     {
-      "address": "722 Aberdeen Boulevard",
-      "town": "Midland",
-      "price": 315000,
-      "beds": "",
-      "baths": "",
-      "type": "Vacant land",
-      "mls": "S13805682",
-      "url": "https://www.realtor.ca/real-estate/30302716/722-aberdeen-boulevard-midland",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639254108000600000/reb82/highres/2/s13805682_1.jpg"
-    },
-    {
       "address": "1 Bay Moorings Boulevard",
       "town": "Penetanguishene",
       "price": 629900,
@@ -488,17 +477,6 @@
       "mls": "S13799550",
       "url": "https://www.realtor.ca/real-estate/30295682/277-gloucester-street-midland",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639252630756470000/reb82/highres/0/s13799550_1.jpg"
-    },
-    {
-      "address": "8 Joliet Crescent",
-      "town": "Tiny",
-      "price": 874900,
-      "beds": "3",
-      "baths": "2",
-      "type": "House",
-      "mls": "S13792562",
-      "url": "https://www.realtor.ca/real-estate/30288163/8-joliet-crescent-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639251660757900000/reb82/highres/2/s13792562_1.jpg"
     },
     {
       "address": "1520 Rosemount Road",

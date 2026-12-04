@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-04: Faris Team listings drop two
+
+Why: daily Faris Team listings sync with REALTOR.ca. Two listings are no longer on REALTOR.ca. MLS and address searches are both empty.
+- Removed 8 Joliet Crescent, Tiny, MLS S13792562 (REALTOR.ca ID 30288163). MLS and address searches are empty.
+- Removed 722 Aberdeen Boulevard, Midland, MLS S13805682 (REALTOR.ca ID 30302716). MLS and address searches are empty.
+- Faris Team cards on /listings/ go from 55 to 53. The file updated date is 2026-12-04, and the file note count is 53. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+- No hard-coded card count on /listings/ or in assets/js/faris-team-listings.js. The cards render from the JSON.
+
 ## 2026-12-02: Disable 2104 Newton Street listing page
 
 Why: scheduled listing pages check. REALTOR.ca MLS S13767534 returns "no longer exists" and an address search finds nothing. Page file kept; /listings/2104-newton-street-tay and .html now 302 to the homepage in netlify.toml. Reversible by restoring the 200 rewrite and 301s. No other site links pointed to the page.

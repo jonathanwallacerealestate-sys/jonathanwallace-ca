@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-05: Faris Team listings drop one
+
+Why: 1697 Champlain Road, Tiny is no longer on REALTOR.ca. Confirmed 2026-12-05: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.
+- Removed 1697 Champlain Road, Tiny, MLS S13808076 (REALTOR.ca ID 30305231).
+- Faris Team cards on /listings/ go from 53 to 52. The file updated date is 2026-12-05, and the file note count is 52. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+
 ## 2026-12-04: 8 Joliet Crescent listing page disabled
 
 Why: MLS S13792562 ($874,900) is no longer on REALTOR.ca (MLS and address searches empty). Reversible disable: page file kept; /listings/8-joliet-crescent-tiny (slash, .html) now 302 to /.

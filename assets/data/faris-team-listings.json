@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (53 after skipping Jonathan's own).",
+  "note": "Full Faris Team set on /listings/ (52 after skipping Jonathan's own).",
   "listings": [
     {
       "address": "857 Birchwood Drive",
@@ -411,17 +411,6 @@
       "mls": "S13827442",
       "url": "https://www.realtor.ca/real-estate/30326904/lt-4-glenn-howard-court-tiny-rural-tiny",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639259270847830000/reb82/highres/2/s13827442_1.jpg"
-    },
-    {
-      "address": "1697 Champlain Road",
-      "town": "Tiny",
-      "price": 929900,
-      "beds": "3",
-      "baths": "1",
-      "type": "House",
-      "mls": "S13808076",
-      "url": "https://www.realtor.ca/real-estate/30305231/1697-champlain-road-tiny-rural-tiny",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639255818419600000/reb82/highres/6/s13808076_1.jpg"
     },
     {
       "address": "Block C Part 2 Tiny Beaches Road N",

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-06: Faris Team listings drop one
+
+Why: 24 Laurie Crescent, Barrie is no longer on REALTOR.ca. Confirmed 2026-12-06: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.
+- Removed 24 Laurie Crescent, Barrie, MLS S13861836 (REALTOR.ca ID 30364454).
+- Faris Team cards on /listings/ go from 52 to 51. The file updated date is 2026-12-06, and the file note count is 51. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+- No hard-coded card count of 52 on /listings/ or in assets/js/faris-team-listings.js. The cards render from the JSON.
+
 ## 2026-12-05: Faris Team listings drop one
 
 Why: 1697 Champlain Road, Tiny is no longer on REALTOR.ca. Confirmed 2026-12-05: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.

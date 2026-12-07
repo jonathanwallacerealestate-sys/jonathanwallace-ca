@@ -36,16 +36,6 @@ def box(town_id, town):
         '<span class="town-week__lab">{label}</span></li>'.format(**stat)
         for stat in town["stats"]
     )
-    coverage = town.get("coverage") or ""
-    if coverage:
-        coverage = coverage + " "
-    note = (
-        coverage
-        + "The board's report gives the average sale price, not a median. Source: "
-        + '<a href="{href}">{source}</a>.'.format(
-            href=town["sourceHref"], source=town["source"]
-        )
-    )
     return (
         "<!-- TOWN WEEK:{tid} -->\n"
         '<section class="town-week" aria-labelledby="town-week-{tid}">\n'
@@ -55,11 +45,24 @@ def box(town_id, town):
         '    <ul class="town-week__grid">\n'
         "{stats}\n"
         "    </ul>\n"
-        '    <p class="town-week__note">{note}</p>\n'
+        '    <p class="town-week__more"><a href="/market-update-latest">Read this week\'s market update →</a></p>\n'
         "  </div>\n"
         "</section>\n"
         "<!-- /TOWN WEEK -->"
-    ).format(tid=town_id, title=title, asof=town["asOf"], stats=stats, note=note)
+    ).format(tid=town_id, title=title, asof=town["asOf"], stats=stats)
+
+
+def data_note(town):
+    parts = ["Market figures are monthly board data for the period shown."]
+    coverage = (town.get("coverage") or "").strip()
+    if coverage:
+        if not coverage.endswith("."):
+            coverage += "."
+        parts.append(coverage)
+    parts.append("They are averages, not medians.")
+    source = town["source"].strip().rstrip(".")
+    parts.append("Source: " + source + ".")
+    return " ".join(parts)
 
 
 def main():
@@ -72,11 +75,23 @@ def main():
             r"<!-- TOWN WEEK:{tid} -->.*?<!-- /TOWN WEEK -->".format(tid=re.escape(town_id)),
             re.S,
         )
-        html = box(town_id, data["towns"][town_id])
+        town = data["towns"][town_id]
+        html = box(town_id, town)
         if not pattern.search(text):
             missing.append(rel)
             continue
         new = pattern.sub(html, text, count=1)
+        note_pattern = re.compile(
+            r"<!-- TOWN DATA NOTE -->.*?<!-- /TOWN DATA NOTE -->",
+            re.S,
+        )
+        note_html = (
+            "<!-- TOWN DATA NOTE -->\n"
+            "    <p>" + data_note(town) + "</p>\n"
+            "    <!-- /TOWN DATA NOTE -->"
+        )
+        if note_pattern.search(new):
+            new = note_pattern.sub(note_html, new, count=1)
         if new != text:
             open(path, "w", encoding="utf-8").write(new)
             print("updated", rel)

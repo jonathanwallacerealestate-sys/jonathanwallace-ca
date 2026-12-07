@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Blog post from the December 7 Weekly Edge
+
+Why: Jonathan Wallace asked for a blog post from the Weekly Edge report Jeff Barr sent on December 7 (written by Ben Rabidoux, Edge Realty Analytics). Built for AEO: question-style title and H2s, a quotable answer block naming Jonathan Wallace, Faris Team and the five North Simcoe towns, a dated "as of December 7, 2026" stats block, FAQ with FAQPage JSON-LD, BlogPosting, Person, RealEstateAgent and Breadcrumb schema.
+- New post /blog-weekly-edge-rate-hike-outlook-december-2026 with card image assets/img/blog-weekly-edge-rate-hike-outlook-december-2026-card.jpg (generated scene plate with the title set in Playfair Display and Nunito Sans, kicker NORTH SIMCOE, handle watermark at the top; no MLS or brokerage photo).
+- The post summarizes and interprets the report in Jonathan's voice and credits Ben Rabidoux and Edge Realty Analytics by name. It does not reproduce any chart or table. The report's terms allow subscribers to share up to two charts and bar other reproduction, so keep it that way. Every number on the page is from the report. Local Simcoe numbers stay on the weekly market update.
+- Added to blog.html (first card after the latest market update, ItemList now 88 items), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
 ## 2026-12-07: Top 10% of Faris Team Agents
 
 Why: Jonathan asked to add one more Faris Team award beside the three already listed, and to show the awards as a badge row that can hold an image later.

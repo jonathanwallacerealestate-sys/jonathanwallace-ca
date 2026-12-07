@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Town page stats layout
+
+Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.
+- Midland, Penetanguishene, Tiny Township, Tay Township, and Wasaga Beach: removed the Book a home evaluation bar and the September 14 to 20 county strip. The header Price My Home button stays.
+- Under the three stat cards, a small text link points at /market-update-latest (the week of November 23 to 29, 2026). The As of October 2026 date stays.
+- The note that Midland and Penetanguishene are reported together, and that Tay and Tiny are reported together, plus that the figures are averages, now sits in small print in the footer with a plain source line. It is not a prominent link and it is not in schema.
+- scripts/render_town_week.py writes the same card and footer note from data/town-market.json.
+
 ## 2026-12-07: Inside the Numbers with Jonathan Wallace (first post)
 
 Why: Jonathan decided the post should not name or highlight where its national figures come from and that he is the source. He named the series "Inside the Numbers with Jonathan Wallace".

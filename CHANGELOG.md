@@ -3,6 +3,23 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Three new reels on the site (foreign buyer ban, price for today's buyer, septic)
+
+Why: Jonathan Wallace sent three finished 9:16 talk-to-camera reels and asked for them to be added to the website. Draft only, not merged.
+
+- Three new Straight Answers pages, built from content/ask-videos.json in the same layout as the rest of the library (video, short answer, CTA, full transcript, VideoObject with transcript, FAQPage, Breadcrumb):
+  - /ask/is-the-foreign-buyer-ban-ending (Market, 1:01)
+  - /ask/price-for-todays-buyer (Selling, 0:56)
+  - /ask/septic-pump-out-before-listing (Selling, 1:06)
+- Hub /ask/ and the homepage Straight Answers strip list the three first. The strip shows the six newest, so the CREA forecast, boating and winter-pull videos move off the homepage strip (they stay on /ask/). The "More straight answers" cards on the older /ask pages now lead with the new videos in the same topic.
+- Pricing reel also embedded on /sell.html, in a new section before "Sell your home in your town": video left (about 300px wide), heading, two-sentence description, collapsed transcript, link to the /ask page, plus VideoObject.
+- Septic reel also embedded on /blog-septic-clauses-real-estate-offers.html, after the "For sellers, the smartest move is getting the pump and inspection done before you list" paragraph, same block and VideoObject.
+- Foreign buyer ban reel is on its /ask page, the hub and the homepage strip only. The site has no blog or market page about the ban.
+- Media: assets/video/ask/<slug>.mp4 (H.264 720x1280, 30fps, AAC mono 96k, faststart; 7.0 MB, 6.9 MB and 8.4 MB, down from 80 MB, 84 MB and 148 MB) and posters assets/img/ask/<slug>.jpg from the opening frame.
+- Transcripts are from the video audio, lightly cleaned, Canadian spelling (neighbour).
+- sitemap.xml: added the three /ask pages; lastmod 2026-12-07 on /ask/, the homepage, /sell.html and the septic blog. llms.txt: three new Straight Answers lines.
+- scripts/build_ask.py was not changed. It still adds Google Fonts preconnect lines to /ask pages and a blank line to llms.txt when run; those side effects were left out of this change.
+
 ## 2026-12-07: Home-value hero, review cards, award row, byline crop
 
 Why: Jonathan asked for the home-value tool to be the first thing on the page, the way Faris Team leads with an address field. The same change covers the review cards, the award row, the RateMyAgent figure, and the sign-off photo.

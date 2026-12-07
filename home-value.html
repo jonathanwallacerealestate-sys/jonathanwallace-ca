@@ -203,38 +203,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </header>
 
-<section class="page-hero page-hero--photo">
-<img class="page-hero__img" src="assets/img/hero-home-value-800.webp" srcset="assets/img/hero-home-value-800.webp 800w, assets/img/hero-home-value-1400.webp 1400w" sizes="100vw" width="1400" height="612" alt="" fetchpriority="high" decoding="async">
-  <div class="wrap">
-    <p class="eyebrow" style="color:#C9A96A;">Free home valuation</p>
-    <h1>What's your North Simcoe home worth today?</h1>
-    <p>Not an automated guess. A local read from a REALTOR® who knows what is selling in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach.</p>
-  </div>
-</section>
-<!-- SELLER PROOF (council batch 2): proof band + seller review above the form -->
-<section class="proof section" style="padding-top:32px;padding-bottom:10px;">
-  <div class="wrap">
-    <div class="proof__grid">
-      <div><div class="stat__num">$350M+</div><div class="stat__label">In career sales volume</div></div>
-      <div><div class="stat__num">500+</div><div class="stat__label">Families served</div></div>
-      <div><div class="stat__num">4.96&#9733;</div><div class="stat__label">Rated on RateMyAgent</div></div>
-      <div><div class="stat__num">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent</div></div>
+<section class="hv-hero" id="valuation">
+<img class="hv-hero__bg" src="assets/img/hero-home-value-800.webp" srcset="assets/img/hero-home-value-800.webp 800w, assets/img/hero-home-value-1400.webp 1400w" sizes="100vw" width="1400" height="612" alt="" fetchpriority="high" decoding="async">
+  <div class="wrap hv-hero__grid">
+    <div class="hv-hero__intro">
+      <h1>What's your home worth?</h1>
+      <p>A local read, not a computer's guess.</p>
     </div>
-
-  </div>
-</section>
-
-
-<section class="section" id="valuation">
-  <div class="wrap hv-layout">
-    <div class="hv-main">
-      <ol class="hv-progress" aria-label="Home value steps">
-        <li class="is-current" id="hvPip1" aria-current="step"><span>1</span> Address</li>
-        <li id="hvPip2"><span>2</span> Contact</li>
-        <li id="hvPip3"><span>3</span> Sharpen</li>
-      </ol>
-
-      <form class="form" id="hvLead" name="home-valuation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
+    <div class="hv-hero__card">
+<form class="form" id="hvLead" name="home-valuation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
         <input type="hidden" name="form-name" value="home-valuation">
         <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-bwignore="true"></label></p>
         <input type="hidden" name="normalized_address" value="">
@@ -253,14 +230,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <input type="hidden" name="landing_page" value="">
         <input type="hidden" name="referrer" value="">
 
+        <ol class="hv-progress" aria-label="Home value steps">
+          <li class="is-current" id="hvPip1" aria-current="step"><span>1</span> Address</li>
+          <li id="hvPip2"><span>2</span> Contact</li>
+          <li id="hvPip3"><span>3</span> Sharpen</li>
+        </ol>
+
         <div class="hv-panel is-on" id="hvStep1">
-          <h2 tabindex="-1">Where is the home?</h2>
+          <h2 class="u-clip" tabindex="-1">Home address</h2>
           <div class="field hv-address">
-            <label for="hvAddress">Property address</label>
+            <label for="hvAddress">Home address</label>
             <input id="hvAddress" name="address" placeholder="123 Bayshore Drive, Midland" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hvSuggest" aria-describedby="hvAddrHelp hvAddrErr" required>
             <ul id="hvSuggest" class="addr-suggest" role="listbox" hidden></ul>
             <p class="hv-error" id="hvAddrErr" hidden></p>
-            <p class="form__note" id="hvAddrHelp">Include the unit number if it is a condo. Example: 12 Bay Street #203, Midland.</p>
+            <p class="form__note" id="hvAddrHelp">Condo? Include the unit number.</p>
           </div>
           <div class="field" id="hvTownWrap" hidden>
             <label for="hvTown">Town</label>
@@ -275,7 +258,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </select>
           </div>
           <p class="hv-note" id="hvOutside" hidden>This address is outside the area I work. I will still take your request and connect you with a trusted local agent.</p>
-          <button class="btn btn--primary btn--block btn--lg" type="button" id="hvAddressNext">Get my home value</button>
+          <button class="btn btn--primary btn--block btn--lg" type="button" id="hvAddressNext">Get my value</button>
         </div>
 
         <div class="hv-panel" id="hvStep2">
@@ -477,28 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
 
-    <aside class="hv-trust" aria-label="Why people ask Jonathan Wallace">
-      <p class="eyebrow">Why ask Jonathan</p>
-      <ul class="award-row" aria-label="Awards">
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
-      </ul>
-      <ul class="hv-trust__list">
-        <li><strong>500+ families</strong> served</li>
-      </ul>
-      <figure class="quote">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <blockquote><p>Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.</p></blockquote>
-        <figcaption class="quote__by">Daniel Landry, Seller, verified on RateMyAgent</figcaption>
-      </figure>
-      <figure class="quote">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <blockquote><p>Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.</p></blockquote>
-        <figcaption class="quote__by">Rachael Bebb, Buyer, verified on RateMyAgent</figcaption>
-      </figure>
-    </aside>
+    
   </div>
 </section>
 
@@ -546,6 +508,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </form>
 
 
+<section class="proof section" style="padding-top:28px;padding-bottom:8px;">
+  <div class="wrap">
+    <div class="proof__grid">
+      <div><div class="stat__num" data-stat="volume">$350M+</div><div class="stat__label">In career sales volume</div></div>
+      <div><div class="stat__num" data-stat="families">500+</div><div class="stat__label">Families served</div></div>
+      <div><div class="stat__num" data-stat="rating">4.97★</div><div class="stat__label">RateMyAgent, as of December 2026</div></div>
+      <div><div class="stat__num" data-stat="rank">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent</div></div>
+    </div>
+  </div>
+</section>
 <section class="section section--sand">
   <div class="wrap center"><p class="eyebrow">Why it's better than an algorithm</p><h2>A local read, not a robot's guess</h2></div>
   <div class="wrap grid grid--3" style="margin-top:40px;">
@@ -555,6 +527,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="section" aria-label="Reviews and recognition">
+  <div class="wrap">
+    <div class="byline-sign">
+      <img src="assets/img/jonathan-wallace-byline.webp" width="640" height="640" alt="Jonathan Wallace">
+      <p><strong>Jonathan Wallace, REALTOR®</strong><br>Faris Team Real Estate Brokerage</p>
+    </div>
+    <p class="review-source-line"><strong>4.97</strong> on <a href="https://www.rate-my-agent.com/jonathan-wallace-ratings-midland-121710" target="_blank" rel="noopener">RateMyAgent</a>, 15 verified reviews, as of December 2026.</p>
+    <div class="award-band">
+      <ul class="award-row award-row--bar" aria-label="Awards">
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
+      </ul>
+    </div>
+    <div class="review-row">
+      <article class="review-card"><a class="review-card__source" href="https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Daniel-Landry-2026-07-19-156455" target="_blank" rel="noopener"><span class="review-card__mark" aria-hidden="true">R</span>RateMyAgent<span class="u-clip">, Daniel Landry's review</span></a><div class="review-card__who"><span class="review-card__avatar" style="background:#2C4A6E" aria-hidden="true">D</span><div><p class="review-card__name">Daniel Landry</p><p class="review-card__meta"><span class="review-card__stars" role="img" aria-label="Rated 5 out of 5">★★★★★</span> <time datetime="2026-07-19">July 19, 2026</time></p></div></div><p class="review-card__text">Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.</p><p class="review-card__role">Seller</p></article>
+      <article class="review-card"><a class="review-card__source" href="https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Rachael-Bebb-2026-07-11-156027" target="_blank" rel="noopener"><span class="review-card__mark" aria-hidden="true">R</span>RateMyAgent<span class="u-clip">, Rachael Bebb's review</span></a><div class="review-card__who"><span class="review-card__avatar" style="background:#6B3E4A" aria-hidden="true">R</span><div><p class="review-card__name">Rachael Bebb</p><p class="review-card__meta"><span class="review-card__stars" role="img" aria-label="Rated 5 out of 5">★★★★★</span> <time datetime="2026-07-11">July 11, 2026</time></p></div></div><p class="review-card__text">Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.</p><p class="review-card__role">Buyer</p></article>
+      <article class="review-card"><a class="review-card__source" href="https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Shane-Danielle-Steenhoek-2026-05-07-151911" target="_blank" rel="noopener"><span class="review-card__mark" aria-hidden="true">R</span>RateMyAgent<span class="u-clip">, Shane &amp; Danielle Steenhoek's review</span></a><div class="review-card__who"><span class="review-card__avatar" style="background:#3D5C48" aria-hidden="true">S</span><div><p class="review-card__name">Shane &amp; Danielle Steenhoek</p><p class="review-card__meta"><span class="review-card__stars" role="img" aria-label="Rated 5 out of 5">★★★★★</span> <time datetime="2026-05-07">May 7, 2026</time></p></div></div><p class="review-card__text">Jon was incredibly helpful and knowledgeable right from the very first meeting. As first-time homebuyers we had plenty of questions and were looking for guidance through the process. Once we found a home we wanted to offer on is where Jon's ability really shined, negotiating us to a purchase price we were very happy with. Support continued right through until closing, and sitting in our new home we are very grateful for the work that Jon put in to help us get here.</p><p class="review-card__role">Buyers</p></article>
+    </div>
+  </div>
+</section>
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand"><span class="brand__name">Jonathan Wallace</span><p style="margin-top:12px;">Georgian Bay real estate, Midland, Penetanguishene, Tiny, Tay &amp; Wasaga Beach.</p>

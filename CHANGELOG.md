@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Home-value hero, review cards, award row, byline crop
+
+Why: Jonathan asked for the home-value tool to be the first thing on the page, the way Faris Team leads with an address field. The same change covers the review cards, the award row, the RateMyAgent figure, and the sign-off photo.
+
+- /home-value.html opens on the North Simcoe hero photo with a short heading, one line of subhead, the address field, and a gold Get my value button. Contact, optional details, the star line, the review cards, the award row, and the byline sit below that first screen or inside the later steps. Form names home-valuation and home-valuation-details, and every existing field name, stay as they were. There is still no instant price.
+- Review cards now follow the shape of a Google review: initial avatar, name, the stars that review actually has (these three are 5 out of 5), the posted date, and the text. The source mark matches the source. Daniel Landry, Rachael Bebb, and Shane and Danielle Steenhoek are RateMyAgent reviews and link to those reviews. The Google G is used only if the Places function returns reviews from Jonathan's Google profile. It currently returns none. No Review or AggregateRating schema was added. A rating on his own page from these testimonials would be self-serving, and the reviews were not written on this site.
+- The four award badges leave the form card. On the home-value page and on seller-valuation they sit in one row on a wide screen and a 2 by 2 grid when the row is narrow.
+- The RateMyAgent profile checked on December 7, 2026 shows 4.97 from 15 verified reviews. assets/data/stats.json is that figure, as of December 2026. The home-value star line, the seller-valuation proof line, and the stat tiles that read the file use it. Older posts that said 4.96 from 16 as of November 2026 were left as dated statements.
+- The round sign-off photo is a new crop of the full headshot, with the head centred and the shoulders in the circle. The gold ring stays. The old 160 pixel crop is no longer used for that circle.
+
 ## 2026-12-07: Inside the Numbers with Jonathan Wallace (first post)
 
 Why: Jonathan decided the post should not name or highlight where its national figures come from and that he is the source. He named the series "Inside the Numbers with Jonathan Wallace".

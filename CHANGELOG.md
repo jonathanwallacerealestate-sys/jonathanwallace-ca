@@ -7,6 +7,7 @@ Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this befor
 
 Why: daily trending real estate blog routine. The Bank of Canada's December 9 decision is the dominant Canadian housing search topic this week (hike odds at 90%, coverage across The Canadian Press, Reuters and The Globe and Mail), and the site's top Search Console query for November 23 to December 6 was "canadian big six bank predictions" (118 impressions). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block with sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
 - New post /blog-bank-of-canada-rate-decision-december-2026 with card image assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg.
+- Card image is newly generated, using today's REALM new listing S14239312 (Port McNicoll, Tay) as a scene reference only. No listing photo or crop is published.
 - Added to blog.html (card and ItemList, now 87 items), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
 
 ## 2026-12-06: Faris Team listings drop one

@@ -1,0 +1,74 @@
+{
+  "towns": {
+    "midland": {
+      "name": "Midland",
+      "cadence": "month",
+      "period": "October 2026",
+      "asOf": "October 2026",
+      "source": "Faris Team Simcoe County market statistics, October 2026",
+      "sourceHref": "/blog-market-update-october-2026.html",
+      "coverage": "The board reports Midland and Penetanguishene together, so these figures cover both.",
+      "stats": [
+        {"label": "Average sale price", "value": "$543,274"},
+        {"label": "Average days on market", "value": "44"},
+        {"label": "New listings", "value": "79"}
+      ]
+    },
+    "penetanguishene": {
+      "name": "Penetanguishene",
+      "cadence": "month",
+      "period": "October 2026",
+      "asOf": "October 2026",
+      "source": "Faris Team Simcoe County market statistics, October 2026",
+      "sourceHref": "/blog-market-update-october-2026.html",
+      "coverage": "The board reports Midland and Penetanguishene together, so these figures cover both.",
+      "stats": [
+        {"label": "Average sale price", "value": "$543,274"},
+        {"label": "Average days on market", "value": "44"},
+        {"label": "New listings", "value": "79"}
+      ]
+    },
+    "tiny": {
+      "name": "Tiny Township",
+      "cadence": "month",
+      "period": "October 2026",
+      "asOf": "October 2026",
+      "source": "Faris Team Simcoe County market statistics, October 2026",
+      "sourceHref": "/blog-market-update-october-2026.html",
+      "coverage": "The board reports Tay and Tiny Township together, so these figures cover both.",
+      "stats": [
+        {"label": "Average sale price", "value": "$661,576"},
+        {"label": "Average days on market", "value": "46"},
+        {"label": "New listings", "value": "127"}
+      ]
+    },
+    "tay": {
+      "name": "Tay Township",
+      "cadence": "month",
+      "period": "October 2026",
+      "asOf": "October 2026",
+      "source": "Faris Team Simcoe County market statistics, October 2026",
+      "sourceHref": "/blog-market-update-october-2026.html",
+      "coverage": "The board reports Tay and Tiny Township together, so these figures cover both.",
+      "stats": [
+        {"label": "Average sale price", "value": "$661,576"},
+        {"label": "Average days on market", "value": "46"},
+        {"label": "New listings", "value": "127"}
+      ]
+    },
+    "wasaga": {
+      "name": "Wasaga Beach",
+      "cadence": "month",
+      "period": "October 2026",
+      "asOf": "October 2026",
+      "source": "Faris Team Simcoe County market statistics, October 2026",
+      "sourceHref": "/blog-market-update-october-2026.html",
+      "coverage": "",
+      "stats": [
+        {"label": "Average sale price", "value": "$641,623"},
+        {"label": "Average days on market", "value": "51"},
+        {"label": "New listings", "value": "122"}
+      ]
+    }
+  }
+}

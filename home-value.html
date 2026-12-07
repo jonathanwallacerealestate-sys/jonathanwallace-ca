@@ -7,6 +7,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");</script>
+<noscript><style>#hvTownWrap{display:block !important}</style></noscript>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){try{var n=w.postMessage;if(typeof n==='function'&&!n.__jwShield){var wrapped=function(){try{return n.apply(w,arguments);}catch(e){}};wrapped.__jwShield=1;w.postMessage=wrapped;}}catch(e){}w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -16,10 +18,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
 <!-- End Google Tag Manager -->
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <title>What's My Home Worth? | Georgian Bay Valuation, Jonathan Wallace</title>
+<link rel="preload" as="image" href="/assets/img/hero-home-value-800.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <meta name="description" content="Get a real, local valuation of your Georgian Bay home from Jonathan Wallace. Free, no-obligation market analysis for Midland, Penetanguishene, Tiny, Tay and Wasaga Beach.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 <link rel="canonical" href="https://jonathanwallace.ca/home-value.html">
 <meta property="og:type" content="website">
@@ -203,11 +205,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </header>
 
-<section class="page-hero" style="background:linear-gradient(120deg,rgba(20,18,13,.82),rgba(20,18,13,.55)),url('assets/img/hero-home-value.jpg') center/cover no-repeat;">
+<section class="page-hero page-hero--photo">
+<img class="page-hero__img" src="assets/img/hero-home-value-800.webp" srcset="assets/img/hero-home-value-800.webp 800w, assets/img/hero-home-value-1400.webp 1400w" sizes="100vw" width="1400" height="612" alt="" fetchpriority="high" decoding="async">
   <div class="wrap">
     <p class="eyebrow" style="color:#C9A96A;">Free home valuation</p>
-    <h1>What's your Georgian Bay home worth today?</h1>
-    <p>Not an automated guess, a real analysis from a local agent who knows what's actually selling in your neighbourhood, and for how much.</p>
+    <h1>What's your North Simcoe home worth today?</h1>
+    <p>Not an automated guess. A local read from a REALTOR® who knows what is selling in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach.</p>
   </div>
 </section>
 <!-- SELLER PROOF (council batch 2): proof band + seller review above the form -->
@@ -219,83 +222,326 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div><div class="stat__num">4.96&#9733;</div><div class="stat__label">Rated on RateMyAgent</div></div>
       <div><div class="stat__num">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent</div></div>
     </div>
-    <blockquote style="max-width:720px;margin:28px auto 0;background:#F7F3EC;border:1px solid #EAE4D8;border-radius:14px;padding:22px;"><div style="color:#C9A96A;letter-spacing:3px;font-size:.95rem;text-align:center;">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;line-height:1.55;color:#1B1B1B;margin:10px 0 14px;">&ldquo;Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.&rdquo;</p><cite style="font-style:normal;font-size:.88rem;color:#8A8378;">Daniel Landry &middot; Seller &middot; verified on RateMyAgent</cite></blockquote>
+
   </div>
 </section>
 
 
 <section class="section" id="valuation">
-  <div class="wrap" style="max-width:780px;">
-    <!-- Two-step valuation (council batch 4), modelled on /seller-valuation/. Step 1 is the lead and posts to
-         the existing Netlify form "home-valuation" (main.js beacon tags it organic, Ads only on paid UTMs).
-         Step 2 is optional detail on a separate Netlify form. Without JS, step 1 posts normally to thank-you.html. -->
-    <div id="hvStep1">
-      <p class="eyebrow">Step 1 of 2</p>
-      <h2 style="margin-top:4px;">Where is the home?</h2>
-      <form class="form" id="hvForm1" name="home-valuation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
+  <div class="wrap hv-layout">
+    <div class="hv-main">
+      <ol class="hv-progress" aria-label="Home value steps">
+        <li class="is-current" id="hvPip1" aria-current="step"><span>1</span> Address</li>
+        <li id="hvPip2"><span>2</span> Contact</li>
+        <li id="hvPip3"><span>3</span> Sharpen</li>
+      </ol>
+
+      <form class="form" id="hvLead" name="home-valuation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
         <input type="hidden" name="form-name" value="home-valuation">
-        <p class="hp"><label>Don't fill this out: <input name="bot-field"></label></p>
-        <div class="field"><label for="hvAddress">Property address</label><input id="hvAddress" name="address" placeholder="123 Bayshore Dr" autocomplete="street-address" required></div>
-        <div class="field"><label for="hvTown">Town</label><select id="hvTown" name="town" required><option value="">Choose your town</option><option>Midland</option><option>Penetanguishene</option><option>Tiny Township</option><option>Tay Township</option><option>Wasaga Beach</option><option>Other</option></select></div>
-        <div class="form__row"><div class="field"><label for="hvFirst">First name</label><input id="hvFirst" name="first_name" autocomplete="given-name" required></div><div class="field"><label for="hvLast">Last name (optional)</label><input id="hvLast" name="last_name" autocomplete="family-name"></div></div>
-        <div class="form__row"><div class="field"><label for="hvEmail">Email</label><input id="hvEmail" type="email" name="email" autocomplete="email" required></div><div class="field"><label for="hvPhone">Mobile</label><input id="hvPhone" type="tel" name="phone" autocomplete="tel" inputmode="tel" required></div></div>
-        <label class="consent"><input type="checkbox" name="casl_consent" required> I agree to be contacted by Jonathan Wallace about my home's value and understand I can unsubscribe anytime. (CASL)</label>
-        <button class="btn btn--primary btn--block btn--lg" type="submit" data-ga4="home_value_step1">Get my home valuation</button>
-        <p class="form__note">Free and no-obligation. Your details are private and never shared. Prefer to text? <a href="sms:+17054332525" data-ga4="cta_text">705-433-2525</a></p>
+        <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-bwignore="true"></label></p>
+        <input type="hidden" name="normalized_address" value="">
+        <input type="hidden" name="lat" value="">
+        <input type="hidden" name="lng" value="">
+        <input type="hidden" name="postal_code" value="">
+        <input type="hidden" name="municipality" value="">
+        <input type="hidden" name="out_of_area" value="">
+        <input type="hidden" name="utm_source" value="">
+        <input type="hidden" name="utm_medium" value="">
+        <input type="hidden" name="utm_campaign" value="">
+        <input type="hidden" name="utm_content" value="">
+        <input type="hidden" name="utm_term" value="">
+        <input type="hidden" name="gclid" value="">
+        <input type="hidden" name="fbclid" value="">
+        <input type="hidden" name="landing_page" value="">
+        <input type="hidden" name="referrer" value="">
+
+        <div class="hv-panel is-on" id="hvStep1">
+          <h2 tabindex="-1">Where is the home?</h2>
+          <div class="field hv-address">
+            <label for="hvAddress">Property address</label>
+            <input id="hvAddress" name="address" placeholder="123 Bayshore Drive, Midland" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hvSuggest" aria-describedby="hvAddrHelp hvAddrErr" required>
+            <ul id="hvSuggest" class="addr-suggest" role="listbox" hidden></ul>
+            <p class="hv-error" id="hvAddrErr" hidden></p>
+            <p class="form__note" id="hvAddrHelp">Include the unit number if it is a condo. Example: 12 Bay Street #203, Midland.</p>
+          </div>
+          <div class="field" id="hvTownWrap" hidden>
+            <label for="hvTown">Town</label>
+            <select id="hvTown" name="town" required>
+              <option value="">Choose your town</option>
+              <option>Midland</option>
+              <option>Penetanguishene</option>
+              <option>Tiny Township</option>
+              <option>Tay Township</option>
+              <option>Wasaga Beach</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <p class="hv-note" id="hvOutside" hidden>This address is outside the area I work. I will still take your request and connect you with a trusted local agent.</p>
+          <button class="btn btn--primary btn--block btn--lg" type="button" id="hvAddressNext">Get my home value</button>
+        </div>
+
+        <div class="hv-panel" id="hvStep2">
+          <h2 tabindex="-1">Where should I send it?</h2>
+          <p>A short note is enough. I email the value myself. There is no instant computer price.</p>
+          <div class="form__row">
+            <div class="field"><label for="hvFirst">First name</label><input id="hvFirst" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="hvLast">Last name (optional)</label><input id="hvLast" name="last_name" autocomplete="family-name"></div>
+          </div>
+          <div class="form__row">
+            <div class="field"><label for="hvEmail">Email</label><input id="hvEmail" type="email" name="email" autocomplete="email" required></div>
+            <div class="field"><label for="hvPhone">Mobile</label><input id="hvPhone" type="tel" name="phone" autocomplete="tel" inputmode="tel" required></div>
+          </div>
+          <label class="consent"><input type="checkbox" name="casl_consent" value="yes" required> <span>I agree to be contacted by Jonathan Wallace about my home's value and understand I can unsubscribe anytime. (CASL)</span></label>
+          <button class="btn btn--primary btn--block btn--lg" type="submit" id="hvContactNext">Email me my home value</button>
+          <p class="form__note">Free and no obligation. Your details stay private. Prefer to text? <a href="sms:+17054332525" data-ga4="cta_text">705-433-2525</a></p>
+        </div>
+
+        <div class="hv-panel" id="hvStep3">
+          <h2 tabindex="-1">Sharpen your number</h2>
+          <p>Optional. A few taps help me pick better comparables. Skip this if you are not sure.</p>
+          <progress class="hv-meter" id="hvMeter" max="16" value="0">0</progress>
+          <div class="hv-callout" id="hvCallout" hidden>
+            <p>Homes on the water, on a large lot, or with a lot of living space need a personal look. The letter is sharper after I walk through.</p>
+            <p><a href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-hv-book data-ga4="hv_book_click">Book an in-home visit</a></p>
+          </div>
+
+          <fieldset class="hv-group"><legend>Property type</legend><div class="chips">
+            <label class="chip"><input type="radio" name="property_type" value="Detached"> Detached</label>
+            <label class="chip"><input type="radio" name="property_type" value="Semi / townhouse"> Semi / townhouse</label>
+            <label class="chip"><input type="radio" name="property_type" value="Condo"> Condo</label>
+            <label class="chip"><input type="radio" name="property_type" value="Waterfront"> Waterfront</label>
+            <label class="chip"><input type="radio" name="property_type" value="Vacant land"> Vacant land</label>
+            <label class="chip"><input type="radio" name="property_type" value="Other"> Other</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Waterfront</legend><div class="chips">
+            <label class="chip"><input type="radio" name="waterfront" value="Yes"> Yes</label>
+            <label class="chip"><input type="radio" name="waterfront" value="Lake access or view"> Lake access or view</label>
+            <label class="chip"><input type="radio" name="waterfront" value="No"> No</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Lot size</legend><div class="chips">
+            <label class="chip"><input type="radio" name="lot_size" value="Under 0.5 ac"> Under 0.5 ac</label>
+            <label class="chip"><input type="radio" name="lot_size" value="0.5 to 1 ac"> 0.5 to 1 ac</label>
+            <label class="chip"><input type="radio" name="lot_size" value="1 to 5 ac"> 1 to 5 ac</label>
+            <label class="chip"><input type="radio" name="lot_size" value="5+ ac"> 5+ ac</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Year built</legend><div class="chips">
+            <label class="chip"><input type="radio" name="year_built" value="Before 1950"> Before 1950</label>
+            <label class="chip"><input type="radio" name="year_built" value="1950 to 1979"> 1950 to 1979</label>
+            <label class="chip"><input type="radio" name="year_built" value="1980 to 1999"> 1980 to 1999</label>
+            <label class="chip"><input type="radio" name="year_built" value="2000 to 2015"> 2000 to 2015</label>
+            <label class="chip"><input type="radio" name="year_built" value="2016 or newer"> 2016 or newer</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Approximate square feet</legend><div class="chips">
+            <label class="chip"><input type="radio" name="sqft" value="Under 1,000"> Under 1,000</label>
+            <label class="chip"><input type="radio" name="sqft" value="1,000 to 1,500"> 1,000 to 1,500</label>
+            <label class="chip"><input type="radio" name="sqft" value="1,500 to 2,000"> 1,500 to 2,000</label>
+            <label class="chip"><input type="radio" name="sqft" value="2,000 to 3,000"> 2,000 to 3,000</label>
+            <label class="chip"><input type="radio" name="sqft" value="3,000 to 5,000"> 3,000 to 5,000</label>
+            <label class="chip"><input type="radio" name="sqft" value="5,000+"> 5,000+</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Bedrooms</legend><div class="chips">
+            <label class="chip"><input type="radio" name="beds" value="1"> 1</label>
+            <label class="chip"><input type="radio" name="beds" value="2"> 2</label>
+            <label class="chip"><input type="radio" name="beds" value="3"> 3</label>
+            <label class="chip"><input type="radio" name="beds" value="4"> 4</label>
+            <label class="chip"><input type="radio" name="beds" value="5+"> 5+</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Bathrooms</legend><div class="chips">
+            <label class="chip"><input type="radio" name="baths" value="1"> 1</label>
+            <label class="chip"><input type="radio" name="baths" value="2"> 2</label>
+            <label class="chip"><input type="radio" name="baths" value="3"> 3</label>
+            <label class="chip"><input type="radio" name="baths" value="4+"> 4+</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Water source</legend><div class="chips">
+            <label class="chip"><input type="radio" name="water_source" value="Municipal"> Municipal</label>
+            <label class="chip"><input type="radio" name="water_source" value="Well"> Well</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Sewer</legend><div class="chips">
+            <label class="chip"><input type="radio" name="sewer" value="Municipal"> Municipal</label>
+            <label class="chip"><input type="radio" name="sewer" value="Septic"> Septic</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Garage</legend><div class="chips">
+            <label class="chip"><input type="radio" name="garage" value="None"> None</label>
+            <label class="chip"><input type="radio" name="garage" value="1 car"> 1 car</label>
+            <label class="chip"><input type="radio" name="garage" value="2 cars"> 2 cars</label>
+            <label class="chip"><input type="radio" name="garage" value="3 or more"> 3 or more</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Kitchen updated</legend><div class="chips">
+            <label class="chip"><input type="radio" name="kitchen_year" value="2020 or later"> 2020 or later</label>
+            <label class="chip"><input type="radio" name="kitchen_year" value="2010 to 2019"> 2010 to 2019</label>
+            <label class="chip"><input type="radio" name="kitchen_year" value="2000 to 2009"> 2000 to 2009</label>
+            <label class="chip"><input type="radio" name="kitchen_year" value="Before 2000"> Before 2000</label>
+            <label class="chip"><input type="radio" name="kitchen_year" value="Not updated"> Not updated</label>
+            <label class="chip"><input type="radio" name="kitchen_year" value="Not sure"> Not sure</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Bathrooms updated</legend><div class="chips">
+            <label class="chip"><input type="radio" name="bathroom_year" value="2020 or later"> 2020 or later</label>
+            <label class="chip"><input type="radio" name="bathroom_year" value="2010 to 2019"> 2010 to 2019</label>
+            <label class="chip"><input type="radio" name="bathroom_year" value="2000 to 2009"> 2000 to 2009</label>
+            <label class="chip"><input type="radio" name="bathroom_year" value="Before 2000"> Before 2000</label>
+            <label class="chip"><input type="radio" name="bathroom_year" value="Not updated"> Not updated</label>
+            <label class="chip"><input type="radio" name="bathroom_year" value="Not sure"> Not sure</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Roof</legend><div class="chips">
+            <label class="chip"><input type="radio" name="roof_year" value="2020 or later"> 2020 or later</label>
+            <label class="chip"><input type="radio" name="roof_year" value="2010 to 2019"> 2010 to 2019</label>
+            <label class="chip"><input type="radio" name="roof_year" value="2000 to 2009"> 2000 to 2009</label>
+            <label class="chip"><input type="radio" name="roof_year" value="Before 2000"> Before 2000</label>
+            <label class="chip"><input type="radio" name="roof_year" value="Not sure"> Not sure</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Windows</legend><div class="chips">
+            <label class="chip"><input type="radio" name="windows_year" value="2020 or later"> 2020 or later</label>
+            <label class="chip"><input type="radio" name="windows_year" value="2010 to 2019"> 2010 to 2019</label>
+            <label class="chip"><input type="radio" name="windows_year" value="2000 to 2009"> 2000 to 2009</label>
+            <label class="chip"><input type="radio" name="windows_year" value="Before 2000"> Before 2000</label>
+            <label class="chip"><input type="radio" name="windows_year" value="Not sure"> Not sure</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Furnace</legend><div class="chips">
+            <label class="chip"><input type="radio" name="furnace_year" value="2020 or later"> 2020 or later</label>
+            <label class="chip"><input type="radio" name="furnace_year" value="2010 to 2019"> 2010 to 2019</label>
+            <label class="chip"><input type="radio" name="furnace_year" value="2000 to 2009"> 2000 to 2009</label>
+            <label class="chip"><input type="radio" name="furnace_year" value="Before 2000"> Before 2000</label>
+            <label class="chip"><input type="radio" name="furnace_year" value="Not sure"> Not sure</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Overall condition</legend><div class="chips">
+            <label class="chip"><input type="radio" name="condition" value="Needs work"> Needs work</label>
+            <label class="chip"><input type="radio" name="condition" value="Average"> Average</label>
+            <label class="chip"><input type="radio" name="condition" value="Updated"> Updated</label>
+            <label class="chip"><input type="radio" name="condition" value="Fully renovated"> Fully renovated</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Timeline</legend><div class="chips">
+            <label class="chip"><input type="radio" name="timeline" value="0 to 3 months"> 0 to 3 months</label>
+            <label class="chip"><input type="radio" name="timeline" value="3 to 6 months"> 3 to 6 months</label>
+            <label class="chip"><input type="radio" name="timeline" value="6 to 12 months"> 6 to 12 months</label>
+            <label class="chip"><input type="radio" name="timeline" value="12+ months"> 12+ months</label>
+            <label class="chip"><input type="radio" name="timeline" value="Just curious"> Just curious</label>
+          </div></fieldset>
+
+          <fieldset class="hv-group"><legend>Reason</legend><div class="chips">
+            <label class="chip"><input type="radio" name="reason" value="Selling"> Selling</label>
+            <label class="chip"><input type="radio" name="reason" value="Buying"> Buying</label>
+            <label class="chip"><input type="radio" name="reason" value="Refinance"> Refinance</label>
+            <label class="chip"><input type="radio" name="reason" value="Estate"> Estate</label>
+            <label class="chip"><input type="radio" name="reason" value="Curiosity"> Curiosity</label>
+          </div></fieldset>
+
+          <div class="field"><label for="hvFeatures">Anything else I should know? (optional)</label><textarea id="hvFeatures" name="features" rows="3" placeholder="Renovations, shoreline, a view, a shop..."></textarea></div>
+
+          <div class="hv-actions">
+            <button class="btn btn--ghost" type="button" id="hvBack">Back</button>
+            <button class="btn btn--ghost" type="button" id="hvSkip">Not sure, skip</button>
+            <button class="btn btn--primary" type="button" id="hvDetailsDone">Send the details</button>
+          </div>
+        </div>
       </form>
+
+      <div class="hv-finish form" id="hvFinish" hidden>
+        <h2 id="hvFinishTitle" tabindex="-1">You're set.</h2>
+        <div id="hvFinishIn">
+          <h3>What happens next</h3>
+          <p>I personally review live MLS comparables and email your home value within 24 hours. It is a local read, not a robot's guess.</p>
+          <p><a class="btn btn--primary btn--lg" href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-hv-book data-ga4="hv_book_click">Book an in-home evaluation</a></p>
+          <iframe class="hv-cal" id="hvCal" title="Book an in-home evaluation with Jonathan Wallace"></iframe>
+        </div>
+        <div id="hvFinishOut" hidden>
+          <h3>Outside my area</h3>
+          <p>I have your request. This home is outside the towns I sell in, so I will connect you with a trusted local agent instead of guessing at a number from here.</p>
+          <p>If you are also looking in Midland, Penetanguishene, Tiny, Tay or Wasaga Beach, <a href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-hv-book data-ga4="hv_book_click">book a visit</a> or call <a href="tel:+17054332525">705-433-2525</a>.</p>
+        </div>
+        <form class="hv-news" id="hvNews" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you-newsletter.html">
+          <h3>Friday email</h3>
+          <p>New listings and a short local market note, once a week.</p>
+          <input type="hidden" name="form-name" value="newsletter">
+          <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="new-password"></label></p>
+          <input type="hidden" name="consent_version" value="casl-v3-2026-11-05">
+          <input type="hidden" name="consent_text" value="Yes, send me Jonathan Wallace's weekly Georgian Bay email. Unsubscribe anytime. From Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, 531 King St, Midland, ON L4R 3N6 · jonathan@faristeam.ca">
+          <div class="field"><label for="hvNewsEmail">Email</label><input id="hvNewsEmail" type="email" name="email" autocomplete="email" required></div>
+          <label class="consent"><input type="checkbox" name="casl_consent" value="yes" required> <span>Yes, send me Jonathan Wallace's weekly Georgian Bay email. Unsubscribe anytime.<small class="consent__fine">From Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, 531 King St, Midland, ON L4R 3N6 · jonathan@faristeam.ca · <a href="/privacy.html">Privacy policy</a></small></span></label>
+          <button class="btn btn--primary" type="submit">Send me the Friday email</button>
+          <p id="hvNewsThanks" hidden>You're on the list.</p>
+        </form>
+      </div>
     </div>
 
-    <div id="hvStep2" hidden>
-      <p class="eyebrow">Step 2 of 2, optional</p>
-      <h2 style="margin-top:4px;">Got it. A few details sharpen the number.</h2>
-      <p>Your request is in, and you'll hear from me personally within 24 hours. Add anything below, or skip it.</p>
-      <form class="form" id="hvForm2" name="home-valuation-details" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
-        <input type="hidden" name="form-name" value="home-valuation-details">
-        <p class="hp"><label>Don't fill this out: <input name="bot-field"></label></p>
-        <input type="hidden" name="email" id="hv2Email">
-        <input type="hidden" name="first_name" id="hv2First">
-        <input type="hidden" name="last_name" id="hv2Last">
-        <input type="hidden" name="address" id="hv2Address">
-        <div class="form__row"><div class="field"><label for="hvType">Property type</label><select id="hvType" name="property_type"><option value="">Choose one</option><option>Detached</option><option>Semi / townhouse</option><option>Condo</option><option>Waterfront</option><option>Vacant land</option><option>Other</option></select></div><div class="field"><label for="hvSqft">Approx. square footage</label><input id="hvSqft" name="sqft" placeholder="e.g. 1,800"></div></div>
-        <div class="form__row"><div class="field"><label for="hvBeds">Bedrooms</label><select id="hvBeds" name="beds"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div><div class="field"><label for="hvBaths">Bathrooms</label><select id="hvBaths" name="baths"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4+</option></select></div></div>
-        <div class="field"><label for="hvTimeline">Timeline to sell</label><select id="hvTimeline" name="timeline"><option value="">Choose one</option><option>ASAP</option><option>1–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just curious</option></select></div>
-        <div class="field"><label for="hvFeatures">Anything that makes your home special?</label><textarea id="hvFeatures" name="features" rows="3" placeholder="Renovations, waterfront, lot size, view…"></textarea></div>
-        <button class="btn btn--primary btn--block btn--lg" type="submit" data-ga4="home_value_step2">Send the details</button>
-        <p class="form__note"><a href="thank-you.html" id="hvSkip" data-ga4="home_value_skip_step2">Skip this step</a></p>
-      </form>
-    </div>
+    <aside class="hv-trust" aria-label="Why people ask Jonathan Wallace">
+      <p class="eyebrow">Why ask Jonathan</p>
+      <ul class="hv-trust__list">
+        <li><strong>2025 Midland Readers' Choice</strong>, Best Realtor</li>
+        <li><strong>500+ families</strong> served</li>
+      </ul>
+      <figure class="quote">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote><p>Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.</p></blockquote>
+        <figcaption class="quote__by">Daniel Landry, Seller, verified on RateMyAgent</figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote><p>Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.</p></blockquote>
+        <figcaption class="quote__by">Rachael Bebb, Buyer, verified on RateMyAgent</figcaption>
+      </figure>
+    </aside>
   </div>
 </section>
-<script>
-(function () {
-  var f1 = document.getElementById('hvForm1'), f2 = document.getElementById('hvForm2');
-  if (!f1 || !f2 || !window.fetch || !window.URLSearchParams) return; /* no JS path: normal POST */
-  function post(form) {
-    return fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString() });
-  }
-  f1.addEventListener('submit', function (e) {
-    if (!f1.checkValidity()) return;
-    e.preventDefault();
-    var btn = f1.querySelector('button[type="submit"]'); btn.disabled = true;
-    post(f1).then(function (r) {
-      if (!r.ok) throw new Error('post failed');
-      ['Email', 'First', 'Last', 'Address'].forEach(function (k) {
-        var src = { Email: 'hvEmail', First: 'hvFirst', Last: 'hvLast', Address: 'hvAddress' }[k];
-        document.getElementById('hv2' + k).value = document.getElementById(src).value;
-      });
-      document.getElementById('hvStep1').hidden = true;
-      var s2 = document.getElementById('hvStep2'); s2.hidden = false;
-      s2.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }).catch(function () { btn.disabled = false; f1.submit(); });
-  });
-  f2.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var btn = f2.querySelector('button[type="submit"]'); btn.disabled = true;
-    post(f2).then(function () { location.href = 'thank-you.html'; }, function () { location.href = 'thank-you.html'; });
-  });
-})();
-</script>
+
+<form id="hvDetails" name="home-valuation-details" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html" hidden>
+  <input type="hidden" name="form-name" value="home-valuation-details">
+  <input name="bot-field" tabindex="-1" autocomplete="new-password">
+  <input type="hidden" name="email">
+  <input type="hidden" name="first_name">
+  <input type="hidden" name="last_name">
+  <input type="hidden" name="address">
+  <input type="hidden" name="property_type">
+  <input type="hidden" name="sqft">
+  <input type="hidden" name="beds">
+  <input type="hidden" name="baths">
+  <input type="hidden" name="timeline">
+  <input type="hidden" name="features">
+  <input type="hidden" name="waterfront">
+  <input type="hidden" name="lot_size">
+  <input type="hidden" name="year_built">
+  <input type="hidden" name="water_source">
+  <input type="hidden" name="sewer">
+  <input type="hidden" name="garage">
+  <input type="hidden" name="kitchen_year">
+  <input type="hidden" name="bathroom_year">
+  <input type="hidden" name="roof_year">
+  <input type="hidden" name="windows_year">
+  <input type="hidden" name="furnace_year">
+  <input type="hidden" name="condition">
+  <input type="hidden" name="reason">
+  <input type="hidden" name="normalized_address">
+  <input type="hidden" name="lat">
+  <input type="hidden" name="lng">
+  <input type="hidden" name="postal_code">
+  <input type="hidden" name="municipality">
+  <input type="hidden" name="out_of_area">
+  <input type="hidden" name="utm_source">
+  <input type="hidden" name="utm_medium">
+  <input type="hidden" name="utm_campaign">
+  <input type="hidden" name="utm_content">
+  <input type="hidden" name="utm_term">
+  <input type="hidden" name="gclid">
+  <input type="hidden" name="fbclid">
+  <input type="hidden" name="landing_page">
+  <input type="hidden" name="referrer">
+</form>
+
 
 <section class="section section--sand">
   <div class="wrap center"><p class="eyebrow">Why it's better than an algorithm</p><h2>A local read, not a robot's guess</h2></div>
@@ -321,6 +567,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>© <span id="year">2026</span> Jonathan Wallace. All rights reserved. · <a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/home-value.js" defer></script>
 </body>
 </html>

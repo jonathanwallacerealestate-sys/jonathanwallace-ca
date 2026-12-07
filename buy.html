@@ -16,10 +16,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
 <!-- End Google Tag Manager -->
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <title>Buy a Home on Georgian Bay | Jonathan Wallace</title>
+<link rel="preload" as="image" href="/assets/img/hero-buy-800.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <meta name="description" content="Buy your Georgian Bay home with a local expert. Midland, Penetanguishene, Tiny, Tay and Wasaga Beach, listings, tours, and honest local advice.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 <link rel="canonical" href="https://jonathanwallace.ca/buy.html">
 <meta property="og:type" content="website">
@@ -203,7 +203,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </header>
 
-<section class="page-hero" style="background:linear-gradient(120deg,rgba(20,18,13,.82),rgba(20,18,13,.55)),url('assets/img/hero-buy.jpg') center/cover no-repeat;">
+<section class="page-hero page-hero--photo">
+<img class="page-hero__img" src="assets/img/hero-buy-800.webp" srcset="assets/img/hero-buy-800.webp 800w, assets/img/hero-buy-1400.webp 1400w" sizes="100vw" width="1400" height="612" alt="" fetchpriority="high" decoding="async">
   <div class="wrap">
     <p class="eyebrow" style="color:#C9A96A;">Buy with Jonathan Wallace</p>
     <h1>Find your place on Georgian Bay.</h1>
@@ -256,6 +257,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<!-- CLIENT REVIEWS -->
+<section class="section" id="client-reviews">
+<div class="wrap" style="max-width:820px;">
+<h2>What clients have said</h2>
+<div class="review-list">
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.&rdquo;</p></blockquote><figcaption class="quote__by">Daniel Landry · Seller · verified on RateMyAgent</figcaption></figure>
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.&rdquo;</p></blockquote><figcaption class="quote__by">Rachael Bebb · Buyer · verified on RateMyAgent</figcaption></figure>
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jon was incredibly helpful and knowledgeable right from the very first meeting. As first-time homebuyers we had plenty of questions and were looking for guidance through the process. Once we found a home we wanted to offer on is where Jon's ability really shined, negotiating us to a purchase price we were very happy with. Support continued right through until closing, and sitting in our new home we are very grateful for the work that Jon put in to help us get here.&rdquo;</p></blockquote><figcaption class="quote__by">Shane &amp; Danielle Steenhoek · Buyers · verified on RateMyAgent</figcaption></figure>
+</div>
+</div></section>
+<!-- /CLIENT REVIEWS -->
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand"><span class="brand__name">Jonathan Wallace</span><p style="margin-top:12px;">Georgian Bay real estate, Midland, Penetanguishene, Tiny, Tay &amp; Wasaga Beach.</p>
@@ -271,6 +283,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>© <span id="year">2026</span> Jonathan Wallace. All rights reserved. · <a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

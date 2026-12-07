@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Town and property-type landing pages
+
+Why: answer-engine questions such as waterfront homes in Tiny, bungalows for sale in Midland, and cottages in Tay need their own pages. Each page is one town and one property type, so it is not a copy of the community guide. Existing town pages and blog posts were left as they are.
+- Added 13 landing pages plus a North Simcoe hub at /homes-by-type/: waterfront, cottages, and rural acreage in Tiny Township; waterfront, cottages, and rural properties in Tay Township; bungalows, condos and townhomes, and waterfront in Midland; waterfront and bungalows in Penetanguishene; cottages, and condos and townhomes, in Wasaga Beach.
+- Each page has a question H1, a 40 to 60 word direct answer naming Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, and the town, question H2s, an October 2026 board stats block (or the November 23 to 29 county week on the hub), and a visible line where a property-type average is not published. FAQ text matches FAQPage JSON-LD. WebPage, BreadcrumbList, and RealEstateAgent schema are on every page.
+- Linked from communities.html. Added to sitemap.xml and llms.txt. Pretty URLs rewrite to homes/*.html.
+- Pocket prices and town ranges are the figures already published on the community guides and the Tiny waterfront guide. No new averages were estimated.
+
 ## 2026-12-07: Fix December 9 Bank of Canada card subtitle to North Simcoe
 
 Why: standing Oct 9 rule. Multi-community thumbnails never say "Georgian Bay"; they say "North Simcoe." The daily trending blog card at assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg had the subtitle "what a hike means for georgian bay mortgages." The subtitle is now "what a hike means for north simcoe mortgages," with the same casing, font, size, colours and layout. The scene is unchanged. The post title, H1 and body were left alone. Same filename so OG and card references still work.

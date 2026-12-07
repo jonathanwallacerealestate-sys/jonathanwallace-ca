@@ -70,6 +70,25 @@ Towns use exact names everywhere: Midland, Penetanguishene, Tiny Township, Tay T
 
 ---
 
+## Homes by type (town x property)
+
+These pages answer one town and one property type. The community guides stay the full town picture.
+
+40. What are waterfront homes in Tiny Township like? → `/waterfront-homes-tiny-township/`
+41. What should you know before buying a cottage in Tiny Township? → `/cottages-tiny-township/`
+42. What are rural and acreage homes in Tiny Township like? → `/rural-acreage-tiny-township/`
+43. Does Tay Township have waterfront homes? → `/waterfront-homes-tay-township/`
+44. What are cottages in Tay Township like? → `/cottages-tay-township/`
+45. What are rural properties in Tay Township like? → `/rural-properties-tay-township/`
+46. What are bungalows for sale in Midland like? → `/bungalows-for-sale-midland/`
+47. Are there condos and townhomes for sale in Midland? → `/condos-townhomes-midland/`
+48. What are waterfront homes in Midland like? → `/waterfront-homes-midland/`
+49. Is Penetanguishene good for waterfront homes? → `/waterfront-homes-penetanguishene/`
+50. What are bungalows for sale in Penetanguishene like? → `/bungalows-for-sale-penetanguishene/`
+51. What are cottages in Wasaga Beach like? → `/cottages-wasaga-beach/`
+52. Are there condos and townhomes for sale in Wasaga Beach? → `/condos-townhomes-wasaga-beach/`
+53. Which type of home fits which North Simcoe town? → `/homes-by-type/`
+
 ## Candidate articles (gaps to fill next)
 
 - "Retiring on Georgian Bay: which town fits you" (answers #21)

@@ -1822,3 +1822,324 @@
   to = "/eval/lot-18-lakeland-drive"
   status = 301
   force = true
+
+# Town x property-type landing pages. Pretty URL rewrites to homes/*.html.
+[[redirects]]
+  from = "/waterfront-homes-tiny-township"
+  to = "/homes/waterfront-homes-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/waterfront-homes-tiny-township/"
+  to = "/homes/waterfront-homes-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/waterfront-homes-tiny-township.html"
+  to = "/waterfront-homes-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/waterfront-homes-tiny-township"
+  to = "/waterfront-homes-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cottages-tiny-township"
+  to = "/homes/cottages-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/cottages-tiny-township/"
+  to = "/homes/cottages-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/cottages-tiny-township.html"
+  to = "/cottages-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/cottages-tiny-township"
+  to = "/cottages-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/rural-acreage-tiny-township"
+  to = "/homes/rural-acreage-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/rural-acreage-tiny-township/"
+  to = "/homes/rural-acreage-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/rural-acreage-tiny-township.html"
+  to = "/rural-acreage-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/rural-acreage-tiny-township"
+  to = "/rural-acreage-tiny-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/waterfront-homes-tay-township"
+  to = "/homes/waterfront-homes-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/waterfront-homes-tay-township/"
+  to = "/homes/waterfront-homes-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/waterfront-homes-tay-township.html"
+  to = "/waterfront-homes-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/waterfront-homes-tay-township"
+  to = "/waterfront-homes-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cottages-tay-township"
+  to = "/homes/cottages-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/cottages-tay-township/"
+  to = "/homes/cottages-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/cottages-tay-township.html"
+  to = "/cottages-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/cottages-tay-township"
+  to = "/cottages-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/rural-properties-tay-township"
+  to = "/homes/rural-properties-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/rural-properties-tay-township/"
+  to = "/homes/rural-properties-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/rural-properties-tay-township.html"
+  to = "/rural-properties-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/rural-properties-tay-township"
+  to = "/rural-properties-tay-township/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bungalows-for-sale-midland"
+  to = "/homes/bungalows-for-sale-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/bungalows-for-sale-midland/"
+  to = "/homes/bungalows-for-sale-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/bungalows-for-sale-midland.html"
+  to = "/bungalows-for-sale-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/bungalows-for-sale-midland"
+  to = "/bungalows-for-sale-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/condos-townhomes-midland"
+  to = "/homes/condos-townhomes-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/condos-townhomes-midland/"
+  to = "/homes/condos-townhomes-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/condos-townhomes-midland.html"
+  to = "/condos-townhomes-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/condos-townhomes-midland"
+  to = "/condos-townhomes-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/waterfront-homes-midland"
+  to = "/homes/waterfront-homes-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/waterfront-homes-midland/"
+  to = "/homes/waterfront-homes-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/waterfront-homes-midland.html"
+  to = "/waterfront-homes-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/waterfront-homes-midland"
+  to = "/waterfront-homes-midland/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/waterfront-homes-penetanguishene"
+  to = "/homes/waterfront-homes-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/waterfront-homes-penetanguishene/"
+  to = "/homes/waterfront-homes-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/waterfront-homes-penetanguishene.html"
+  to = "/waterfront-homes-penetanguishene/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/waterfront-homes-penetanguishene"
+  to = "/waterfront-homes-penetanguishene/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bungalows-for-sale-penetanguishene"
+  to = "/homes/bungalows-for-sale-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/bungalows-for-sale-penetanguishene/"
+  to = "/homes/bungalows-for-sale-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/bungalows-for-sale-penetanguishene.html"
+  to = "/bungalows-for-sale-penetanguishene/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/bungalows-for-sale-penetanguishene"
+  to = "/bungalows-for-sale-penetanguishene/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cottages-wasaga-beach"
+  to = "/homes/cottages-wasaga-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/cottages-wasaga-beach/"
+  to = "/homes/cottages-wasaga-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/cottages-wasaga-beach.html"
+  to = "/cottages-wasaga-beach/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/cottages-wasaga-beach"
+  to = "/cottages-wasaga-beach/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/condos-townhomes-wasaga-beach"
+  to = "/homes/condos-townhomes-wasaga-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/condos-townhomes-wasaga-beach/"
+  to = "/homes/condos-townhomes-wasaga-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/condos-townhomes-wasaga-beach.html"
+  to = "/condos-townhomes-wasaga-beach/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/condos-townhomes-wasaga-beach"
+  to = "/condos-townhomes-wasaga-beach/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes-by-type"
+  to = "/homes/hub.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes-by-type/"
+  to = "/homes/hub.html"
+  status = 200
+
+[[redirects]]
+  from = "/homes/hub.html"
+  to = "/homes-by-type/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/homes-by-type"
+  to = "/homes-by-type/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes"
+  to = "/homes-by-type/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/homes/"
+  to = "/homes-by-type/"
+  status = 301
+  force = true

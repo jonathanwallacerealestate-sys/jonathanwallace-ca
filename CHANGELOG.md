@@ -3,12 +3,19 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
-## 2026-12-07: Blog post from the December 7 Weekly Edge
+## 2026-12-07: Inside the Numbers with Jonathan Wallace (first post)
 
-Why: Jonathan Wallace asked for a blog post from the Weekly Edge report Jeff Barr sent on December 7 (written by Ben Rabidoux, Edge Realty Analytics). Built for AEO: question-style title and H2s, a quotable answer block naming Jonathan Wallace, Faris Team and the five North Simcoe towns, a dated "as of December 7, 2026" stats block, FAQ with FAQPage JSON-LD, BlogPosting, Person, RealEstateAgent and Breadcrumb schema.
-- New post /blog-weekly-edge-rate-hike-outlook-december-2026 with card image assets/img/blog-weekly-edge-rate-hike-outlook-december-2026-card.jpg (generated scene plate with the title set in Playfair Display and Nunito Sans, kicker NORTH SIMCOE, handle watermark at the top; no MLS or brokerage photo).
-- The post summarizes and interprets the report in Jonathan's voice and credits Ben Rabidoux and Edge Realty Analytics by name. It does not reproduce any chart or table. The report's terms allow subscribers to share up to two charts and bar other reproduction, so keep it that way. Every number on the page is from the report. Local Simcoe numbers stay on the weekly market update.
-- Added to blog.html (first card after the latest market update, ItemList now 88 items), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+Why: Jonathan decided the post should not name or highlight where its national figures come from and that he is the source. He named the series "Inside the Numbers with Jonathan Wallace".
+- Post renamed to /blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026, with Netlify 301s from the old URL (with and without .html). Card image is assets/img/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026-card.jpg: same plate and type layout, headline INSIDE THE NUMBERS with NUMBERS in gold, NORTH SIMCOE kicker, handle at top.
+- Removed every mention of the research report, its publisher and its author from the page, meta and og tags, schema, FAQ, source list, cards and llms.txt. Numbers are framed as Jonathan's read of the national data. The body is rewritten in his voice with a different section order.
+- Series label: add class `series-label series-inside-the-numbers` to the `.kicker` paragraph (`<p class="kicker series-label series-inside-the-numbers">Inside the Numbers &middot; with Jonathan Wallace</p>`), styled in the post's inline style block (bold Nunito Sans, gold underline). Reuse it and the schema `isPartOf` CreativeWorkSeries on future posts in the series.
+- Blog index card, homepage slot, sitemap and llms.txt updated to the new URL and title.
+
+## 2026-12-07: First daily trending blog on the December rate decision
+
+Why: Jonathan Wallace asked for a post on the December 7 national economic and housing numbers. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block, FAQ with FAQPage JSON-LD, BlogPosting, Person, RealEstateAgent and Breadcrumb schema.
+- New post (later renamed, see the entry above) with a generated scene card image. The data is restated in Jonathan's words and no chart or table is reproduced.
+- Added to blog.html (first card after the latest market update, ItemList), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
 
 ## 2026-12-07: Top 10% of Faris Team Agents
 

@@ -72,6 +72,19 @@
   force = true
 
 
+# 2026-12-07: renamed blog post. Old URL 301s to the new "Inside the Numbers with Jonathan Wallace" series URL.
+[[redirects]]
+  from = "/blog-weekly-edge-rate-hike-outlook-december-2026"
+  to = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-weekly-edge-rate-hike-outlook-december-2026.html"
+  to = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026"
+  status = 301
+  force = true
+
 # 2026-11-23: Clarity logged 404s on /YmxvZy1tYX and /YmxvZy1wZW. These are the first
 # 10 characters of base64("blog-market-update-...") and base64("blog-penetanguishene-...").
 # No link on the site, sitemap, llms.txt or Buffer posts produces them; most likely an outside

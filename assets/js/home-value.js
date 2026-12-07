@@ -138,7 +138,7 @@
       if (r.status === 404) { placesOn = false; return null; }
       return r.ok ? r.json() : null;
     }).then(function (data) {
-      if (data && data.configured === false) placesOn = false;
+      if (data && (data.configured === false || data.lookup)) placesOn = false;
       return data;
     }).catch(function () { return null; });
   }

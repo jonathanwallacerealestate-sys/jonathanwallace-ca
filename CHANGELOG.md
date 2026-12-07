@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Town and property-type landing pages
+
+Why: answer-engine questions such as waterfront homes in Tiny, bungalows for sale in Midland, and cottages in Tay need their own pages. Each page is one town and one property type, so it is not a copy of the community guide. Existing town pages and blog posts were left as they are.
+- Added 13 landing pages plus a North Simcoe hub at /homes-by-type/: waterfront, cottages, and rural acreage in Tiny Township; waterfront, cottages, and rural properties in Tay Township; bungalows, condos and townhomes, and waterfront in Midland; waterfront and bungalows in Penetanguishene; cottages, and condos and townhomes, in Wasaga Beach.
+- Each page has a question H1, a 40 to 60 word direct answer naming Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, and the town, question H2s, an October 2026 board stats block, and the same top stat cards as the town page. FAQ text matches FAQPage JSON-LD. WebPage, BreadcrumbList, and RealEstateAgent schema are on every page.
+- Linked from communities.html. Added to sitemap.xml and llms.txt. Pretty URLs rewrite to homes/*.html.
+- Pocket prices and town ranges are the figures already published on the community guides and the Tiny waterfront guide. No new averages were estimated.
+
 ## 2026-12-07: Town page stats layout
 
 Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.

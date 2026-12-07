@@ -652,38 +652,49 @@ jwOnIdle(function () {
 })();
 
 
-/* Live Google reviews (fetched server-side via the google-reviews Netlify function,
-   so the API key never touches the browser). Renders a small "Fresh from Google" row
-   into #googleReviews when reviews are available; stays hidden otherwise.
-   Deferred so the review fetch is not on the first interaction. */
+/* Live Google reviews. Rendered only when the Places function returns reviews
+   from Jonathan's Google Business Profile. The G and the profile link are
+   never used on a RateMyAgent card. */
 jwOnIdle(function () {
   var host = document.getElementById('googleReviews');
   if (!host) return;
   function esc(t){ var d=document.createElement('div'); d.textContent=t||''; return d.innerHTML; }
-  function stars(n){ n=Math.round(n||5); var s=''; for(var i=0;i<5;i++) s+=(i<n?'\u2605':'\u2606'); return s; }
-  fetch('/.netlify/functions/google-reviews').then(function(r){ return r.json(); }).then(function(d){
+  function stars(n){
+    n = Math.max(0, Math.min(5, Math.round(Number(n) || 0)));
+    var s = '';
+    for (var i = 0; i < 5; i++) s += '<span class="' + (i < n ? 'is-on' : 'is-off') + '" aria-hidden="true">\u2605</span>';
+    return '<span class="review-card__stars" role="img" aria-label="Rated ' + n + ' out of 5">' + s + '</span>';
+  }
+  var palette = ['#2C4A6E', '#6B3E4A', '#3D5C48', '#5C4A2E', '#3E3A55'];
+  function color(name){
+    var n = 0;
+    name = name || '';
+    for (var i = 0; i < name.length; i++) n += name.charCodeAt(i);
+    return palette[n % palette.length];
+  }
+  var gMark = '<svg class="review-card__g" viewBox="0 0 18 18" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M17.6 9.2c0-.6-.1-1.3-.2-1.8H9v3.5h4.8a4.1 4.1 0 0 1-1.8 2.7v2.2h2.9c1.7-1.6 2.7-3.9 2.7-6.6z"/><path fill="#34A853" d="M9 18c2.4 0 4.5-.8 6-2.2l-2.9-2.2c-.8.6-1.9.9-3.1.9-2.4 0-4.4-1.6-5.1-3.8H.9v2.3A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.9 10.7a5.4 5.4 0 0 1 0-3.4V5H.9a9 9 0 0 0 0 8l3-2.3z"/><path fill="#EA4335" d="M9 3.6c1.3 0 2.5.5 3.4 1.3l2.6-2.6A9 9 0 0 0 .9 5l3 2.3C4.6 5.2 6.6 3.6 9 3.6z"/></svg>';
+  fetch('/.netlify/functions/google-reviews').then(function (r) { return r.json(); }).then(function (d) {
     if (!d || !d.reviews || !d.reviews.length) return;
-    var cards = d.reviews.slice(0,3).map(function(rv){
-      var t = rv.text.length > 260 ? rv.text.slice(0,257).replace(/\s+\S*$/,'') + '\u2026' : rv.text;
-      var when = rv.relative_time ? ' \u00b7 ' + esc(rv.relative_time) : '';
-      return '<blockquote style="background:#F7F3EC;border:1px solid #EAE4D8;border-radius:14px;padding:22px;margin:0;">'
-        + '<div style="color:#C9A96A;letter-spacing:3px;font-size:.95rem;">' + stars(rv.rating) + '</div>'
-        + '<p style="font-family:\'Playfair Display\',Georgia,serif;font-size:1.02rem;line-height:1.55;color:#1B1B1B;margin:10px 0 14px;">\u201c' + esc(t) + '\u201d</p>'
-        + '<cite style="font-style:normal;font-size:.88rem;color:#8A8378;">' + esc(rv.author) + ' \u00b7 Google review' + when + '</cite>'
-        + '</blockquote>';
+    var profile = d.maps_url || 'https://g.page/r/CfQzrFkvJUg4EBM';
+    var cards = d.reviews.slice(0, 3).map(function (rv) {
+      var t = rv.text.length > 320 ? rv.text.slice(0, 317).replace(/\s+\S*$/, '') + '\u2026' : rv.text;
+      var initial = (rv.author || '?').trim().charAt(0).toUpperCase() || '?';
+      var when = rv.relative_time ? '<time>' + esc(rv.relative_time) + '</time>' : '';
+      return '<article class="review-card">'
+        + '<a class="review-card__source review-card__source--google" href="' + esc(profile) + '" target="_blank" rel="noopener">' + gMark + '<span>Google</span></a>'
+        + '<div class="review-card__who"><span class="review-card__avatar" style="background:' + color(rv.author) + '" aria-hidden="true">' + esc(initial) + '</span>'
+        + '<div><p class="review-card__name">' + esc(rv.author) + '</p>'
+        + '<p class="review-card__meta">' + stars(rv.rating) + (when ? ' ' + when : '') + '</p></div></div>'
+        + '<p class="review-card__text">' + esc(t) + '</p></article>';
     }).join('');
-    var mapsLink = d.maps_url ? '<div style="margin-top:16px;"><a class="btn btn--ghost" href="' + esc(d.maps_url) + '" target="_blank" rel="noopener">See all Google reviews \u2192</a></div>' : '';
-    /* Labelled aggregate. The page carries two independent ratings, RateMyAgent
-       and Google. Each one states its own source and count so the two figures
-       read as separate corroboration rather than as the page disagreeing with
-       itself. Google returns one decimal, RateMyAgent two. */
     var agg = (d.rating && d.total)
       ? '<p class="lead" style="margin-top:6px;">Rated <strong>' + (Math.round(d.rating * 10) / 10).toFixed(1) + ' \u2605</strong> from <strong>' + d.total + ' Google reviews</strong>, separate from the RateMyAgent reviews above.</p>'
       : '';
     host.innerHTML = '<p class="eyebrow" style="margin-top:44px;">Fresh from Google</p>' + agg
-      + '<div class="grid grid--3" style="margin-top:16px;text-align:left;">' + cards + '</div>' + mapsLink;
+      + '<div class="review-row">' + cards + '</div>'
+      + '<div style="margin-top:16px;"><a class="btn btn--ghost" href="' + esc(profile) + '" target="_blank" rel="noopener">See all Google reviews \u2192</a></div>';
     host.style.display = '';
-  }).catch(function(){});
+  }).catch(function () {});
 });
 
 function jwOnIdle(fn) {

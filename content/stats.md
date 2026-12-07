@@ -6,7 +6,7 @@ Change them in one place and every page updates.
 
 - volume: $350M+ in career sales volume
 - families: 500+ families served
-- rating: 4.96 stars on RateMyAgent (16 verified reviews)
+- rating: 4.97 stars on RateMyAgent (15 verified reviews, as of December 2026)
 - rank: number one rated agent in Midland and Penetanguishene on RateMyAgent
 - award: 2025 Midland Readers' Choice Best Realtor. Faris Team Rookie of the Year. Platinum + Masters Club 2026. Top 10% of Faris Team Agents.
 

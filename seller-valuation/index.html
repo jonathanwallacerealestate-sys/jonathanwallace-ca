@@ -395,7 +395,7 @@ h1:focus{outline:2px solid var(--gold);outline-offset:4px;}
 #photoError{color:var(--error);font-size:.86rem;margin:8px 0 0;display:none;text-align:center;}
 .hp{position:absolute;left:-9999px;}
 .brand{display:flex;align-items:center;gap:12px;margin:-8px 0 16px;max-width:var(--max);width:100%;justify-content:center;}
-.brand__photo{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none;}
+.brand__photo{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center center;border:2px solid var(--gold);flex:none;}
 .brand__name{display:block;font-weight:700;font-size:1.02rem;line-height:1.2;}
 .brand__firm{display:block;font-size:.8rem;color:var(--muted);line-height:1.3;}
 .proof{text-align:center;font-size:.8rem;line-height:1.45;color:var(--charcoal);margin:-14px 0 22px;}
@@ -445,6 +445,23 @@ h1:focus{outline:2px solid var(--gold);outline-offset:4px;}
 .award-badge__art:empty{display:none;}
 .award-badge__art img{width:64px;height:64px;object-fit:contain;display:block;}
 .award-badge__name{font-size:.78rem;line-height:1.35;font-weight:700;color:#1B1B1B;}
+
+.award-band{container-type:inline-size;margin-top:16px;max-width:var(--max);width:100%;}
+.award-row--bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0;}
+@container (min-width:760px){.award-row--bar{grid-template-columns:repeat(4,minmax(0,1fr));}}
+.award-row--bar .award-badge{max-width:none;flex:none;width:auto;min-width:0;padding:8px;gap:0;}
+.award-row--bar .award-badge__name{font-size:.72rem;line-height:1.3;}
+.review-card{position:relative;max-width:var(--max);width:100%;margin:24px 0 0;background:#FDFBF7;border:1px solid rgba(30,27,21,.12);border-radius:14px;padding:16px 14px 14px;text-align:left;}
+.review-card__source{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:5px;font-size:.68rem;font-weight:800;color:#1B1B1B;text-decoration:none;background:#F7F3EC;border:1px solid rgba(30,27,21,.12);border-radius:999px;padding:3px 8px 3px 4px;}
+.review-card__mark{width:16px;height:16px;border-radius:4px;background:#1B1B1B;color:#FDFBF7;font-size:.62rem;display:inline-flex;align-items:center;justify-content:center;}
+.review-card__who{display:flex;gap:10px;align-items:center;padding-right:108px;}
+.review-card__avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#FDFBF7;flex:none;}
+.review-card__name{margin:0;font-weight:800;font-size:.95rem;color:#1B1B1B;}
+.review-card__meta{display:flex;gap:8px;align-items:center;margin:3px 0 0;font-size:.78rem;color:#3E3A33;}
+.review-card__stars{color:#8A6E32;letter-spacing:1px;}
+.review-card__text{margin:10px 0 0;font-size:.95rem;line-height:1.5;color:#1B1B1B;}
+.review-card__role{margin:8px 0 0;font-size:.78rem;font-weight:700;color:#3E3A33;}
+.u-clip{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 </style>
 </head>
 <body>
@@ -454,7 +471,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <main class="shell">
   <header class="brand">
-    <img class="brand__photo" src="/assets/img/jonathan-wallace-headshot-160.webp" width="56" height="56" alt="Jonathan Wallace">
+    <img class="brand__photo" src="/assets/img/jonathan-wallace-byline.webp" width="640" height="640" alt="Jonathan Wallace">
     <div class="brand__text">
       <span class="brand__name">Jonathan Wallace, REALTOR®</span>
       <span class="brand__firm">Faris Team Real Estate Brokerage</span>
@@ -465,13 +482,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="card">
       <h1 id="h1a" tabindex="-1">Your free home valuation, from me, within 24 hours</h1>
       <p class="subhead">I look at what's actually selling near you and send you a real number. Not AI, not an online estimate. No obligation.</p>
-      <p class="proof"><span class="proof__stars" aria-hidden="true">★★★★★</span> 4.96 on RateMyAgent, 16 verified reviews</p>
-      <ul class="award-row" aria-label="Awards">
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
-      </ul>
+      <p class="proof"><span class="proof__stars" aria-hidden="true">★★★★★</span> 4.97 on RateMyAgent, 15 verified reviews, as of December 2026</p>
       <form id="leadForm" data-beacon="off" novalidate>
         <input type="hidden" name="campaign_tag" value="Ads:2026-11">
         <p class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="jw_hp_note" id="jwHpNote" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" aria-hidden="true"></label></p>
@@ -511,10 +522,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li>Within 24 hours</li>
       <li>No obligation</li>
     </ul>
-    <figure class="quote">
-      <blockquote>"Jonathan was extremely helpful and responsive during the sale of our property. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe."</blockquote>
-      <figcaption>Daniel Landry, Seller, verified on RateMyAgent</figcaption>
-    </figure>
+    <article class="review-card"><a class="review-card__source" href="https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Daniel-Landry-2026-07-19-156455" target="_blank" rel="noopener"><span class="review-card__mark" aria-hidden="true">R</span>RateMyAgent<span class="u-clip">, Daniel Landry's review</span></a><div class="review-card__who"><span class="review-card__avatar" style="background:#2C4A6E" aria-hidden="true">D</span><div><p class="review-card__name">Daniel Landry</p><p class="review-card__meta"><span class="review-card__stars" role="img" aria-label="Rated 5 out of 5">★★★★★</span> <time datetime="2026-07-19">July 19, 2026</time></p></div></div><p class="review-card__text">Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.</p><p class="review-card__role">Seller</p></article>
+    <div class="award-band">
+      <ul class="award-row award-row--bar" aria-label="Awards">
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
+      </ul>
+    </div>
     <p class="record">500+ families served since December 2018</p>
   </section>
 

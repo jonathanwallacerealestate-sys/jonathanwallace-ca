@@ -98,7 +98,9 @@ export default async (req, context) => {
         place_id: p.place_id,
         description: p.description,
       }));
-      return json(200, { configured: true, predictions });
+      const body = { configured: true, predictions };
+      if (data.status && data.status !== "OK" && data.status !== "ZERO_RESULTS") body.lookup = data.status;
+      return json(200, body);
     }
 
     if (action === "details") {
@@ -109,7 +111,11 @@ export default async (req, context) => {
         "&fields=formatted_address,geometry,address_component&key=" +
         encodeURIComponent(key);
       const data = await (await fetch(endpoint)).json();
-      if (!data.result) return json(200, { configured: true, result: null });
+      if (!data.result) {
+        const body = { configured: true, result: null };
+        if (data.status && data.status !== "OK" && data.status !== "ZERO_RESULTS") body.lookup = data.status;
+        return json(200, body);
+      }
       return json(200, { configured: true, result: pack(data.result) });
     }
 
@@ -122,7 +128,11 @@ export default async (req, context) => {
         encodeURIComponent(key);
       const data = await (await fetch(endpoint)).json();
       const first = (data.results || [])[0];
-      if (!first) return json(200, { configured: true, result: null });
+      if (!first) {
+        const body = { configured: true, result: null };
+        if (data.status && data.status !== "OK" && data.status !== "ZERO_RESULTS") body.lookup = data.status;
+        return json(200, body);
+      }
       return json(200, { configured: true, result: pack(first) });
     }
 

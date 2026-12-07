@@ -446,6 +446,8 @@ a.listing *{pointer-events:none;}
 .town-week__lab{display:block;margin-top:6px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#3E3A33;}
 .town-week__note{margin:12px 0 0;font-size:.9rem;color:#1B1B1B;}
 .town-week__note a{font-weight:700;color:#1B1B1B;text-decoration:underline;text-underline-offset:2px;}
+.town-week__more{margin:14px 0 0;font-size:.85rem;line-height:1.4;}
+.town-week__more a{font-weight:500;color:#3E3A33;text-decoration:underline;text-underline-offset:2px;}
 @media(max-width:720px){.town-week__grid{grid-template-columns:1fr;}}
 
 /* Neighbourhoods */

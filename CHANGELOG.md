@@ -20,6 +20,14 @@ Why: Jonathan Wallace sent three finished 9:16 talk-to-camera reels and asked fo
 - sitemap.xml: added the three /ask pages; lastmod 2026-12-07 on /ask/, the homepage, /sell.html and the septic blog. llms.txt: three new Straight Answers lines.
 - scripts/build_ask.py was not changed. It still adds Google Fonts preconnect lines to /ask pages and a blank line to llms.txt when run; those side effects were left out of this change.
 
+## 2026-12-07: Town page stats layout
+
+Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.
+- Midland, Penetanguishene, Tiny Township, Tay Township, and Wasaga Beach: removed the Book a home evaluation bar and the September 14 to 20 county strip. The header Price My Home button stays.
+- Under the three stat cards, a small text link points at /market-update-latest (the week of November 23 to 29, 2026). The As of October 2026 date stays.
+- The note that Midland and Penetanguishene are reported together, and that Tay and Tiny are reported together, plus that the figures are averages, now sits in small print in the footer with a plain source line. It is not a prominent link and it is not in schema.
+- scripts/render_town_week.py writes the same card and footer note from data/town-market.json.
+
 ## 2026-12-07: Home-value hero, review cards, award row, byline crop
 
 Why: Jonathan asked for the home-value tool to be the first thing on the page, the way Faris Team leads with an address field. The same change covers the review cards, the award row, the RateMyAgent figure, and the sign-off photo.

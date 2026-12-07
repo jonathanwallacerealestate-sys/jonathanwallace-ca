@@ -8,6 +8,6 @@ Change them in one place and every page updates.
 - families: 500+ families served
 - rating: 4.96 stars on RateMyAgent (16 verified reviews)
 - rank: number one rated agent in Midland and Penetanguishene on RateMyAgent
-- award: 2025 Midland Readers' Choice Award, Best Realtor
+- award: 2025 Midland Readers' Choice Best Realtor. Faris Team Rookie of the Year. Platinum + Masters Club 2026.
 
 CONFIRM: whether any figure should be labelled team versus personal.

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Faris Team Rookie of the Year and Platinum + Masters Club 2026
+
+Why: Jonathan asked to list two Faris Team awards with the existing Readers' Choice award.
+- Trust strip on /home-value.html, the seller-valuation proof line, the Friday email page, and the about and homepage recognition lines now read: 2025 Midland Readers' Choice Best Realtor, Faris Team Rookie of the Year, Platinum + Masters Club 2026. Rookie of the Year has no year added.
+- Person and RealEstateAgent schema `award` is now those three names. The Paul Harris Fellow stays on the about-page Person entry.
+- About copy, the town intros that already named the Readers' Choice award, the interview proof lists, and the stats and brand notes use the same wording.
+
 ## 2026-12-07: Faster first paint, home-value steps, town stats, mobile bar, reviews, listing alerts
 
 Why: seven experience fixes, plus a sharper home-value form modelled on the shape of a multi-step evaluation (address, then contact, then optional details) without an automated price.

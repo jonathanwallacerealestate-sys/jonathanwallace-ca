@@ -1091,6 +1091,18 @@
   force = true
 
 [[redirects]]
+  from = "/mortgage-calculator"
+  to = "/mortgage-calculator.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mortgage-calculator/"
+  to = "/mortgage-calculator.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/communities/midland.html"
   to = "/midland-real-estate/"
   status = 301

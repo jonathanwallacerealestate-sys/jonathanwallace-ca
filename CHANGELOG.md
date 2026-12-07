@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Mortgage calculator
+
+Why: buyers in Midland, Penetanguishene, Tiny, Tay, and Wasaga Beach needed an on-site way to estimate a Canadian fixed-rate payment, default insurance, and Ontario land transfer tax without leaving for a generic calculator.
+- Added /mortgage-calculator.html. Semi-annual compounding (Interest Act, s. 6). Minimum down payment and CMHC premiums, including the price cap below $1,500,000 and the 30-year insured rule for first-time buyers and newly built homes (CMHC Home Start, 0.20 percentage points higher). Ontario land transfer tax with the first-time buyer refund of up to $4,000. Ontario's 8% retail sales tax on the insurance premium is cash at closing and is not added to the mortgage. Stress-test rate is the higher of the contract rate plus 2 percentage points or 5.25%. Toronto's municipal land transfer tax is not included.
+- Linked from the free guides page (the tools area), the buy page, the buyer search page, the Penetanguishene first-time buyer guide, the waterfront buying guide, and the December 9, 2026 Bank of Canada post. Added to sitemap.xml and llms.txt.
+- Not added to the header bar. That bar is already full between tablet and desktop, and a longer label in the shared footer list made the two-column mobile footer wider than the screen.
+- No email-me-the-breakdown control. The site has no existing path that emails a custom breakdown to the visitor, and no new service was added.
+- The live brand fonts are Playfair Display and Nunito Sans, so the page uses those.
+
 ## 2026-12-07: Fix December 9 Bank of Canada card subtitle to North Simcoe
 
 Why: standing Oct 9 rule. Multi-community thumbnails never say "Georgian Bay"; they say "North Simcoe." The daily trending blog card at assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg had the subtitle "what a hike means for georgian bay mortgages." The subtitle is now "what a hike means for north simcoe mortgages," with the same casing, font, size, colours and layout. The scene is unchanged. The post title, H1 and body were left alone. Same filename so OG and card references still work.

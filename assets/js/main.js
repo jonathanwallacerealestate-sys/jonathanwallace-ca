@@ -258,6 +258,8 @@ jwOnIdle(function () {
         tags.push('Ads:' + new Date().toISOString().slice(0, 7));
       }
       if (formName === 'newsletter') tags.push('Newsletter: Weekly');
+      if (data.listing_alert) tags.push('Listing alert: ' + String(data.listing_alert).slice(0, 80));
+      if (String(data.out_of_area || '') === 'yes') tags.push('out_of_area');
       if (data.loc) tags.push('Poster: ' + data.loc);
       if (data.guide) tags.push('Guide: ' + data.guide);
       if (formName === 'vendor-intro') {
@@ -750,6 +752,47 @@ function jwOnIdle(fn) {
   pending.forEach(function (el) { io.observe(el); });
 })();
 
+/* Sticky Call / Text / Book bar, phones only. Listing pages already have their own bar. */
+(function () {
+  if (!document.querySelector('.site-header')) return;
+  if (document.querySelector('.listing-bar') || document.getElementById('jwMobileBar')) return;
+  var nav = document.createElement('nav');
+  nav.id = 'jwMobileBar';
+  nav.className = 'mobile-bar';
+  nav.setAttribute('aria-label', 'Call, text, or book Jonathan Wallace');
+  nav.innerHTML =
+    '<a href="tel:+17054332525" data-ga4="mobile_bar_call" aria-label="Call 705-433-2525">Call</a>'
+    + '<a href="sms:7054332525" data-ga4="mobile_bar_text" aria-label="Text 705-433-2525">Text</a>'
+    + '<a class="mobile-bar__book" href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-ga4="mobile_bar_book" aria-label="Book a home evaluation">Book</a>';
+  document.body.appendChild(nav);
+
+  function place() {
+    var mobile = window.matchMedia('(max-width: 720px)').matches;
+    nav.hidden = !mobile;
+    if (!mobile) {
+      nav.style.bottom = '';
+      return;
+    }
+    var barH = nav.offsetHeight || 64;
+    var lift = 0;
+    var consent = document.getElementById('jwConsent');
+    if (consent) {
+      var box = consent.getBoundingClientRect();
+      var barTop = window.innerHeight - barH;
+      if (box.height > 8 && box.width > 8 && box.bottom > barTop + 1 && box.top < window.innerHeight - 4) {
+        lift = Math.ceil(Math.min(box.height, box.bottom - barTop));
+      }
+    }
+    nav.style.bottom = lift ? lift + 'px' : '0px';
+    if (typeof window.__jwSyncChromePadding === 'function') window.__jwSyncChromePadding();
+  }
+  window.__jwPlaceMobileBar = place;
+  place();
+  window.addEventListener('resize', place);
+  window.addEventListener('scroll', place, { passive: true });
+  document.addEventListener('jw:consent:granted', place);
+})();
+
 /* The Follow Up Boss card is a same-origin iframe named widgetCta.
    Its close control is a 14px div, and clicks on the inner svg were missing it.
    Enlarge that target, and if the widget does not shrink itself, shrink the frame. */
@@ -760,8 +803,14 @@ function jwOnIdle(fn) {
     if (bar && getComputedStyle(bar).position === 'fixed') pad = Math.max(pad, Math.ceil(bar.getBoundingClientRect().height) + 28);
     var frame = document.querySelector('iframe[name="widgetCta"]');
     if (frame && frame.offsetHeight > 60 && frame.offsetWidth > 120) pad = Math.max(pad, frame.offsetHeight + 8);
+    var mobileBar = document.getElementById('jwMobileBar');
+    if (mobileBar && !mobileBar.hidden && window.matchMedia('(max-width: 720px)').matches) {
+      var lift = parseInt(mobileBar.style.bottom, 10) || 0;
+      pad = Math.max(pad, (mobileBar.offsetHeight || 64) + lift);
+    }
     document.body.style.paddingBottom = pad ? pad + 'px' : '';
   }
+  window.__jwSyncChromePadding = syncChromePadding;
   function arm(frame) {
     if (!frame || frame.getAttribute('data-jw-cta') === '1') return;
     var doc;

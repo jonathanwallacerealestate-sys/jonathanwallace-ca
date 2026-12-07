@@ -17,9 +17,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <title>Wasaga Beach Real Estate: The World's Longest Freshwater Beach | Jonathan Wallace</title>
 <meta name="description" content="A local's guide to buying in Wasaga Beach, Ontario, a fast-growing four-season town on the world's longest freshwater beach, minutes from Collingwood and Blue Mountain. Homes, new builds and buyer tips from REALTOR Jonathan Wallace.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/styles.css">
 <link rel="canonical" href="https://jonathanwallace.ca/wasaga-beach-real-estate/">
 <meta property="og:type" content="website">
@@ -270,11 +269,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="page-hero" style="background:linear-gradient(120deg,rgba(20,18,13,.82),rgba(20,18,13,.55)),url('../assets/img/community-wasaga.jpg') center/cover no-repeat;"><div class="wrap"><p class="eyebrow">Georgian Bay communities</p>
+<section class="page-hero page-hero--photo">
+<img class="page-hero__img" src="../assets/img/community-wasaga-800.webp" srcset="../assets/img/community-wasaga-800.webp 800w, ../assets/img/community-wasaga-1600.webp 1600w" sizes="100vw" width="1600" height="893" alt="" fetchpriority="high" decoding="async"><div class="wrap"><p class="eyebrow">Georgian Bay communities</p>
 <h1>Wasaga Beach Real Estate: A Local's Guide to Living and Buying Here</h1>
 <p>The world's longest freshwater beach, a lively four-season town with new development, recreation and strong demand.</p>
 <div class="stack-actions"><a class="btn btn--primary btn--lg" href="../home-value.html" data-ga4="cta_price_my_home">Price my Wasaga Beach home</a><a class="btn btn--ghost-light btn--lg" href="/find-your-home" data-ga4="cta_buy">Start a buyer search</a></div></div></section>
 
+<!-- TOWN WEEK:wasaga -->
+<section class="town-week" aria-labelledby="town-week-wasaga">
+  <div class="wrap">
+    <h2 id="town-week-wasaga">October 2026 in Wasaga Beach</h2>
+    <p class="town-week__asof">As of October 2026</p>
+    <ul class="town-week__grid">
+      <li><span class="town-week__val">$641,623</span><span class="town-week__lab">Average sale price</span></li>
+      <li><span class="town-week__val">51</span><span class="town-week__lab">Average days on market</span></li>
+      <li><span class="town-week__val">122</span><span class="town-week__lab">New listings</span></li>
+    </ul>
+    <p class="town-week__note">The board's report gives the average sale price, not a median. Source: <a href="/blog-market-update-october-2026.html">Faris Team Simcoe County market statistics, October 2026</a>.</p>
+  </div>
+</section>
+<!-- /TOWN WEEK -->
 <div class="eval-bar">
   <a class="btn btn--primary" href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-cta="hub-book-evaluation" data-ga4="book_home_evaluation">Book a home evaluation</a>
 </div>
@@ -350,7 +364,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="btn btn--ghost-light btn--lg" href="/home-tours.html">Watch home tours</a>
     </div>
   </div>
+</div>
+<div class="wrap" style="max-width:640px;margin-top:28px;">
+  <form class="form listing-alert" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you-newsletter.html">
+    <h2 style="font-size:1.45rem;">Get new Wasaga Beach listings by email</h2>
+    <input type="hidden" name="form-name" value="newsletter">
+    <input type="hidden" name="listing_alert" value="Wasaga Beach">
+    <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="new-password"></label></p>
+    <input type="hidden" name="consent_version" value="casl-v3-2026-11-05">
+    <input type="hidden" name="consent_text" value="Yes, email me new Wasaga Beach listings in Jonathan Wallace's weekly Georgian Bay email. Unsubscribe anytime. From Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, 531 King St, Midland, ON L4R 3N6 · jonathan@faristeam.ca">
+    <div class="field"><label for="alert-email-wasaga">Email</label><input id="alert-email-wasaga" type="email" name="email" autocomplete="email" required></div>
+    <label class="consent"><input type="checkbox" name="casl_consent" value="yes" required> <span>Yes, email me new Wasaga Beach listings in Jonathan Wallace's weekly Georgian Bay email. Unsubscribe anytime.<small class="consent__fine">From Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage, 531 King St, Midland, ON L4R 3N6 · jonathan@faristeam.ca · <a href="/privacy.html">Privacy policy</a></small></span></label>
+    <button class="btn btn--primary" type="submit" data-ga4="listing_alert_wasaga">Email me Wasaga Beach listings</button>
+  </form>
+</div>
+</section>
+
+<section class="section"><div class="wrap" style="max-width:820px;">
+<h2>Areas in Wasaga Beach</h2>
+<div class="areas">
+<article><h3>The numbered beach areas</h3><p>The town is organized around numbered beach areas along about 14 kilometres of sand on Nottawasaga Bay. Beach Area 1 and 2 lost much of their commercial strip to a fire, and the town has been working to redevelop that downtown and waterfront.</p></article>
+<article><h3>Inland subdivisions</h3><p>The quieter year-round side of town. Newer subdivisions have filled in beside the original beach cottages, including thousands of new homes off 45th Street.</p></article>
+<article><h3>Nottawasaga River</h3><p>The river winds through town. Some areas near it sit in floodplain zones, so confirm the mapping for the specific lot.</p></article>
+<article><h3>Wasaga Beach Provincial Park and Nancy Island</h3><p>The provincial park and the Nancy Island Historic Site sit alongside the sand. Provincial park land shapes parts of the shoreline.</p></article>
+</div>
 </div></section>
+
+<!-- CLIENT REVIEWS -->
+<section class="section" id="client-reviews">
+<div class="wrap" style="max-width:820px;">
+<h2>What clients have said</h2>
+<div class="review-list">
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.&rdquo;</p></blockquote><figcaption class="quote__by">Daniel Landry · Seller · verified on RateMyAgent</figcaption></figure>
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.&rdquo;</p></blockquote><figcaption class="quote__by">Rachael Bebb · Buyer · verified on RateMyAgent</figcaption></figure>
+<figure class="quote"><div class="stars" aria-hidden="true">★★★★★</div><blockquote><p>&ldquo;Jon was incredibly helpful and knowledgeable right from the very first meeting. As first-time homebuyers we had plenty of questions and were looking for guidance through the process. Once we found a home we wanted to offer on is where Jon's ability really shined, negotiating us to a purchase price we were very happy with. Support continued right through until closing, and sitting in our new home we are very grateful for the work that Jon put in to help us get here.&rdquo;</p></blockquote><figcaption class="quote__by">Shane &amp; Danielle Steenhoek · Buyers · verified on RateMyAgent</figcaption></figure>
+</div>
+</div></section>
+<!-- /CLIENT REVIEWS -->
 <section class="section section--sand"><div class="wrap" style="max-width:820px;">
 <h2>Frequently asked questions about Wasaga Beach real estate</h2>
 <h3 style="margin-top:26px;">Is Wasaga Beach a good place to live year-round?</h3><p>Yes. Once mainly a summer destination, Wasaga Beach is now a four-season town. The 2021 Census counted 24,862 people, up 20.3 percent from 20,675 in 2016, and the community runs roughly half retirees and half younger families. Newer subdivisions have filled in alongside the original beach cottages, thousands of new homes have gone up off 45th Street, and national retailers such as Costco and Starbucks have arrived. Summers on the beach are lively and tourist-driven. Inland subdivisions are the quieter year-round choice. Winter access to skiing at Blue Mountain is part of what the eastern bay towns do not have. Some services are still in Collingwood and Stayner.</p>
@@ -386,6 +436,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>© <span id="year">2026</span> Jonathan Wallace. · <a href="../privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
-<script src="../assets/js/main.js"></script>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

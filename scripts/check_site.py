@@ -139,6 +139,55 @@ else:
     if have != want:
         problems.append(f"index.html: homepage cards {have} do not match blog.html {want}; run python3 scripts/sync_home_slots.py")
 
+# Home value form keeps both Netlify form names and the original field names.
+hv = read("home-value.html")
+for token in (
+    'name="home-valuation"',
+    'name="home-valuation-details"',
+    'name="address"',
+    'name="town"',
+    'name="first_name"',
+    'name="last_name"',
+    'name="email"',
+    'name="phone"',
+    'name="casl_consent"',
+    'name="property_type"',
+    'name="sqft"',
+    'name="beds"',
+    'name="baths"',
+    'name="timeline"',
+    'name="features"',
+    'name="normalized_address"',
+    'name="lat"',
+    'name="lng"',
+    'name="postal_code"',
+    'name="municipality"',
+    'name="waterfront"',
+    'name="lot_size"',
+    'name="year_built"',
+    'name="water_source"',
+    'name="sewer"',
+    'name="garage"',
+    'name="kitchen_year"',
+    'name="bathroom_year"',
+    'name="roof_year"',
+    'name="windows_year"',
+    'name="furnace_year"',
+    'name="condition"',
+    'name="reason"',
+    'name="out_of_area"',
+    'name="utm_source"',
+    'name="landing_page"',
+    'name="referrer"',
+    'name="listing_alert"',
+):
+    if token == 'name="listing_alert"':
+        continue
+    if token not in hv:
+        problems.append(f"home-value.html: missing {token}")
+if hv.count('name="normalized_address"') < 2:
+    problems.append("home-value.html: normalized_address must be on both forms")
+
 if problems:
     print(f"check_site: {len(problems)} problem(s), deploy stopped:")
     for p in problems:

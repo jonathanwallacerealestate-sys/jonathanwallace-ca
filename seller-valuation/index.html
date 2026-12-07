@@ -440,6 +440,11 @@ h1:focus{outline:2px solid var(--gold);outline-offset:4px;}
   .logo{margin-bottom:36px;}
   .thumbs{grid-template-columns:repeat(5,1fr);}
 }
+.award-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;list-style:none;margin:14px 0 0;padding:0;}
+.award-badge{flex:1 1 120px;max-width:160px;display:flex;flex-direction:column;align-items:center;gap:6px;background:#FDFBF7;border:1px solid rgba(30,27,21,.12);border-radius:12px;padding:10px 8px;text-align:center;}
+.award-badge__art:empty{display:none;}
+.award-badge__art img{width:64px;height:64px;object-fit:contain;display:block;}
+.award-badge__name{font-size:.78rem;line-height:1.35;font-weight:700;color:#1B1B1B;}
 </style>
 </head>
 <body>
@@ -460,7 +465,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="card">
       <h1 id="h1a" tabindex="-1">Your free home valuation, from me, within 24 hours</h1>
       <p class="subhead">I look at what's actually selling near you and send you a real number. Not AI, not an online estimate. No obligation.</p>
-      <p class="proof"><span class="proof__stars" aria-hidden="true">★★★★★</span> 4.96 on RateMyAgent, 16 verified reviews<br>2025 Midland Readers' Choice Best Realtor<br>Faris Team Rookie of the Year<br>Platinum + Masters Club 2026</p>
+      <p class="proof"><span class="proof__stars" aria-hidden="true">★★★★★</span> 4.96 on RateMyAgent, 16 verified reviews</p>
+      <ul class="award-row" aria-label="Awards">
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
+        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
+      </ul>
       <form id="leadForm" data-beacon="off" novalidate>
         <input type="hidden" name="campaign_tag" value="Ads:2026-11">
         <p class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="jw_hp_note" id="jwHpNote" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" aria-hidden="true"></label></p>

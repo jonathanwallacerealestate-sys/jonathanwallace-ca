@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Top 10% of Faris Team Agents
+
+Why: Jonathan asked to add one more Faris Team award beside the three already listed, and to show the awards as a badge row that can hold an image later.
+- The fourth name is Top 10% of Faris Team Agents. The other three stay exactly as written.
+- The badge row is on the home-value trust strip, the seller-valuation proof, the about recognition row, the homepage, the Friday email pages, and the interview proof lists. Each badge has an empty art slot. Drop an image inside `award-badge__art` when the official artwork arrives. The about page keeps the existing Readers' Choice emblem in that slot.
+- Person and RealEstateAgent schema `award` arrays include the new name. The Paul Harris Fellow stays first on the about-page Person entry.
+
 ## 2026-12-07: Faris Team Rookie of the Year and Platinum + Masters Club 2026
 
 Why: Jonathan asked to list two Faris Team awards with the existing Readers' Choice award.

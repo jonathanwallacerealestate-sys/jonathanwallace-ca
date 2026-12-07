@@ -7,9 +7,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" as="image" href="/assets/img/hero-home-value-800.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img/hv-hero-poster-1280.jpg" media="(max-width:860px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img/hv-hero-poster-1920.jpg" media="(min-width:861px)" fetchpriority="high">
 <script>document.documentElement.classList.add("js");</script>
-<noscript><style>#hvTownWrap{display:block !important}</style></noscript>
+<noscript><style>#hvTownWrap{display:block !important}.hv-hero__bg{display:none !important}.hv-hero__poster{display:block !important}</style></noscript>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){try{var n=w.postMessage;if(typeof n==='function'&&!n.__jwShield){var wrapped=function(){try{return n.apply(w,arguments);}catch(e){}};wrapped.__jwShield=1;w.postMessage=wrapped;}}catch(e){}w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -21,6 +22,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
 <title>What's My Home Worth? | Georgian Bay Valuation, Jonathan Wallace</title>
 <meta name="description" content="Get a real, local valuation of your Georgian Bay home from Jonathan Wallace. Free, no-obligation market analysis for Midland, Penetanguishene, Tiny, Tay and Wasaga Beach.">
 <link rel="stylesheet" href="assets/css/styles.css">
+<style>
+/* Home-value hero: shorter, looping Georgian Bay background video (draft) */
+.hv-hero{min-height:0;padding:40px 0;}
+.hv-hero__bg,.hv-hero__poster,.hv-hero__poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:0;}
+.hv-hero__poster{display:none;}
+.hv-hero::after{background:linear-gradient(100deg,rgba(14,20,26,.64),rgba(14,20,26,.50) 55%,rgba(14,20,26,.42));}
+@media(max-width:860px){
+  .hv-hero{padding:16px 0 20px;}
+  .hv-hero::after{background:linear-gradient(180deg,rgba(14,20,26,.58),rgba(14,20,26,.50));}
+  .hv-hero__bg,.hv-hero__poster img{object-position:center 40%;}
+}
+@media(prefers-reduced-motion:reduce){
+  .hv-hero__bg{display:none;}
+  .hv-hero__poster{display:block;}
+}
+</style>
+<script>
+(function(){
+var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
+var conn=navigator.connection||{};
+function stop(){var v=document.querySelector('.hv-hero video');if(!v)return;v.pause();v.removeAttribute('autoplay');v.querySelectorAll('source').forEach(function(s){s.remove()});v.load();}
+function start(){var v=document.querySelector('.hv-hero video');if(!v)return;var srcs=v.querySelectorAll('source[data-src]');if(!srcs.length)return;srcs.forEach(function(s){s.src=s.getAttribute('data-src');s.removeAttribute('data-src')});v.load();var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}
+function init(){if(mq.matches||conn.saveData){stop();return;}start();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+if(mq.addEventListener)mq.addEventListener('change',function(){if(mq.matches)stop();});})();
+</script>
 <link rel="canonical" href="https://jonathanwallace.ca/home-value.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jonathanwallace.ca/home-value.html">
@@ -204,7 +231,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <section class="hv-hero" id="valuation">
-<img class="hv-hero__bg" src="assets/img/hero-home-value-800.webp" srcset="assets/img/hero-home-value-800.webp 800w, assets/img/hero-home-value-1400.webp 1400w" sizes="100vw" width="1400" height="612" alt="" fetchpriority="high" decoding="async">
+<video class="hv-hero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/img/hv-hero-poster-1920.jpg" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+<source data-src="assets/video/hv-hero-backup-mobile.webm" type="video/webm" media="(max-width:860px)">
+<source data-src="assets/video/hv-hero-backup-mobile.mp4" type="video/mp4" media="(max-width:860px)">
+<source data-src="assets/video/hv-hero-backup-desktop.mp4" type="video/mp4">
+</video>
+<picture class="hv-hero__poster" aria-hidden="true">
+<source srcset="assets/img/hv-hero-poster-1280.jpg" media="(max-width:860px)">
+<img src="assets/img/hv-hero-poster-1920.jpg" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+</picture>
   <div class="wrap hv-hero__grid">
     <div class="hv-hero__intro">
       <h1>What's your home worth?</h1>

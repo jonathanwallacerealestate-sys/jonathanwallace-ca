@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Home-value hero, shorter with a looping Georgian Bay video (draft, not live)
+
+Why: Jonathan asked for a shorter hero on /home-value.html with a calm, looping background video of Georgian Bay. This is a draft for his review. Nothing is merged or live until he approves the clip in his own words.
+
+- The hero no longer fills the screen on desktop. It is now as tall as its content (about 310 px at 1440 by 900, down from about 830 px). On mobile it stays about the same height, and the address field and Get my value button stay above the fold.
+- The background is a muted, looping 16:9 video (autoplay, playsinline) behind the existing dark overlay. Desktop gets a 1920 by 1080 MP4, mobile (860 px and under) gets a 720p WebM or MP4 chosen by media query on the source tags. A poster JPG shows first.
+- Visitors with reduced motion, data saver on, or JavaScript off see only the poster.
+- The video in this draft is the backup: about 1.4 seconds of Jonathan's own aerial shoreline footage from the Power of Giving reel, slowed and played forward then backward so it loops without a jump. It has no boats. The Artlist version (generated from the same frame, with a boat and a jet ski) is not made yet because Artlist asked for a cost confirmation of 2,200 credits first. To swap it in, upload the Artlist exports under new file names (for example assets/video/hv-hero-artlist-desktop.mp4) and point the source data-src values and poster attributes in home-value.html at them. New names avoid stale cached copies.
+- Every form field, name, id and the form action are unchanged from main.
+
 ## 2026-12-07: Town page stats layout
 
 Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.

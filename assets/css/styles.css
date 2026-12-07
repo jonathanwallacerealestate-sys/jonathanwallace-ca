@@ -521,3 +521,13 @@ a.listing *{pointer-events:none;}
   iframe[name="widgetCta"]{bottom:calc(72px + env(safe-area-inset-bottom)) !important;}
 }
 .btn:focus-visible{outline:3px solid #1B1B1B;outline-offset:2px;}
+
+/* Award badges. The art slot stays empty until an official image is dropped inside it. */
+.award-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;list-style:none;margin:16px 0 0;padding:0;}
+.award-badge{flex:1 1 132px;max-width:180px;display:flex;flex-direction:column;align-items:center;gap:8px;background:#FDFBF7;border:1px solid #EAE4D8;border-radius:12px;padding:12px 10px;text-align:center;}
+.award-badge__art:empty{display:none;}
+.award-badge__art img{width:72px;height:72px;object-fit:contain;display:block;margin:0 auto;}
+.award-badge__name{font-size:.82rem;line-height:1.35;font-weight:700;color:#1B1B1B;}
+.award-badge__name a{color:#1B1B1B;text-decoration:underline;text-underline-offset:2px;}
+.hv-trust .award-row{justify-content:stretch;}
+.hv-trust .award-badge{flex:1 1 100%;max-width:none;flex-direction:row;text-align:left;align-items:center;}

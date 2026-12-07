@@ -3,6 +3,10 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Fix December 9 Bank of Canada card subtitle to North Simcoe
+
+Why: standing Oct 9 rule. Multi-community thumbnails never say "Georgian Bay"; they say "North Simcoe." The daily trending blog card at assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg had the subtitle "what a hike means for georgian bay mortgages." The subtitle is now "what a hike means for north simcoe mortgages," with the same casing, font, size, colours and layout. The scene is unchanged. The post title, H1 and body were left alone. Same filename so OG and card references still work.
+
 ## 2026-12-07: Daily trending blog: Bank of Canada rate decision, December 9, 2026
 
 Why: daily trending real estate blog routine. The Bank of Canada's December 9 decision is the dominant Canadian housing search topic this week (hike odds at 90%, coverage across The Canadian Press, Reuters and The Globe and Mail), and the site's top Search Console query for November 23 to December 6 was "canadian big six bank predictions" (118 impressions). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block with sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

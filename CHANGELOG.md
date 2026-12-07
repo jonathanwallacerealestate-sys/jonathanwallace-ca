@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Daily trending blog: Bank of Canada rate decision, December 9, 2026
+
+Why: daily trending real estate blog routine. The Bank of Canada's December 9 decision is the dominant Canadian housing search topic this week (hike odds at 90%, coverage across The Canadian Press, Reuters and The Globe and Mail), and the site's top Search Console query for November 23 to December 6 was "canadian big six bank predictions" (118 impressions). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block with sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+- New post /blog-bank-of-canada-rate-decision-december-2026 with card image assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg.
+- Added to blog.html (card and ItemList, now 87 items), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
 ## 2026-12-06: Faris Team listings drop one
 
 Why: 24 Laurie Crescent, Barrie is no longer on REALTOR.ca. Confirmed 2026-12-06: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.

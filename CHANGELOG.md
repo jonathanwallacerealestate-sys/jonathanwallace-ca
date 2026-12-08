@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+
+## 2026-12-07: Foreign buyer ban reel: Ontario article behind Jonathan instead of the B.C. one
+
+Why: Jonathan said, "Change the background on the buyer ban to an ontario article, not BC". The reel had a Global News headline about the B.C. housing market behind him.
+
+- Re-rendered the reel from his original green-screen clip (same cuts, same punch-in zooms, same audio and timing) over a new background: the CTV News article "New exemption allows foreign buyers to purchase new homes but will it help affordability?: experts" by Michael Serapio (Canadian Press), published Nov. 8, 2026, https://www.ctvnews.ca/canada/article/ottawa-relaxes-rules-on-foreign-buyers-but-affordability-challenges-still-remain/ . It is built from the live page, with a Toronto condo photo and Ontario's 25 per cent foreign buyer tax in the story. The Faris Team banner stays on top as before.
+- Replaced /assets/video/ask/is-the-foreign-buyer-ban-ending.mp4 (720x1280) and the poster /assets/img/ask/is-the-foreign-buyer-ban-ending.jpg in place. Same page, transcript, titles and paths, so no HTML changed.
+
 ## 2026-12-07: Small pill buttons under the homepage hero headline
 
 Why: Jonathan asked, "Can the current listings, contact me be smaller buttons?" The links under the hero subline were fairly large underlined text.

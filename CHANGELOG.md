@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Private page for 17 Henry Ball Court, Oro-Medonte
+
+Why: Jonathan Wallace asked for the landing page.
+- Added /eval/17-henry-ball-court from the supplied folder, unchanged. Opinion is $950,000 to $1,075,000. Suggested list price is not higher than $1,100,000. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-12-07: Active listings on /listings/ grouped by town and neighbourhood
 
 Why: Jonathan asked to break the active listings into neighbourhoods so people can search more easily.

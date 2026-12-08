@@ -3,6 +3,18 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Active listings on /listings/ grouped by town and neighbourhood
+
+Why: Jonathan asked to break the active listings into neighbourhoods so people can search more easily.
+
+- /listings/ now has filter buttons at the top (All, then Midland, Penetanguishene, Tiny, Tay and Nearby areas, each with a count). Picking Tiny or Tay shows its neighbourhood buttons (Lafontaine, Wyevale, Rural Tiny; Port McNicoll, Victoria Harbour, Waubaushene, Rural Tay). Nearby areas splits by town (Barrie, Blue Mountains, Essa, Georgian Bay, Orillia, Oro-Medonte, Severn).
+- Every group is plain HTML with a heading and an anchor, for example /listings/#lafontaine, so the page reads with no JavaScript and a link opens straight to a group. With JavaScript the buttons are real buttons with aria-pressed, and they wrap on mobile.
+- Jonathan's own listings and the Faris Team cards now sit together in the groups (own cards first). The "Featured this week" block and the "More homes from the Faris Team" section are gone. The intro line is now one short sentence.
+- Neighbourhoods come only from the listing's own page (Community fact) or REALTOR.ca (the bracket in town, or the url community). Nothing is guessed. Streets named Lafontaine or Tiny Beaches stay under Rural Tiny.
+- New data: assets/data/own-listings.json, and a neighbourhood field on every entry in assets/data/faris-team-listings.json. New entries without the field are placed from the bracket in town or the REALTOR.ca url.
+- New scripts/build_listings_index.py builds the cards from the two data files (it runs in the Netlify build before check_site.py, and check_site.py fails if listings/index.html is out of date). assets/js/faris-team-listings.js is removed; assets/js/listings-filter.js replaces it. Listing facts, prices and MLS numbers are unchanged. See "How /listings/ is grouped" in README.md.
+- Daily Faris Team sync: keep editing assets/data/faris-team-listings.json, then run python3 scripts/build_listings_index.py and commit listings/index.html with it.
+
 ## 2026-12-07: Homepage hero now uses the looping Georgian Bay video
 
 Why: Jonathan liked the two-shot Artlist loop on /home-value.html and asked for it as the banner on the main page.

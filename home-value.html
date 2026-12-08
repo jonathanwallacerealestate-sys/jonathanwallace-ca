@@ -22,24 +22,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
 <title>What's My Home Worth? | Georgian Bay Valuation, Jonathan Wallace</title>
 <meta name="description" content="Get a real, local valuation of your Georgian Bay home from Jonathan Wallace. Free, no-obligation market analysis for Midland, Penetanguishene, Tiny, Tay and Wasaga Beach.">
 <link rel="stylesheet" href="assets/css/styles.css">
-<style>
-/* Home-value hero: shorter, looping Georgian Bay background video (draft) */
-.hv-hero{min-height:0;padding:40px 0;}
-.hv-hero__bg,.hv-hero__poster,.hv-hero__poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:0;}
-.hv-hero__poster{display:none;}
-.hv-hero::after{background:linear-gradient(100deg,rgba(14,20,26,.64),rgba(14,20,26,.50) 55%,rgba(14,20,26,.42));}
-@media(max-width:860px){
-  .hv-hero{padding:16px 0 20px;}
-  .hv-hero::after{background:linear-gradient(180deg,rgba(14,20,26,.58),rgba(14,20,26,.50));}
-  .hv-hero__bg,.hv-hero__poster img{object-position:center 40%;}
-}
-.hv-hero #hvAddressNext{min-height:46px;padding:10px 18px;border-radius:8px;font-weight:500;font-size:1rem;line-height:1.2;border-width:1px;}
-@media(max-width:860px){.hv-hero #hvAddressNext{min-height:46px;padding:10px 16px;}}
-@media(prefers-reduced-motion:reduce){
-  .hv-hero__bg{display:none;}
-  .hv-hero__poster{display:block;}
-}
-</style>
+
 <script>
 (function(){
 var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
@@ -244,10 +227,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </picture>
   <div class="wrap hv-hero__grid">
     <div class="hv-hero__intro">
-      <h1>What's your home worth?</h1>
+      <h1>What's my home worth?</h1>
       <p>A local read, not a computer's guess.</p>
     </div>
     <div class="hv-hero__card">
+<form class="hv-go" id="hvGo" action="/home-value.html#start" method="get" data-ga4="hero_address_go">
+  <div class="field hv-address">
+    <label for="hvGoAddress">Home address</label>
+    <input id="hvGoAddress" name="address" type="text" placeholder="123 Bayshore Drive, Midland" autocomplete="off" aria-describedby="hvGoHelp">
+    <p class="form__note" id="hvGoHelp">Condo? Include the unit number.</p>
+  </div>
+  <input type="hidden" name="src" value="home-value">
+  <button class="btn btn--primary btn--block btn--lg" type="submit">Get my value</button>
+</form>
+
+    </div>
+
+    
+  </div>
+<section class="proof hv-hero__stats">
+  <div class="wrap">
+    <div class="proof__grid">
+      <div><div class="stat__num" data-stat="volume">$350M+</div><div class="stat__label">In career sales volume</div></div>
+      <div><div class="stat__num" data-stat="families">500+</div><div class="stat__label">Families served</div></div>
+      <div><div class="stat__num" data-stat="rating">4.97★</div><div class="stat__label">RateMyAgent, as of December 2026</div></div>
+      <div><div class="stat__num" data-stat="rank">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent</div></div>
+    </div>
+  </div>
+</section>
+</section>
+
+<section class="hv-formsec" id="start" aria-label="Home value form">
+  <div class="wrap">
+    <div class="hv-formsec__card">
 <form class="form" id="hvLead" name="home-valuation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
         <input type="hidden" name="form-name" value="home-valuation">
         <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-bwignore="true"></label></p>
@@ -473,7 +485,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 id="hvFinishTitle" tabindex="-1">You're set.</h2>
         <div id="hvFinishIn">
           <h3>What happens next</h3>
-          <p>I personally review live MLS comparables and email your home value within 24 hours. It is a local read, not a robot's guess.</p>
+          <p>I personally review live MLS comparables and email your home value within 24 hours.</p>
           <p><a class="btn btn--primary btn--lg" href="https://calendly.com/jonathan-faristeam/jonathan-wallace-in-home-evaluation-full-cma" data-hv-book data-ga4="hv_book_click">Book an in-home evaluation</a></p>
           <iframe class="hv-cal" id="hvCal" title="Book an in-home evaluation with Jonathan Wallace"></iframe>
         </div>
@@ -496,8 +508,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </form>
       </div>
     </div>
-
-    
   </div>
 </section>
 
@@ -545,16 +555,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </form>
 
 
-<section class="proof section" style="padding-top:28px;padding-bottom:8px;">
-  <div class="wrap">
-    <div class="proof__grid">
-      <div><div class="stat__num" data-stat="volume">$350M+</div><div class="stat__label">In career sales volume</div></div>
-      <div><div class="stat__num" data-stat="families">500+</div><div class="stat__label">Families served</div></div>
-      <div><div class="stat__num" data-stat="rating">4.97★</div><div class="stat__label">RateMyAgent, as of December 2026</div></div>
-      <div><div class="stat__num" data-stat="rank">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent</div></div>
-    </div>
-  </div>
-</section>
 <section class="section section--sand">
   <div class="wrap center"><p class="eyebrow">Why it's better than an algorithm</p><h2>Someone who knows your street</h2></div>
   <div class="wrap grid grid--3" style="margin-top:40px;">
@@ -603,5 +603,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/home-value.js" defer></script>
+<script src="assets/js/hv-hero-go.js" defer></script>
 </body>
 </html>

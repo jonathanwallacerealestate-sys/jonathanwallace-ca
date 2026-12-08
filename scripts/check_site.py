@@ -188,6 +188,12 @@ for token in (
 if hv.count('name="normalized_address"') < 2:
     problems.append("home-value.html: normalized_address must be on both forms")
 
+# /listings/ groups are built from the two listing data files (scripts/build_listings_index.py).
+import subprocess
+_r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "build_listings_index.py"), "--check"], capture_output=True, text=True)
+if _r.returncode != 0:
+    problems.append("listings/index.html is out of date; run python3 scripts/build_listings_index.py (" + _r.stdout.strip() + ")")
+
 if problems:
     print(f"check_site: {len(problems)} problem(s), deploy stopped:")
     for p in problems:

@@ -3,11 +3,12 @@
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (51 after skipping Jonathan's own).",
+  "note": "Full Faris Team set on /listings/ (51 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
     {
       "address": "857 Birchwood Drive",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 439900,
       "beds": "3 + 1",
       "baths": "2",
@@ -19,6 +20,7 @@
     {
       "address": "1780 Methodist Point Road",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 2050000,
       "beds": "1 + 2",
       "baths": "4",
@@ -30,6 +32,7 @@
     {
       "address": "46 Fourth Street",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 499900,
       "beds": "3 + 1",
       "baths": "3",
@@ -41,6 +44,7 @@
     {
       "address": "301 Concession 4 Road E",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 2599900,
       "beds": "",
       "baths": "1",
@@ -52,6 +56,7 @@
     {
       "address": "267 Robins Point Road",
       "town": "Tay (Victoria Harbour)",
+      "neighbourhood": "Victoria Harbour",
       "price": 469000,
       "beds": "3",
       "baths": "2",
@@ -63,6 +68,7 @@
     {
       "address": "301 Concession 4 Road E",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 2599900,
       "beds": "4",
       "baths": "3",
@@ -74,6 +80,7 @@
     {
       "address": "2087 Rumney Road",
       "town": "Tay",
+      "neighbourhood": "Rural Tay",
       "price": 1249999,
       "beds": "3",
       "baths": "3",
@@ -85,6 +92,7 @@
     {
       "address": "308 Russell Street",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 349900,
       "beds": "3",
       "baths": "1",
@@ -96,6 +104,7 @@
     {
       "address": "54 Maple Street",
       "town": "Tay (Victoria Harbour)",
+      "neighbourhood": "Victoria Harbour",
       "price": 1195000,
       "beds": "3 + 1",
       "baths": "3",
@@ -107,6 +116,7 @@
     {
       "address": "88 Nadia Crescent",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 259900,
       "beds": "",
       "baths": "",
@@ -118,6 +128,7 @@
     {
       "address": "91 Maryjane Road",
       "town": "Tiny (Wyevale)",
+      "neighbourhood": "Wyevale",
       "price": 989900,
       "beds": "3 + 2",
       "baths": "4",
@@ -129,6 +140,7 @@
     {
       "address": "5 Scott Street",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 375000,
       "beds": "2",
       "baths": "1",
@@ -140,6 +152,7 @@
     {
       "address": "45 Sheppard Street",
       "town": "Severn (Coldwater)",
+      "neighbourhood": "Coldwater",
       "price": 949900,
       "beds": "3 + 2",
       "baths": "3",
@@ -151,6 +164,7 @@
     {
       "address": "775 Ontario Street",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 599900,
       "beds": "3",
       "baths": "1",
@@ -162,6 +176,7 @@
     {
       "address": "2384 Champlain Road",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 749900,
       "beds": "3",
       "baths": "2",
@@ -173,6 +188,7 @@
     {
       "address": "286 Anne Street N",
       "town": "Barrie (Letitia Heights)",
+      "neighbourhood": "Letitia Heights",
       "price": 649900,
       "beds": "3 + 2",
       "baths": "2",
@@ -184,6 +200,7 @@
     {
       "address": "11 Churchlea Mews",
       "town": "Orillia",
+      "neighbourhood": "",
       "price": 589900,
       "beds": "3",
       "baths": "3",
@@ -195,6 +212,7 @@
     {
       "address": "34 Oakwood Avenue",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 999900,
       "beds": "3",
       "baths": "3",
@@ -206,6 +224,7 @@
     {
       "address": "8485 Highway 93",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 2170000,
       "beds": "",
       "baths": "",
@@ -217,6 +236,7 @@
     {
       "address": "45 Marina Village Drive",
       "town": "Georgian Bay (Baxter)",
+      "neighbourhood": "Baxter",
       "price": 425000,
       "beds": "3",
       "baths": "2",
@@ -228,6 +248,7 @@
     {
       "address": "1490 Champlain Road",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 974900,
       "beds": "2",
       "baths": "2",
@@ -239,6 +260,7 @@
     {
       "address": "301 - 10 Bay Street E",
       "town": "Blue Mountains",
+      "neighbourhood": "",
       "price": 749900,
       "beds": "3",
       "baths": "2",
@@ -250,6 +272,7 @@
     {
       "address": "51 Beck Boulevard",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 649900,
       "beds": "3 + 1",
       "baths": "2",
@@ -261,6 +284,7 @@
     {
       "address": "1 Hallen Drive",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 765000,
       "beds": "3 + 1",
       "baths": "4",
@@ -272,6 +296,7 @@
     {
       "address": "421 Midland Avenue",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 639000,
       "beds": "3",
       "baths": "3",
@@ -283,6 +308,7 @@
     {
       "address": "584 Curry Road",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 375000,
       "beds": "",
       "baths": "",
@@ -294,6 +320,7 @@
     {
       "address": "1499 Tay Point Road",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 244900,
       "beds": "",
       "baths": "",
@@ -305,6 +332,7 @@
     {
       "address": "570 Curry Road",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 399900,
       "beds": "",
       "baths": "",
@@ -316,6 +344,7 @@
     {
       "address": "238 Robins Point Road",
       "town": "Tay (Victoria Harbour)",
+      "neighbourhood": "Victoria Harbour",
       "price": 1259999,
       "beds": "4 + 1",
       "baths": "4",
@@ -327,6 +356,7 @@
     {
       "address": "Lot 9 James Street",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 429900,
       "beds": "",
       "baths": "",
@@ -338,6 +368,7 @@
     {
       "address": "7 Reynolds Road",
       "town": "Tiny (Wyevale)",
+      "neighbourhood": "Wyevale",
       "price": 1589900,
       "beds": "3 + 3",
       "baths": "5",
@@ -349,6 +380,7 @@
     {
       "address": "39 Rosemary Road",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 825000,
       "beds": "3",
       "baths": "2",
@@ -360,6 +392,7 @@
     {
       "address": "193 Gouett Street",
       "town": "Tay",
+      "neighbourhood": "Rural Tay",
       "price": 779900,
       "beds": "3",
       "baths": "3",
@@ -371,6 +404,7 @@
     {
       "address": "19 Bourgeois Beach Road",
       "town": "Tay (Victoria Harbour)",
+      "neighbourhood": "Victoria Harbour",
       "price": 175000,
       "beds": "",
       "baths": "",
@@ -382,6 +416,7 @@
     {
       "address": "207 - 100 Dean Avenue",
       "town": "Barrie (Painswick South)",
+      "neighbourhood": "Painswick South",
       "price": 469900,
       "beds": "2 + 1",
       "baths": "2",
@@ -393,6 +428,7 @@
     {
       "address": "Lt 4 Glenn Howard Court",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 399900,
       "beds": "",
       "baths": "",
@@ -404,6 +440,7 @@
     {
       "address": "Block C Part 2 Tiny Beaches Road N",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 169900,
       "beds": "",
       "baths": "",
@@ -415,6 +452,7 @@
     {
       "address": "Block C Part 3 Tiny Beaches Road N",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 169900,
       "beds": "",
       "baths": "",
@@ -426,6 +464,7 @@
     {
       "address": "418 Concession 13 Road E",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 599900,
       "beds": "",
       "baths": "",
@@ -437,6 +476,7 @@
     {
       "address": "1 Bay Moorings Boulevard",
       "town": "Penetanguishene",
+      "neighbourhood": "",
       "price": 629900,
       "beds": "2",
       "baths": "2",
@@ -448,6 +488,7 @@
     {
       "address": "277 Gloucester Street",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 419000,
       "beds": "3",
       "baths": "2",
@@ -459,6 +500,7 @@
     {
       "address": "1520 Rosemount Road",
       "town": "Tay",
+      "neighbourhood": "Rural Tay",
       "price": 1890000,
       "beds": "4 + 2",
       "baths": "4",
@@ -470,6 +512,7 @@
     {
       "address": "305 Ouida Street",
       "town": "Tay (Waubaushene)",
+      "neighbourhood": "Waubaushene",
       "price": 149000,
       "beds": "",
       "baths": "",
@@ -481,6 +524,7 @@
     {
       "address": "77 Stans Circle",
       "town": "Midland",
+      "neighbourhood": "",
       "price": 105900,
       "beds": "2",
       "baths": "1",
@@ -492,6 +536,7 @@
     {
       "address": "5395 Line 8 N",
       "town": "Oro-Medonte",
+      "neighbourhood": "Rural Oro-Medonte",
       "price": 1329900,
       "beds": "3",
       "baths": "3",
@@ -503,6 +548,7 @@
     {
       "address": "50 Beaufort Crescent",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 1299900,
       "beds": "5",
       "baths": "4",
@@ -514,6 +560,7 @@
     {
       "address": "697 Lafontaine Road E",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 1995000,
       "beds": "3 + 3",
       "baths": "4",
@@ -525,6 +572,7 @@
     {
       "address": "8971 Mckinnon Road",
       "town": "Essa (Angus)",
+      "neighbourhood": "Angus",
       "price": 2999900,
       "beds": "",
       "baths": "",
@@ -536,6 +584,7 @@
     {
       "address": "Ph7 - 111 Worsley Street",
       "town": "Barrie (City Centre)",
+      "neighbourhood": "City Centre",
       "price": 395000,
       "beds": "1 + 1",
       "baths": "1",
@@ -547,6 +596,7 @@
     {
       "address": "Pcl 88-1 Sec M21; Lt 88 Pl M21 Tiny",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 179900,
       "beds": "",
       "baths": "",
@@ -558,6 +608,7 @@
     {
       "address": "Lt 13 Pl 1207 Tiny",
       "town": "Tiny",
+      "neighbourhood": "Rural Tiny",
       "price": 219900,
       "beds": "",
       "baths": "",

@@ -3,6 +3,21 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-08: Removed realtor lingo "CMA" from visitor-facing copy
+
+Why: Removed realtor lingo 'CMA' from visitor-facing copy at Jonathan's request ("Nobody understands the lingo CMA. Change that on the website. That's realtor lingo.").
+
+- Booking button "Book an in-home evaluation (full CMA)" now reads "Book an in-home evaluation" on /contact.html ("Book a time / Pick the door that fits"), /thank-you.html, and the five "which real estate agent should you interview in..." pages (Midland, Penetanguishene, Tay Township, Tiny Township, Wasaga Beach).
+- /blog-selling-your-home-in-midland: "a current comparative market analysis of your specific home" is now "a current, detailed report on what your specific home would sell for"; "The foundation is a comparative market analysis: recent solds..." is now "The foundation is a detailed report on what your home would sell for: recent sales...".
+- /blog/get-ready-to-sell-in-spring/get-your-number/: checklist and HowTo schema "Review a fresh comparative market analysis" is now "Review what homes like yours have recently sold for"; FAQ (visible and FAQPage schema) "we'll go over a fresh comparative market analysis based on..." is now "we'll go over a fresh look at what homes like yours have sold for and...".
+- Printable spring seller checklist PDF (assets/downloads/spring-seller-checklist.pdf): "Review pricing (fresh CMA) with Jonathan" is now "Review a fresh home evaluation with Jonathan".
+- Left alone: the Calendly booking URL slug (.../jonathan-wallace-in-home-evaluation-full-cma), which is Calendly's own event link and is not shown as text, and the noindex AI 30 Days realtor bootcamp kit (ai-30-days/, robots-disallowed) where "CMA prep" is written for agents.
+
+Also: foreign buyer ban reel cache-bust. The reel was swapped in place on Dec 7 (PR #348) to the Ontario CTV background, but the poster still used ?v=2 and the mp4 had no version, so browsers that cached them for 7 days could still show the old B.C. version.
+- Every reference to /assets/img/ask/is-the-foreign-buyer-ban-ending.jpg is now ?v=3 (index.html card, ask/index.html og:image and card, the ask/*.html related cards, and the video's own og:image, JSON-LD thumbnailUrl and poster).
+- The mp4 <source> on ask/is-the-foreign-buyer-ban-ending.html is now ?v=3. The JSON-LD contentUrl is unchanged.
+- scripts/build_ask.py got per-video overrides (POSTER_V_BY_SLUG, VIDEO_V_BY_SLUG) so a rebuild keeps ?v=3 on this video only.
+
 ## 2026-12-08: Daily trending blog: Ontario new home HST rebate ending March 31, 2027
 
 Why: Daily trending blog: Ontario new home HST rebate ending March 31, 2027. Google Trends was rate-limited (HTTP 429), so the topic comes from Ontario 2026 Fall Statement coverage (Torkin Manes via Legal 500, December 1, 2026) and the site's own Search Console queries about new builds and builders in Penetanguishene, Wasaga Beach and North Simcoe. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 8, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

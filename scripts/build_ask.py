@@ -29,6 +29,23 @@ VIDEOS = data["videos"]
 CATS = ["Selling", "Buying", "Market", "Living here"]
 # Bump when posters are re-cut, so the 7-day image cache serves the new ones.
 POSTER_V = "2"
+# Per-video overrides when one poster or video file is swapped in place.
+POSTER_V_BY_SLUG = {"is-the-foreign-buyer-ban-ending": "3"}
+VIDEO_V_BY_SLUG = {"is-the-foreign-buyer-ban-ending": "3"}
+
+
+def poster_v(slug):
+    return POSTER_V_BY_SLUG.get(slug, POSTER_V)
+
+
+def poster_q(slug):
+    v = POSTER_V_BY_SLUG.get(slug)
+    return f"?v={v}" if v else ""
+
+
+def video_q(slug):
+    v = VIDEO_V_BY_SLUG.get(slug)
+    return f"?v={v}" if v else ""
 
 
 def esc(s):
@@ -71,7 +88,7 @@ def video_obj(v):
         "@id": f"{SITE}/ask/{v['slug']}#video",
         "name": v["question"],
         "description": v["short"],
-        "thumbnailUrl": f"{SITE}/assets/img/ask/{v['slug']}.jpg",
+        "thumbnailUrl": f"{SITE}/assets/img/ask/{v['slug']}.jpg{poster_q(v['slug'])}",
         "contentUrl": f"{SITE}/assets/video/ask/{v['slug']}.mp4",
         "uploadDate": v["date"] + "T09:00:00-05:00",
         "duration": iso_duration(v["duration"]),
@@ -128,7 +145,7 @@ PREVIEW_BAR = "" if LIVE else (
 
 def card(v, heading="h3"):
     return f"""<a class="ask-card" href="/ask/{v['slug']}" data-cat="{v['category']}" data-ga4="ask_card_{v['slug']}">
-  <span class="ask-card__frame"><img src="/assets/img/ask/{v['slug']}.jpg?v={POSTER_V}" alt="Jonathan Wallace answering: {esc(v['question'])}" loading="lazy" width="720" height="1280"><span class="ask-card__play" aria-hidden="true"></span><span class="ask-card__time">{mmss(v['duration'])}</span></span>
+  <span class="ask-card__frame"><img src="/assets/img/ask/{v['slug']}.jpg?v={poster_v(v['slug'])}" alt="Jonathan Wallace answering: {esc(v['question'])}" loading="lazy" width="720" height="1280"><span class="ask-card__play" aria-hidden="true"></span><span class="ask-card__time">{mmss(v['duration'])}</span></span>
   <span class="ask-card__cat">{v['category']}</span>
   <{heading} class="ask-card__q">{esc(v['card'])}</{heading}>
 </a>"""
@@ -191,7 +208,7 @@ def build_question(v, others):
         f"{v['question']} | Jonathan Wallace",
         v["short"][:155].rsplit(" ", 1)[0] + "...",
         url,
-        f"{SITE}/assets/img/ask/{v['slug']}.jpg",
+        f"{SITE}/assets/img/ask/{v['slug']}.jpg{poster_q(v['slug'])}",
         schema,
     )
     page += PREVIEW_BAR + HEADER + f"""
@@ -201,8 +218,8 @@ def build_question(v, others):
     <nav class="ask-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/ask/">Straight Answers</a><span>/</span>{v['category']}</nav>
     <div class="ask-q__grid">
       <div class="ask-q__video">
-        <video controls playsinline preload="none" poster="/assets/img/ask/{v['slug']}.jpg?v={POSTER_V}" width="720" height="1280">
-          <source src="/assets/video/ask/{v['slug']}.mp4" type="video/mp4">
+        <video controls playsinline preload="none" poster="/assets/img/ask/{v['slug']}.jpg?v={poster_v(v['slug'])}" width="720" height="1280">
+          <source src="/assets/video/ask/{v['slug']}.mp4{video_q(v['slug'])}" type="video/mp4">
         </video>
       </div>
       <div class="ask-q__body">
@@ -279,7 +296,7 @@ def build_hub():
         "Straight Answers: Georgian Bay Real Estate Questions | Jonathan Wallace",
         "Short, unscripted videos where Jonathan Wallace answers the questions buyers and sellers in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach are asking right now.",
         url,
-        f"{SITE}/assets/img/ask/{VIDEOS[0]['slug']}.jpg",
+        f"{SITE}/assets/img/ask/{VIDEOS[0]['slug']}.jpg?v={poster_v(VIDEOS[0]['slug'])}",
         schema,
     )
     page += PREVIEW_BAR + HEADER + f"""

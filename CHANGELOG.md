@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Homepage hero now uses the looping Georgian Bay video
+
+Why: Jonathan liked the two-shot Artlist loop on /home-value.html and asked for it as the banner on the main page.
+
+- The homepage hero background is now the same muted, looping video (wide drift over the bay, then a closer boat with its wake). It reuses the files in assets/video/hv-hero-artlist-* and assets/img/hv-hero-artlist-poster-*.
+- Desktop gets the 1920 by 1080 MP4, mobile (860 px and under) the 720p WebM or MP4. Reduced motion, data saver, or JavaScript off show only the poster still.
+- The existing dark overlay stays, so the text keeps strong contrast. The headline, copy, buttons and links did not change, and "Price my home" stays above the fold on mobile.
+
 ## 2026-12-07: Home-value hero, shorter with a looping Georgian Bay video
 
 Why: Jonathan asked for a shorter hero on /home-value.html with a calm, looping background video of Georgian Bay. After seeing the first Artlist clips he said they looked fake and the boats were too fast, but the background looked good. He asked for about 5 seconds at that angle with the camera moving, then a cut to a closer boat driving with its wake behind it. This is a draft for his review. Nothing is merged or live until he approves the clip in his own words.

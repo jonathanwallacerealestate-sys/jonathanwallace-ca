@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-08: Daily trending blog: Ontario new home HST rebate ending March 31, 2027
+
+Why: Daily trending blog: Ontario new home HST rebate ending March 31, 2027. Google Trends was rate-limited (HTTP 429), so the topic comes from Ontario 2026 Fall Statement coverage (Torkin Manes via Legal 500, December 1, 2026) and the site's own Search Console queries about new builds and builders in Penetanguishene, Wasaga Beach and North Simcoe. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 8, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+- New post /blog-ontario-new-home-hst-rebate-2027 with card image assets/img/blog-ontario-new-home-hst-rebate-2027-card.jpg.
+- Card image is newly generated in the same type layout as the December 7 card (subtitle says North Simcoe, not Georgian Bay), using today's REALM listing S14240106 (Lot 43 Explorers Landing, Tiny) as loose scene inspiration only. No listing photo or crop is published.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
 ## 2026-12-07: Home-value form changes, "Certified Luxury Agent" award, and rotating reviews
 
 Why: Jonathan's follow-up asks on /home-value.html and the awards list.

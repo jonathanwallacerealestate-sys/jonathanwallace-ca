@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Small pill buttons under the homepage hero headline
+
+Why: Jonathan asked, "Can the current listings, contact me be smaller buttons?" The links under the hero subline were fairly large underlined text.
+
+- On the homepage hero, "Current listings", "Contact" and "Text me" are now small pill buttons: about 13.4 px Nunito Sans (12.8 px on small phones), 6 px by 14 px padding (6 px by 12 px on small phones), a thin gold (#C9A96A) border, a light dark see-through fill and no underline. They sit on one line on desktop and on a 390 px phone.
+- Labels, links and the rest of the hero are unchanged. No form was touched.
+
 ## 2026-12-07: Private page for 17 Henry Ball Court, Oro-Medonte
 
 Why: Jonathan Wallace asked for the landing page.

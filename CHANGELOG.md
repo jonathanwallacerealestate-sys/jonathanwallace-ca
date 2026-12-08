@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Seller valuation asks for the house on step 1
+
+Why: A lead submitted page one only, so Follow Up Boss had an address and nothing about the house. Ads point at /seller-valuation/ with utm_campaign=seller-valuation-2026-11. The old page two opened on "You're all set", so a lot of people never saw that the second page was worth filling in.
+- Step 1, after the address and before the name, now asks bedrooms, bathrooms, approximate finished square footage, and finished basement (Yes or No). Bedrooms, bathrooms, and finished basement are required. Square footage is optional: many owners do not know the number, and a forced guess is worse than a blank. All four go out on the page-one lead payload, keys bedrooms, bathroom_count, sqft, and basement_finish, even when page two is never sent.
+- Those four questions are off page two, so they are not asked twice. Page two no longer sends those keys. basement_finish is now Yes or No. It used to be Finished, Partly finished, or Unfinished, and only when full basement was Yes. sqft is now a whole number such as 1800, or blank. It used to be a range such as 1,200 to 2,500. bedrooms and bathroom_count keep the same choices. The page-two bathrooms chip is labeled Bathroom updates. The key is still bathrooms, and it still means when the bathrooms were updated.
+- Full basement, ensuite, water and sewer, septic and well, roof, furnace, air conditioning, windows, kitchen, flooring, lot size, photos, and planning to sell stay on page two.
+- Both steps show Step 1 of 2 or Step 2 of 2 with a progress bar. After page one sends, page two opens on "Got it! A few more details will sharpen your estimate" and a Continue button. "That's enough for now" leaves without another post. The valuation from page one still goes out. The headline focus ring shows for keyboard focus only, so a tap does not draw a box around the new heading. Consent text, the page-one submit, UTM and click ids, and the GTM, Meta Pixel, and GA4 events are unchanged. /home-value.html and the /eval pages are separate forms and were not changed.
+
 ## 2026-12-07: Town page stats layout
 
 Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.

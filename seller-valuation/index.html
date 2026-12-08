@@ -94,7 +94,8 @@ h1{
   text-align:center;
   color:var(--charcoal);
 }
-h1:focus{outline:2px solid var(--gold);outline-offset:4px;}
+h1:focus{outline:none;}
+h1:focus-visible{outline:2px solid var(--gold);outline-offset:4px;}
 .subhead{
   text-align:center;
   color:var(--muted);
@@ -435,6 +436,67 @@ h1:focus{outline:2px solid var(--gold);outline-offset:4px;}
 .status.is-on{display:block;}
 .status--error{background:rgba(139,46,46,.08);border-color:rgba(139,46,46,.35);color:var(--error);}
 .status--ok{background:rgba(45,90,61,.08);border-color:rgba(45,90,61,.35);color:#2D5A3D;}
+.stepper{margin:0 0 18px;}
+.stepper__label{
+  margin:0 0 8px;
+  text-align:center;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.stepper__track{
+  height:8px;
+  background:var(--ivory-dark);
+  border-radius:8px;
+  overflow:hidden;
+}
+.stepper__fill{
+  display:block;
+  height:100%;
+  width:50%;
+  background:var(--gold);
+  border-radius:8px;
+}
+.stepper--2 .stepper__fill{width:100%;}
+.step-note{
+  text-align:center;
+  color:var(--charcoal);
+  font-size:.95rem;
+  margin:-12px 0 20px;
+  line-height:1.45;
+}
+.step-note + .proof{margin-top:0;}
+.pair{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0 12px;
+}
+.opt{font-weight:600;color:var(--muted);}
+.btn-quiet{
+  display:flex;
+  width:100%;
+  align-items:center;
+  justify-content:center;
+  margin-top:8px;
+  min-height:44px;
+  padding:12px;
+  background:transparent;
+  border:0;
+  color:var(--muted);
+  font-family:var(--sans);
+  font-size:.9rem;
+  font-weight:600;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  cursor:pointer;
+}
+.btn-quiet:hover{color:var(--charcoal);}
+.btn-quiet:disabled{opacity:.55;cursor:not-allowed;}
+@media(max-width:380px){
+  .pair{grid-template-columns:1fr;}
+}
 @media(min-width:720px){
   .shell{padding:40px 24px 64px;}
   .logo{margin-bottom:36px;}
@@ -480,8 +542,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="page is-active" id="page1" aria-labelledby="h1a">
     <div class="card">
+      <div class="stepper">
+        <p class="stepper__label" id="step1Label">Step 1 of 2</p>
+        <div class="stepper__track" role="progressbar" aria-valuemin="1" aria-valuemax="2" aria-valuenow="1" aria-valuetext="Step 1 of 2" aria-labelledby="step1Label">
+          <span class="stepper__fill"></span>
+        </div>
+      </div>
       <h1 id="h1a" tabindex="-1">Your free home valuation, from me, within 24 hours</h1>
       <p class="subhead">I look at what's actually selling near you and send you a real number. Not AI, not an online estimate. No obligation.</p>
+      <p class="step-note">The next page is short. A few more details make the number more accurate. You still get your valuation if you stop after this step.</p>
       <p class="proof"><span class="proof__stars" aria-hidden="true">★★★★★</span> 4.97 on RateMyAgent, 15 verified reviews, as of December 2026</p>
       <form id="leadForm" data-beacon="off" novalidate>
         <input type="hidden" name="campaign_tag" value="Ads:2026-11">
@@ -492,6 +561,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <input id="address" name="address" type="text" placeholder="Street, town" autocomplete="street-address" aria-describedby="addrHelp addrErr">
           <p class="field__err" id="addrErr">Please enter the property address.</p>
           <p class="helper" id="addrHelp">Live in a condo? Include your unit number. Example: 12 Bay St #203, Midland, ON</p>
+        </div>
+        <div class="pair">
+          <div class="field" id="bedroomsField">
+            <label for="bedrooms">Bedrooms</label>
+            <select id="bedrooms" name="bedrooms" required autocomplete="off" aria-required="true" aria-describedby="bedroomsErr">
+              <option value="">Select</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5+">5+</option>
+            </select>
+            <p class="field__err" id="bedroomsErr">Please choose the number of bedrooms.</p>
+          </div>
+          <div class="field" id="bathroomsField">
+            <label for="bathroom_count">Bathrooms</label>
+            <select id="bathroom_count" name="bathroom_count" required autocomplete="off" aria-required="true" aria-describedby="bathroomsErr">
+              <option value="">Select</option>
+              <option value="1">1</option>
+              <option value="1.5">1.5</option>
+              <option value="2">2</option>
+              <option value="2.5">2.5</option>
+              <option value="3">3</option>
+              <option value="3.5+">3.5+</option>
+            </select>
+            <p class="field__err" id="bathroomsErr">Please choose the number of bathrooms.</p>
+          </div>
+        </div>
+        <div class="field" id="sqftField">
+          <label for="sqft">Approximate finished square footage <span class="opt">(optional)</span></label>
+          <input id="sqft" name="sqft" type="number" inputmode="numeric" min="100" max="30000" step="1" placeholder="e.g. 1800" autocomplete="off" aria-required="false" aria-describedby="sqftHelp sqftErr">
+          <p class="field__err" id="sqftErr">Enter a whole number, or leave this blank.</p>
+          <p class="helper" id="sqftHelp">Finished space only, including a finished basement if you have one. A rough number is fine.</p>
+        </div>
+        <div class="field" id="basementFinishField">
+          <label for="basement_finish">Finished basement</label>
+          <select id="basement_finish" name="basement_finish" required autocomplete="off" aria-required="true" aria-describedby="basementFinishErr">
+            <option value="">Select</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+          <p class="field__err" id="basementFinishErr">Please choose Yes or No.</p>
         </div>
         <div class="field" id="nameField">
           <label for="name">Full name</label>
@@ -536,11 +647,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="page" id="page2" aria-labelledby="h1b">
     <div class="card">
-      <div class="thanks-check" aria-hidden="true">✓</div>
-      <h1 id="h1b" tabindex="-1">You're all set</h1>
-      <p class="subhead">You'll hear from me within 24 hours with a true value of your home. No obligation.</p>
+      <div class="stepper stepper--2">
+        <p class="stepper__label" id="step2Label">Step 2 of 2</p>
+        <div class="stepper__track" role="progressbar" aria-valuemin="1" aria-valuemax="2" aria-valuenow="2" aria-valuetext="Step 2 of 2" aria-labelledby="step2Label">
+          <span class="stepper__fill"></span>
+        </div>
+      </div>
+      <div id="stepBridge">
+        <h1 id="h1b" tabindex="-1">Got it! A few more details will sharpen your estimate</h1>
+        <p class="subhead">This page is short. Updates, the lot, and photos if you have them. The closer I am to the house, the more accurate the number. You'll get your valuation either way.</p>
+        <div id="stepBridgeActions">
+          <button class="btn" type="button" id="continueDetails">Continue</button>
+          <button class="btn-quiet" type="button" id="enoughBridge">That's enough for now</button>
+        </div>
+      </div>
 
-      <form id="detailsForm" data-beacon="off" novalidate>
+      <form id="detailsForm" data-beacon="off" novalidate hidden>
         <div class="timing" id="sellTiming">
           <div class="chip-block" id="sellNextYearField">
             <h3 id="sellNextYearLabel">Are you planning to sell in the next year if the price makes sense?</h3>
@@ -559,8 +681,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <div class="optional is-open" id="optionalBlock">
-          <h2 class="optional__title">Want a sharper number? Add details</h2>
-          <p class="optional__hint">Optional. A few taps and photos help me refine your evaluation.</p>
+          <h2 class="optional__title">About the house</h2>
+          <p class="optional__hint">Answer what you know. Skip a line if you're not sure. Photos help if you have them handy.</p>
           <div id="chipMount"></div>
 
           <div class="guide">
@@ -590,11 +712,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <textarea id="extraDetails" name="extra_details" rows="4" autocomplete="off" placeholder="Optional"></textarea>
           </div>
 
-          <button class="btn" type="submit" id="detailsSubmit" style="margin-top:18px;">Send extra details</button>
+          <button class="btn" type="submit" id="detailsSubmit" style="margin-top:18px;">Send these details</button>
+          <button class="btn-quiet" type="button" id="enoughForm">That's enough for now</button>
           <div class="bar" id="bar" aria-hidden="true"><i id="barFill"></i></div>
           <p class="status status--error" id="detailsStatus" role="alert"></p>
         </div>
       </form>
+      <div id="stepDone" hidden>
+        <h1 id="h1done" tabindex="-1">Your valuation is on its way</h1>
+        <p class="subhead">You'll hear from me within 24 hours with a true value of your home. No obligation.</p>
+      </div>
     </div>
   </section>
 
@@ -670,17 +797,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ['ac_age', 'A/C age', AGE],
     ['windows_age', 'Windows age', AGE],
     ['kitchen', 'Kitchen', UPDATE],
-    ['bathrooms', 'Bathrooms', UPDATE],
+    ['bathrooms', 'Bathroom updates', UPDATE],
     ['flooring', 'Flooring', UPDATE],
     ['basement', 'Basement', UPDATE],
     ['septic_well', 'Septic / well (rural)', SEPTIC],
     ['water_sewer', 'Water/sewer', ['Municipal', 'Well', 'Septic', 'Well and septic']],
     ['full_basement', 'Full basement', ['Yes', 'No']],
-    ['basement_finish', 'Basement finish', ['Finished', 'Partly finished', 'Unfinished']],
-    ['bedrooms', 'Bedrooms', ['1', '2', '3', '4', '5+']],
-    ['bathroom_count', 'Bathrooms', ['1', '1.5', '2', '2.5', '3', '3.5+']],
     ['ensuite', 'Ensuite bathroom', ['Yes', 'No']],
-    ['sqft', 'Approx. square footage incl. finished lower level', ['1,200 to 2,500', '2,500 to 3,000', '3,000 to 4,000', '4,000 to 6,000']],
     ['lot_size', 'Lot size', ['Under 0.5 acre', '0.5 to 2 acres', '2 to 5 acres', '5+ acres']]
   ];
   var CHIP_KEYS = GROUPS.map(function (g) { return g[0]; });
@@ -770,6 +893,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function validateLead(form) {
     var checks = [
       [form.address, function (v) { return v.trim().length > 0; }],
+      [form.bedrooms, function (v) { return v !== ''; }],
+      [form.bathroom_count, function (v) { return v !== ''; }],
+      [form.sqft, sqftOk],
+      [form.basement_finish, function (v) { return v === 'Yes' || v === 'No'; }],
       [form.name, function (v) { return v.trim().length > 0; }],
       [form.mobile, phoneOk],
       [form.email, emailOk]
@@ -866,22 +993,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
   }
 
-  function syncFinish() {
-    var block = $('finishBlock');
-    var open = selected.full_basement === 'Yes';
-    if (block) block.hidden = !open;
-    if (!open) {
-      delete selected.basement_finish;
-      if (block) block.querySelectorAll('.chip').forEach(function (chip) { chip.setAttribute('aria-pressed', 'false'); });
-    }
-  }
   function addChips(mount) {
     GROUPS.forEach(function (group) {
       var key = group[0];
       var block = document.createElement('div');
       block.className = 'chip-block';
       block.setAttribute('data-field', key);
-      if (key === 'basement_finish') { block.id = 'finishBlock'; block.hidden = true; }
       var heading = document.createElement('h3');
       heading.id = 'lbl_' + key;
       heading.textContent = group[1];
@@ -904,7 +1021,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           } else {
             delete selected[key];
           }
-          if (key === 'full_basement') syncFinish();
         });
         wrap.appendChild(button);
       });
@@ -951,6 +1067,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   $('idealSellDate').addEventListener('change', function () {
     if (/^\d{4}-\d{2}-\d{2}$/.test(this.value)) setInvalid(this, false);
   });
+  function cleanSqft(value) {
+    return String(value || '').replace(/[,\s]/g, '');
+  }
+  function sqftOk(value) {
+    var v = cleanSqft(value);
+    if (!v) return true;
+    if (!/^\d+$/.test(v)) return false;
+    var n = Number(v);
+    return n >= 100 && n <= 30000;
+  }
   function timingOk() {
     var dateInput = $('idealSellDate');
     var block = $('sellNextYearField');
@@ -1135,6 +1261,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       event_id: 'lead-' + leadId,
       address: form.address.value.trim(),
       town: townFrom(form.address.value),
+      bedrooms: form.bedrooms.value,
+      bathroom_count: form.bathroom_count.value,
+      sqft: cleanSqft(form.sqft.value),
+      basement_finish: form.basement_finish.value,
       name: form.name.value.trim(),
       mobile: form.mobile.value.trim(),
       email: form.email.value.trim(),
@@ -1183,9 +1313,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       return;
     }
     var button = $('detailsSubmit');
+    var skip = $('enoughForm');
     if (button.disabled) return;
     if (!timingOk()) return;
     button.disabled = true;
+    if (skip) skip.disabled = true;
     uploadAll(leadId, button).then(function (stored) {
       var failed = photos.length - stored;
       var body = {
@@ -1202,7 +1334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       var attrFields = attribution();
       Object.keys(attrFields).forEach(function (key) { body[key] = attrFields[key]; });
       CHIP_KEYS.forEach(function (key) {
-        body[key] = key === 'basement_finish' && selected.full_basement !== 'Yes' ? '' : (selected[key] || '');
+        body[key] = selected[key] || '';
       });
       body.sell_next_year = sellNextYear;
       body.ideal_sell_date = sellNextYear === 'Yes' ? ($('idealSellDate').value || '') : '';
@@ -1225,10 +1357,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       });
     }).catch(function () {
       button.disabled = false;
-      button.textContent = 'Send extra details';
+      button.textContent = 'Send these details';
+      if (skip) skip.disabled = false;
       failLine(status, "Your details didn't send. Try again, or text them to ");
     });
   });
+
+  function openDetails() {
+    $('stepBridgeActions').hidden = true;
+    $('detailsForm').hidden = false;
+    $('detailsForm').scrollIntoView({ block: 'start' });
+    $('sellYes').focus();
+  }
+  function finishEarly() {
+    $('stepBridge').hidden = true;
+    $('detailsForm').hidden = true;
+    $('stepDone').hidden = false;
+    $('page2').setAttribute('aria-labelledby', 'h1done');
+    $('h1done').focus();
+    window.scrollTo(0, 0);
+  }
+  $('continueDetails').addEventListener('click', openDetails);
+  $('enoughBridge').addEventListener('click', finishEarly);
+  $('enoughForm').addEventListener('click', finishEarly);
 })();
 </script>
 </body>

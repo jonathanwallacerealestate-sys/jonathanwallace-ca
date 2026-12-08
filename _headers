@@ -291,3 +291,13 @@
   X-Robots-Tag: noindex, nofollow
 /eval/lot-18-lakeland-drive*
   X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/17-henry-ball-court
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court/
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court/*
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court*
+  X-Robots-Tag: noindex, nofollow

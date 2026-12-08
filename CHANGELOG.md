@@ -3,6 +3,20 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-07: Home-value form changes, "Certified Luxury Agent" award, and rotating reviews
+
+Why: Jonathan's follow-up asks on /home-value.html and the awards list.
+
+- Home-value form, step 3: the visible label "2020 or later" now reads "2020 or newer" in the kitchen, bathroom, roof, windows and furnace age questions. Each option's submitted value stays "2020 or later", so leads into Follow Up Boss and the Make scenario do not change.
+- Confirmation step: the heading now reads "We received your request." (the page script used to write "You're set."). The 24-hour review line stays under it. A new line sits above the "Book an in-home evaluation" button: "If an in-person visit feels right for you now, you can book one right into my calendar."
+- The separate Friday email (newsletter) sign-up box on the confirmation step is removed, per Jonathan. The newsletter form is not sent from this page any more. Nothing hidden was added.
+- The required consent checkbox next to the "Email me my home value" button now reads: "I agree to be contacted by Jonathan Wallace about my home's value. By submitting, you agree to get my weekly market update by email. Unsubscribe anytime. (CASL)". The checkbox name and value are unchanged.
+- "Certified Luxury Agent" is added as a badge after the existing awards on every page that shows the award badges (12 badge rows), and to the Person schema "award" list (87 lists) and assets/data/stats.json. Same style, no logo, no certifying body named.
+- Reviews: the homepage and /home-value.html review rows now rotate. A small script (assets/js/reviews-rotate.js) picks 3 reviews at random on load from that page's pool in assets/data/reviews.json. The static HTML still shows 3 RateMyAgent reviews, so no-JS users and crawlers see reviews. The row height is locked before the swap so the page does not jump. The two pools do not overlap:
+  - Homepage pool (7): RateMyAgent Rachael Bebb and Shane & Danielle Steenhoek, plus Google reviews from Matt, Cheryl, Francesco, Carol and vishwas.
+  - Home-value pool (6, seller-leaning): RateMyAgent Daniel Landry, plus Google reviews from Wendy, Ruth, Dan (sellers) and Brenda and Paul (bought and sold).
+  - Google review text comes from Jonathan's Google review card captures (/workspace/google-review-cards/google-reviews-full.json), copied verbatim, long ones trimmed with an ellipsis. Google cards use the same card design with a Google source label. The live Google reviews function is broken (Places API billing is not enabled), so the pool is static.
+
 
 ## 2026-12-07: Foreign buyer ban reel: Ontario article behind Jonathan instead of the B.C. one
 

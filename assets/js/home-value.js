@@ -333,7 +333,7 @@
   function openFinish() {
     var first = (field(lead, "first_name").value || "").trim();
     var outside = field(lead, "out_of_area").value === "yes";
-    document.getElementById("hvFinishTitle").textContent = first ? "You're set, " + first + "." : "You're set.";
+    document.getElementById("hvFinishTitle").textContent = "We received your request.";
     document.getElementById("hvFinishIn").hidden = outside;
     document.getElementById("hvFinishOut").hidden = !outside;
     var frame = document.getElementById("hvCal");

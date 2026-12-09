@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Daily trending blog: CMHC rental market report, vacancy rate highest since 1997
+
+Why: Daily trending blog: CMHC rental market report and rental vacancy rate. Google Trends was rate-limited (HTTP 429) and its Canada and Ontario daily feeds had no real estate terms, so the topic comes from the day's leading Canadian real estate news (CMHC 2026 Rental Market Report, December 8, 2026, covered by CBC News and The Globe and Mail). Search Console showed only an "investment property realtor" query in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 9, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-rental-vacancy-rate-midland-2026 with card image assets/img/blog-rental-vacancy-rate-midland-2026-card.jpg.
+- Card image is newly generated in the same type layout as the December 8 card (subtitle says north simcoe, not Georgian Bay), using today's REALM listing S14244328 (817 Eighth Ave, Tay; another brokerage) as loose scene reference only. No listing photo or crop is published.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
 ## 2026-12-08: Removed realtor lingo "CMA" from visitor-facing copy
 
 Why: Removed realtor lingo 'CMA' from visitor-facing copy at Jonathan's request ("Nobody understands the lingo CMA. Change that on the website. That's realtor lingo.").

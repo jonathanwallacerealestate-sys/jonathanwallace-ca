@@ -80,6 +80,8 @@ exports.handler = async function () {
       })
     };
   } catch (err) {
-    return { statusCode: 200, headers, body: JSON.stringify({ configured: true, error: String(err && err.message || err), reviews: [] }) };
+    console.error('google-reviews', err && err.message || err);
+    // Never cache a failure, and keep Google's error text out of the public response.
+    return { statusCode: 200, headers: Object.assign({}, headers, { 'Cache-Control': 'no-store' }), body: JSON.stringify({ configured: true, error: 'unavailable', reviews: [] }) };
   }
 };

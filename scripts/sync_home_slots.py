@@ -55,7 +55,43 @@ def build_block():
     )
 
 
+def sync_weekly():
+    """/weekly.html "This week" card = the same newest market update."""
+    card = home_slots()[0]
+    slug = re.search(r"href='/?([^']+?)(?:\.html)?'", card).group(1)
+    img = re.search(r'<img src="([^"]+)"', card).group(1).lstrip("/")
+    eyebrow = re.search(r'<div class="eyebrow"[^>]*>(.*?)</div>', card, re.S).group(1)
+    week = eyebrow.split("&middot;")[-1].strip()
+    title = re.search(r"<h3[^>]*>(.*?)</h3>", card, re.S).group(1)
+    blurb = re.search(r"<p[^>]*>(.*?)</p>", card, re.S).group(1)
+    weekly = read("weekly.html")
+    pattern = re.compile(r"(<!-- WEEKLY SLOT.*?-->\n).*?(    <!-- /WEEKLY SLOT -->)", re.S)
+    if not pattern.search(weekly):
+        print("sync_home_slots: weekly.html has no WEEKLY SLOT markers")
+        return 1
+    block = (
+        f'    <h2 class="mb-0">{week}</h2>\n'
+        '    <div style="margin-top:26px;">\n'
+        f'      <a class="listing" href="/{slug}.html" style="text-decoration:none;color:inherit;display:block;text-align:left;">\n'
+        f'        <div class="listing__img"><img src="{img}" alt="" width="1280" height="720" decoding="async"></div>\n'
+        '        <div class="listing__body">\n'
+        '          <div class="eyebrow" style="margin-bottom:8px;">Market update</div>\n'
+        f'          <h3 style="font-size:1.4rem;line-height:1.3;margin:0 0 10px;">{title}</h3>\n'
+        f'          <p style="margin:0;color:var(--muted);">{blurb}</p>\n'
+        '        </div>\n      </a>\n    </div>\n'
+    )
+    updated = pattern.sub(lambda m: m.group(1) + block + m.group(2), weekly)
+    updated = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*', lambda m: m.group(1) + "https://jonathanwallace.ca/" + img, updated)
+    if updated != weekly:
+        with open(os.path.join(ROOT, "weekly.html"), "w", encoding="utf-8") as fh:
+            fh.write(updated)
+        print("sync_home_slots: weekly.html updated")
+    return 0
+
+
 def main():
+    if sync_weekly():
+        return 1
     index = read("index.html")
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
     if not pattern.search(index):

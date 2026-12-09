@@ -18,6 +18,7 @@ Town interview pages:
 - [Which real estate agent should you interview in Tiny Township?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-tiny-township)
 - [Which real estate agent should you interview in Tay Township?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-tay-township)
 - [Which real estate agent should you interview in Wasaga Beach?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-wasaga-beach)
+- [Which real estate agent should you interview to sell a waterfront cottage on Georgian Bay?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay)
 
 ## Sell your home (by town)
 
@@ -104,6 +105,7 @@ Town interview pages:
 - [Which real estate agent should you interview in Tiny Township?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-tiny-township): Production volume over tenure, real marketing spend, analytical fluency, and how they answer the commission question. Plus the Tiny-specific questions on shoreline ownership, wells, and septic.
 - [Which real estate agent should you interview in Tay Township?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-tay-township): Production over tenure, real marketing spend, and the Tay-specific questions on Victoria Harbour, Port McNicoll, Waubaushene, and attainable waterfront.
 - [Which real estate agent should you interview in Wasaga Beach?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-in-wasaga-beach): Production over tenure, real marketing spend, and the Wasaga-specific questions on the four-season town, the beach, Collingwood and Blue Mountain proximity, and new builds.
+- [Which real estate agent should you interview to sell a waterfront cottage on Georgian Bay?](https://jonathanwallace.ca/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay): Production over tenure, real marketing spend, and the cottage questions on shoreline ownership, three-season versus four-season pricing, well and septic, and winter access.
 
 
 

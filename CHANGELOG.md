@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: AI-search (AEO) fixes: who and where on the home page, three town pages, a new cottage page, home-value heading
+
+Why: Research Bot's Dec 9 citation-gap research (ChatGPT names Jonathan for Midland and Penetanguishene interview pages but not Tiny, Tay or Wasaga Beach), approved by Jonathan on Dec 9.
+- Home page: added a visible section just below the hero stats (the address box is still first on screen, and nothing above it moved on mobile or desktop). Heading: "Georgian Bay REALTOR® for Waterfront, Cottage and Home Sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach", plus the first-person opener naming Faris Team Real Estate Brokerage and the five towns. The form heading "What's my home worth?" is unchanged.
+- Tiny Township, Tay Township and Wasaga Beach "which real estate agent should you interview" pages: the first (bold) sentence of the answer block now names Jonathan Wallace, REALTOR® with Faris Team Real Estate Brokerage, and the town. Updated date is December 2026 and Article dateModified is 2026-12-09. No ranking or rating claims were added or changed on these pages.
+- New page /which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay, built on the Tiny Township interview template (answer block, four criteria, seven cottage questions, proof band, eight-question FAQ with FAQPage, Article, BreadcrumbList, RealEstateAgent and Person JSON-LD). It uses existing site photos and links the two existing cottage and waterfront case studies. Its proof line uses the figures confirmed on RateMyAgent on 2026-12-09 (4.97, 15 reviews, #1 in Penetanguishene, #2 in Midland).
+- The new page is linked from the five town interview pages ("Also interviewing" line), the home page and /sell.html interview lines, and /resources.html. Added to sitemap.xml (and lastmod 2026-12-09 for the Tiny, Tay and Wasaga pages), both lists in llms.txt, and a .html to pretty-URL redirect in netlify.toml.
+- /home-value.html: added a visible heading, "Home values in Midland, by Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage", with a two-sentence intro, in its own section below the form. The address box and form are still first.
+- Not changed in this PR: the "#1 in Midland" RateMyAgent wording and the 4.96/16 figures elsewhere on the site. RateMyAgent live on 2026-12-09 shows Jonathan #2 in Midland (9 clients, behind Brian Huma), #1 in Penetanguishene (4 clients), 4.97 from 15 reviews. See the separate PR for that wording.
+
 ## 2026-12-09: Faris Team listings drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca. 5395 Line 8 N, Oro-Medonte is no longer on REALTOR.ca. Confirmed 2026-12-09: it was missing from the office map search, the MLS search for S13754446 lands on a page that says the listing no longer exists, the direct URL 404s, and address searches are empty. No relist.

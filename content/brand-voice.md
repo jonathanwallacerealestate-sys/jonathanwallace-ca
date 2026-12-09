@@ -17,5 +17,5 @@ Honest, local, direct. Show, do not boast. Reach for specific Georgian Bay detai
 
 ## Proof points to weave in (live values in assets/data/stats.json)
 $350M+ in career sales volume. 500+ families served. 4.96 stars on RateMyAgent from 16
-verified reviews. Number one rated agent in Midland and Penetanguishene on RateMyAgent.
+verified reviews. Number one rated agent in Midland and Penetanguishene on RateMyAgent*. *Based on RateMyAgent's Midland agent ranking. Rankings update regularly.
 2025 Midland Readers' Choice Best Realtor. Faris Team Rookie of the Year. Platinum + Masters Club 2026. Top 10% of Faris Team Agents.

@@ -624,3 +624,10 @@ a.listing *{pointer-events:none;}
 .award-row--bar .award-badge__name{font-size:.74rem;line-height:1.3;}
 
 .hv-book-line{margin:14px 0 10px;}
+
+/* Footnote under RateMyAgent ranking claims */
+.jw-fn{display:block;font-size:.78rem;line-height:1.4;font-weight:400;letter-spacing:0;text-transform:none;color:var(--warm-grey,#6B645A);margin-top:6px;}
+p>.jw-fn,li>.jw-fn{margin-top:4px;}
+.hv-hero__stats .jw-fn,.proof .jw-fn,.post-proof .jw-fn,.section--navy .jw-fn,.guide-proof .jw-fn{color:rgba(247,243,236,.78);}
+.hv-hero__stats .jw-fn{font-size:.62rem;margin-top:6px;text-align:center;}
+.post-proof .jw-fn{margin:-6px 0 12px;text-align:center;}

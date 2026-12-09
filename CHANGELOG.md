@@ -13,6 +13,15 @@ Why: Research Bot's Dec 9 citation-gap research (ChatGPT names Jonathan for Midl
 - /home-value.html: added a visible heading, "Home values in Midland, by Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage", with a two-sentence intro, in its own section below the form. The address box and form are still first.
 - Not changed in this PR: the "#1 in Midland" RateMyAgent wording and the 4.96/16 figures elsewhere on the site. RateMyAgent live on 2026-12-09 shows Jonathan #2 in Midland (9 clients, behind Brian Huma), #1 in Penetanguishene (4 clients), 4.97 from 15 reviews. See the separate PR for that wording.
 
+## 2026-12-09: Home page "who and where" block moved off the visible home page
+
+Why: Jonathan (Dec 9, 10:36 AM): "I dont want this text here on the website... add it somewhere else where the AI can find it". The block was the one added earlier today below the home page stats strip.
+- Removed the visible home page section (heading "Georgian Bay REALTOR® for Waterfront, Cottage and Home Sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach" plus the first-person paragraph) from index.html. Nothing is hidden with CSS; the markup is gone. The hero and stats strip are unchanged.
+- Home page RealEstateAgent JSON-LD (#agent): added "description" with the exact paragraph, and "knowsAbout" (waterfront home sales, cottage sales, home sales, Georgian Bay waterfront property, and the five towns). areaServed already listed Midland, Penetanguishene, Tiny Township, Tay Township and Wasaga Beach, and is unchanged.
+- Home page meta description, og:description and twitter:description now read: "Georgian Bay REALTOR®, Faris Team Real Estate Brokerage: waterfront, cottage and home sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach." (148 characters).
+- llms.txt home page entry now carries the same heading facts and the exact paragraph.
+- About page: the same heading and paragraph are now visible copy in a section between "Giving back" and "What I stand for".
+
 ## 2026-12-09: Faris Team listings drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca. 5395 Line 8 N, Oro-Medonte is no longer on REALTOR.ca. Confirmed 2026-12-09: it was missing from the office map search, the MLS search for S13754446 lands on a page that says the listing no longer exists, the direct URL 404s, and address searches are empty. No relist.

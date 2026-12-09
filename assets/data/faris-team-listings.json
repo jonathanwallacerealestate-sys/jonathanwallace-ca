@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (51 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
+  "note": "Full Faris Team set on /listings/ (50 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
     {
       "address": "857 Birchwood Drive",
@@ -532,18 +532,6 @@
       "mls": "S13761402",
       "url": "https://www.realtor.ca/real-estate/30253532/77-stans-circle-midland",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639245611833000000/reb82/highres/2/s13761402_1.jpg"
-    },
-    {
-      "address": "5395 Line 8 N",
-      "town": "Oro-Medonte",
-      "neighbourhood": "Rural Oro-Medonte",
-      "price": 1329900,
-      "beds": "3",
-      "baths": "3",
-      "type": "House",
-      "mls": "S13754446",
-      "url": "https://www.realtor.ca/real-estate/30245520/5395-line-8-n-oro-medonte-rural-oro-medonte",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639244693786930000/reb82/highres/6/s13754446_1.jpg"
     },
     {
       "address": "50 Beaufort Crescent",

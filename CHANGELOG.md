@@ -11,6 +11,16 @@ Why: Jonathan Wallace asked on Dec 9 to tighten the large gaps between sections 
 - Blog posts and market-history pages: body .post-hero padding 72px 0 56px is now clamp(40px,5vw,60px) 0 clamp(30px,4vw,44px) (set from styles.css so no post file changed). Posts with the .post-scope layout: main bottom padding 24px to 8px, .post-foot top margin 56px to 32px and padding 28px/44px to 22px/32px.
 - assets/css/ask.css: .ask-hero padding clamp(40px,6vw,72px) 0 clamp(30px,4.5vw,52px) is now clamp(36px,5vw,56px) 0 clamp(26px,3.5vw,40px); .ask-q bottom padding clamp(28px,4vw,52px) is now clamp(24px,3vw,36px).
 - No page markup, fonts, colours or layouts changed. The home page hero and the home-value address box are untouched.
+## 2026-12-09: December 9 Bank of Canada rate decision blog updated with the result
+
+Why: The Bank of Canada announced its December 9, 2026 rate decision at 9:45 a.m. ET. Its press release says it increased the target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. The December 7 preview post still framed the decision as a question, with markets pricing about a 90% chance of a hike.
+
+- /blog-bank-of-canada-rate-decision-december-2026: the short-answer block now says the Bank raised the policy rate by a quarter point to 2.75%, its second straight increase (52 words, including the label). The question-style title and H1 are unchanged.
+- Stats block is dated December 9, 2026. The policy rate row is 2.75% since December 9, 2026. The market-odds row is now the December 9 decision: hike of 25 basis points, sourced to the Bank of Canada. The big six prime row stays 4.70%, noted as no new prime announced as of December 9, 2026, sourced to RBC's posted prime of 4.700%.
+- Payment section now starts from the hike that happened. The $69 and $55 monthly figures stay, and the arithmetic is still labelled as a simple monthly-compounding illustration, not a rate quote.
+- FAQ answers in the visible Q&A and in FAQPage JSON-LD now state the hike to 2.75% and that no big six prime change has been announced. The next scheduled announcement is January 27, 2027, from the Bank's press release.
+- Byline updated date, article:modified_time and BlogPosting dateModified are December 9, 2026. datePublished stays December 7, 2026.
+- Body sections that still spoke about the decision as upcoming were rewritten to the result: next announcement, why the Bank raised rates, and the earlier case for holding. Meta description, og:description and BlogPosting description no longer cite the 90% odds.
 
 ## 2026-12-09 (10:45 AM): Inside the Numbers December 9 post rewritten as a story (PR #355)
 

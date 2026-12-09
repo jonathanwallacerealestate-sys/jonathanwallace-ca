@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: AI visibility build 1: proof tables and the cost-to-sell page
+
+Why: Jonathan asked for deep research on AI visibility, executed and merged. 2026 studies of how AI picks agents point to countable proof (reviews, years, sales volume, awards) and tables.
+- Six interview pages: a "Jonathan Wallace at a glance" table before "What actually separates agents" (brokerage, home town, career sales, families, award, reviews, a recent result). Dated, linked to the source, and no ranking claim. When the numbers change, change these tables too.
+- New page /cost-to-sell-a-home-midland.html: what a Midland seller pays, line by line, with sources. No commission rate is stated. Linked from the Midland sell page, sitemap.xml and llms.txt.
+- Waterfront cottage interview page: new question on capital gains when selling a cottage (page and FAQ schema), sourced to the CRA.
+- assets/css/styles.css: .glance table style.
+- Left alone on purpose: titles and openings of the Midland and Penetanguishene interview pages, because ChatGPT already names Jonathan Wallace from them; RateMyAgent ranking wording (PRs 354 and 300).
+
 ## 2026-12-09: Council audit: speed, links, privacy, forms and AI-search fixes
 
 Why: Jonathan asked for a council audit of the site for AEO, functionality, code and speed ("leave no stone unturned").

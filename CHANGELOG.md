@@ -20,6 +20,44 @@ Why: Jonathan asked for a council audit of the site for AEO, functionality, code
 - AEO: the Midland and Penetanguishene interview pages open with the sentence pattern approved earlier today for Tiny, Tay and Wasaga Beach; the Midland "how long to sell" answer leads with 44 days (October 2026); FAQ schema answers match the visible answers; two article authors use the #jonathan @id; sitemap lists /listings/.
 - Not changed: RateMyAgent wording and counts (on hold in PRs 354 and 300), tracking tags, colours.
 
+
+## 2026-12-09: Tighter gaps between sections on every page
+
+Why: Jonathan Wallace asked on Dec 9 to tighten the large gaps between sections (the About page showed about 130px of empty space between "Call or text 705-433-2525" and "Giving back"). Audit of 69 pages at 1440px and 390px: two plain sections in a row stacked a full bottom padding on a full top padding (about 104px, plus a trailing paragraph margin), and the hero, footer and ask pages added more on top.
+- assets/css/styles.css: .section padding is now var(--sec-y) = clamp(32px,4vw,52px) (was clamp(28px,4vw,52px)); a plain section directly after a plain section drops its top padding, so the gap is one padding (52px desktop, 36px phone, was 104px and 56px). Next to a coloured band (hero, sand, navy, footer) the plain side uses 65% of that. Same-colour bands touching collapse to one padding. A trailing paragraph or list margin at the end of a section no longer adds space.
+- .page-hero padding clamp(48px,6vw,84px) 0 clamp(36px,5vw,64px) is now clamp(44px,5vw,64px) 0 clamp(32px,4vw,48px). .footer top padding 64px is now 48px; a footer with only the legal line no longer adds a 48px gap above it.
+- Blog posts and market-history pages: body .post-hero padding 72px 0 56px is now clamp(40px,5vw,60px) 0 clamp(30px,4vw,44px) (set from styles.css so no post file changed). Posts with the .post-scope layout: main bottom padding 24px to 8px, .post-foot top margin 56px to 32px and padding 28px/44px to 22px/32px.
+- assets/css/ask.css: .ask-hero padding clamp(40px,6vw,72px) 0 clamp(30px,4.5vw,52px) is now clamp(36px,5vw,56px) 0 clamp(26px,3.5vw,40px); .ask-q bottom padding clamp(28px,4vw,52px) is now clamp(24px,3vw,36px).
+- No page markup, fonts, colours or layouts changed. The home page hero and the home-value address box are untouched.
+## 2026-12-09: December 9 Bank of Canada rate decision blog updated with the result
+
+Why: The Bank of Canada announced its December 9, 2026 rate decision at 9:45 a.m. ET. Its press release says it increased the target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. The December 7 preview post still framed the decision as a question, with markets pricing about a 90% chance of a hike.
+
+- /blog-bank-of-canada-rate-decision-december-2026: the short-answer block now says the Bank raised the policy rate by a quarter point to 2.75%, its second straight increase (52 words, including the label). The question-style title and H1 are unchanged.
+- Stats block is dated December 9, 2026. The policy rate row is 2.75% since December 9, 2026. The market-odds row is now the December 9 decision: hike of 25 basis points, sourced to the Bank of Canada. The big six prime row stays 4.70%, noted as no new prime announced as of December 9, 2026, sourced to RBC's posted prime of 4.700%.
+- Payment section now starts from the hike that happened. The $69 and $55 monthly figures stay, and the arithmetic is still labelled as a simple monthly-compounding illustration, not a rate quote.
+- FAQ answers in the visible Q&A and in FAQPage JSON-LD now state the hike to 2.75% and that no big six prime change has been announced. The next scheduled announcement is January 27, 2027, from the Bank's press release.
+- Byline updated date, article:modified_time and BlogPosting dateModified are December 9, 2026. datePublished stays December 7, 2026.
+- Body sections that still spoke about the decision as upcoming were rewritten to the result: next announcement, why the Bank raised rates, and the earlier case for holding. Meta description, og:description and BlogPosting description no longer cite the 90% odds.
+
+## 2026-12-09 (10:45 AM): Inside the Numbers December 9 post rewritten as a story (PR #355)
+
+Why: Jonathan said the blog posts had become hard to read, reading like stacked random facts rather than a story someone would sit and read for 3 to 5 minutes. Clarification: stats may stay in the body if explained in simple terms.
+
+- Body of /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 rewritten in first person as a flowing story (about 975 words, byline now says ~5 min read): opening on the 9:45 decision and why it matters on Georgian Bay, one short "In short" summary sentence naming Jonathan and Faris Team, Bank reasoning with Macklem quote and plain-words restatement, economists who agreed, economists who wanted a hold, what comes next, what it means for variable, HELOC, fixed and 2027 renewals with Jonathan's own payment math explained, then his take and a soft invitation. No subheadings in the body, no bullet lists, no stats block or short-answer box.
+- Dense detail moved to the Q&A at the bottom: 8 questions (decision, reasons, economists who agreed, economists who wanted a hold, what next, variable payment math, fixed rates, 2027 renewals), answer-first, sources linked. FAQPage JSON-LD matches the 8 visible questions.
+- Title, URL slug, card image and series label unchanged, so the Buffer social drafts still point to the same page.
+- check_site.py passes.
+
+## 2026-12-09: Inside the Numbers: Bank of Canada raised the rate to 2.75%, what the economists are saying
+
+Why: Jonathan asked for today's Inside the Numbers post to be the after-the-decision breakdown of what economists say about the December 9 Bank of Canada decision (+25 bps to 2.75%). It does not repeat the December 7 post (odds, 1.13% vs 3.2% history, oil, big-city sales, power of sale, delinquencies, jobs, savings) or the December 9 preview (payment math at $500,000 and $400,000). Sources are named and linked inline: Globe and Mail live updates and Reuters (December 9), Canadian Press via BNN Bloomberg, Global News, Dow Jones via Morningstar, Canadian Mortgage Trends, ING, TD Economics via FXStreet, nesto.ca. Written at 10:00 a.m. ET, before Governor Macklem's 10:30 press conference and before big six bank economists' written reactions were indexed; a refresh can add both.
+
+- New post /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 (series label series-inside-the-numbers, isPartOf the series, FAQPage JSON-LD mirror) with card image assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-card.jpg (same plate and type as the December 7 card, new subtitle).
+- Social crops for Buffer drafts: assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-social-4x5.jpg (1080x1350, instagram and facebook) and -social-16x9.jpg (1200x675, linkedin and google business).
+- Added to blog.html (card directly under the skill-managed latest market update slot, and ItemList position 2), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+- December 7 post now links to this one (update line under its FAQ and a Keep reading link).
+- Payment figures are Jonathan's own arithmetic (monthly compounding, 25 years; $450,000 at 4.00% to 4.25% and 4.75%; HELOC $100,000 interest-only; $380,000 renewal over 20 years at 2.50% to 4.50% and 4.00%), stated as assumptions on the page.
 ## 2026-12-09: AI-search (AEO) fixes: who and where on the home page, three town pages, a new cottage page, home-value heading
 
 Why: Research Bot's Dec 9 citation-gap research (ChatGPT names Jonathan for Midland and Penetanguishene interview pages but not Tiny, Tay or Wasaga Beach), approved by Jonathan on Dec 9.

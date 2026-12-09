@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Faris Team listings drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca. 5395 Line 8 N, Oro-Medonte is no longer on REALTOR.ca. Confirmed 2026-12-09: it was missing from the office map search, the MLS search for S13754446 lands on a page that says the listing no longer exists, the direct URL 404s, and address searches are empty. No relist.
+- Removed 5395 Line 8 N, Oro-Medonte, MLS S13754446 (REALTOR.ca ID 30245520).
+- Faris Team cards on /listings/ go from 51 to 50. The file updated date is 2026-12-09, and the file note count is 50. No other listings changed. Jonathan Wallace's own listings are unchanged.
+- 47 Georgias Walk, Tay (REALTOR.ca ID 30565959, MLS S14229432) is still on the office search and is still skipped as one of Jonathan Wallace's own listings.
+
 ## 2026-12-09: Daily trending blog: CMHC rental market report, vacancy rate highest since 1997
 
 Why: Daily trending blog: CMHC rental market report and rental vacancy rate. Google Trends was rate-limited (HTTP 429) and its Canada and Ontario daily feeds had no real estate terms, so the topic comes from the day's leading Canadian real estate news (CMHC 2026 Rental Market Report, December 8, 2026, covered by CBC News and The Globe and Mail). Search Console showed only an "investment property realtor" query in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 9, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

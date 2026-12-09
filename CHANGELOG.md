@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Inside the Numbers: Bank of Canada raised the rate to 2.75%, what the economists are saying
+
+Why: Jonathan asked for today's Inside the Numbers post to be the after-the-decision breakdown of what economists say about the December 9 Bank of Canada decision (+25 bps to 2.75%). It does not repeat the December 7 post (odds, 1.13% vs 3.2% history, oil, big-city sales, power of sale, delinquencies, jobs, savings) or the December 9 preview (payment math at $500,000 and $400,000). Sources are named and linked inline: Globe and Mail live updates and Reuters (December 9), Canadian Press via BNN Bloomberg, Global News, Dow Jones via Morningstar, Canadian Mortgage Trends, ING, TD Economics via FXStreet, nesto.ca. Written at 10:00 a.m. ET, before Governor Macklem's 10:30 press conference and before big six bank economists' written reactions were indexed; a refresh can add both.
+
+- New post /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 (series label series-inside-the-numbers, isPartOf the series, FAQPage JSON-LD mirror) with card image assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-card.jpg (same plate and type as the December 7 card, new subtitle).
+- Social crops for Buffer drafts: assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-social-4x5.jpg (1080x1350, instagram and facebook) and -social-16x9.jpg (1200x675, linkedin and google business).
+- Added to blog.html (card directly under the skill-managed latest market update slot, and ItemList position 2), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+- December 7 post now links to this one (update line under its FAQ and a Keep reading link).
+- Payment figures are Jonathan's own arithmetic (monthly compounding, 25 years; $450,000 at 4.00% to 4.25% and 4.75%; HELOC $100,000 interest-only; $380,000 renewal over 20 years at 2.50% to 4.50% and 4.00%), stated as assumptions on the page.
+
 ## 2026-12-09: Daily trending blog: CMHC rental market report, vacancy rate highest since 1997
 
 Why: Daily trending blog: CMHC rental market report and rental vacancy rate. Google Trends was rate-limited (HTTP 429) and its Canada and Ontario daily feeds had no real estate terms, so the topic comes from the day's leading Canadian real estate news (CMHC 2026 Rental Market Report, December 8, 2026, covered by CBC News and The Globe and Mail). Search Console showed only an "investment property realtor" query in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 9, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

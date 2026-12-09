@@ -644,3 +644,5 @@ body .post-scope .post-foot{margin-top:32px;padding-top:22px;padding-bottom:32px
 .section>.wrap>p:last-child,.section>.wrap>ul:last-child,.split>div:last-child>:last-child{margin-bottom:0;}
 /* Short footers (legal line only) do not need the 48px gap above the legal line. */
 .footer>.footer__legal:first-child{margin-top:0;border-top:none;padding-top:0;}
+/* Blog posts in the .post-scope layout end with .post-foot (outside main): cut its dead space after main. */
+body .post-scope>.post-foot{margin-top:0;padding-top:20px;padding-bottom:24px;}

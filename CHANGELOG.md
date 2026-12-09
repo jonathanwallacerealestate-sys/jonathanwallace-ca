@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: RateMyAgent Midland ranking claim: asterisk and footnote (per Jonathan)
+
+Why: Jonathan asked to keep the existing wording and add an asterisk and a footnote instead of rewriting the claim.
+- Every "number one rated in Midland (and Penetanguishene)" RateMyAgent claim now ends with an asterisk, with this footnote next to it: "*Based on RateMyAgent's Midland agent ranking. Rankings update regularly." Visible pages get a small footnote line (proof bands get one line under the four cards). Meta tags, JSON-LD and image alt text carry the asterisk, and the footnote is added inside the same string. llms.txt and the content/*.md notes carry it on the same line. Wording, the 4.96 rating and the 16-review counts are unchanged.
+- Flag: RateMyAgent live on 2026-12-09 shows Jonathan #2 in Midland (9 clients, behind Brian Huma), #1 in Penetanguishene (4 clients), 4.97 from 15 reviews. The footnote does not make "#1 in Midland" accurate today.
+- New .jw-fn style in assets/css/styles.css.
+
 ## 2026-12-09: Faris Team listings drop one
 
 Why: daily Faris Team listings sync with REALTOR.ca. 5395 Line 8 N, Oro-Medonte is no longer on REALTOR.ca. Confirmed 2026-12-09: it was missing from the office map search, the MLS search for S13754446 lands on a page that says the listing no longer exists, the direct URL 404s, and address searches are empty. No relist.

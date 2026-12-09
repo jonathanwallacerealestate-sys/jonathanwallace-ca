@@ -1344,6 +1344,12 @@
   force = true
 
 [[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay.html"
+  to = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/which-real-estate-agent-should-you-interview-in-wasaga-beach.html"
   to = "/which-real-estate-agent-should-you-interview-in-wasaga-beach"
   status = 301

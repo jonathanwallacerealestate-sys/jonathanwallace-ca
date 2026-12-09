@@ -5,7 +5,7 @@
 [build]
   publish = "."
   # Homepage cards sync from blog.html, then the pre-deploy check stops the deploy if a publish step was skipped (see scripts/check_site.py)
-  command = "python3 scripts/sync_home_slots.py && python3 scripts/build_listings_index.py && python3 scripts/check_site.py && node scripts/test_ai30.mjs"
+  command = "python3 scripts/sync_home_slots.py && python3 scripts/build_listings_index.py && python3 scripts/check_site.py && node scripts/test_ai30.mjs && (python3 scripts/finalize_build.py || echo finalize_build skipped)"
   functions = "netlify/functions"
 
 # Pretty URLs / basic hardening headers
@@ -15,6 +15,7 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), payment=(), usb=()"
 
 # Self-hosted fonts. Filenames change when the files change.
 [[headers]]
@@ -27,12 +28,6 @@
   for = "/.netlify/functions/latest-videos"
   [headers.values]
     Cache-Control = "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400"
-
-# Cache the Google reviews API at the edge (refresh daily, serve stale meanwhile)
-[[headers]]
-  for = "/.netlify/functions/google-reviews"
-  [headers.values]
-    Cache-Control = "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
 
 # Keep llms.txt readable as plain text at both the root and well-known paths
 [[headers]]
@@ -50,6 +45,100 @@
 #   from = "/listings"
 #   to = "https://your-idx-provider.example/search"
 #   status = 302
+
+# Keep Netlify from rewriting about.html links to /about, which then 301s back to about.html
+# on every click. scripts/finalize_build.py points links at the canonical URL instead.
+[build.processing.html]
+  pretty_urls = false
+
+# Photo resizing (scripts/finalize_build.py). REALTOR.ca photos on /listings/ are allowed as a source.
+[images]
+  remote_images = ["https://cdn\\.realtor\\.ca/.*"]
+
+# Internal working files live in this repo but are not website pages.
+[[redirects]]
+  from = "/CHANGELOG.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/HANDOFF.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/STRATEGY-BLUEPRINT.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tests/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/content/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/watches/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/data/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
 
 # NOTE: Netlify Forms are auto-detected from the data-netlify="true" attribute
 # on each <form>. Submissions appear in the Netlify dashboard under "Forms".

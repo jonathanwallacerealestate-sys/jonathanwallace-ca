@@ -274,6 +274,8 @@
     post(lead).then(function (r) {
       if (!r.ok) throw new Error("post");
       leadSent = true;
+      btn.disabled = false;
+      lead.setAttribute("data-beacon", "off"); /* already in the CRM: going Back must not send it twice */
       track("hv_contact_submit", { out_of_area: field(lead, "out_of_area").value || "" });
       show(step3);
       track("hv_details_step");
@@ -321,10 +323,20 @@
     var btn = document.getElementById("hvDetailsDone");
     btn.disabled = true;
     copyDetails();
-    post(details).then(function () {
+    var old = document.getElementById("hvDetailsErr");
+    if (old) old.remove();
+    post(details).then(function (r) {
+      if (!r.ok) throw new Error("post");
       track("hv_details_complete");
       openFinish();
-    }).catch(function () { openFinish(); });
+    }).catch(function () {
+      btn.disabled = false;
+      var err = document.createElement("p");
+      err.id = "hvDetailsErr";
+      err.setAttribute("role", "alert");
+      err.textContent = "Those details didn't send. Please try again, or press \"Not sure, skip\". Your request itself is already in.";
+      btn.parentNode.parentNode.insertBefore(err, btn.parentNode);
+    });
   });
 
   document.getElementById("hvSkip").addEventListener("click", function () { openFinish(); });
@@ -361,7 +373,8 @@
       e.preventDefault();
       var btn = news.querySelector("button");
       btn.disabled = true;
-      post(news).then(function () {
+      post(news).then(function (r) {
+        if (!r.ok) throw new Error("post");
         document.getElementById("hvNewsThanks").hidden = false;
       }).catch(function () { btn.disabled = false; });
     });

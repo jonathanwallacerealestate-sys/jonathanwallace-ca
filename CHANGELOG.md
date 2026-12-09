@@ -3,6 +3,24 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Council audit: speed, links, privacy, forms and AI-search fixes
+
+Why: Jonathan asked for a council audit of the site for AEO, functionality, code and speed ("leave no stone unturned").
+- New last build step, scripts/finalize_build.py. It runs on Netlify's build copy only, after check_site.py, so nobody has to do anything on new pages. Do not run it before committing (use --check to test).
+  - Links: nav and body links go straight to the canonical URL. Netlify was rewriting about.html links to /about, which then 301ed back to about.html on nearly every click. [build.processing.html] pretty_urls is now false.
+  - Photos: srcset through Netlify Image CDN, so phones get phone-sized WebP. Originals and src are untouched; a failed resize falls back to the original.
+  - Form labels are connected to their fields, a skip link is added, and sitemap lastmod follows each page's dateModified.
+- Hero (index.html, home-value.html): the poster is now a WebP picture under the video. Phones were downloading both the 1280 and the 1920 JPG.
+- Cookie notice on phones is fixed to the bottom, so it no longer pushes the page down after it loads. Wording, choices and consent behaviour are unchanged.
+- /weekly.html was stuck on Oct 26 to Nov 1. scripts/sync_home_slots.py now syncs its card from blog.html in every build.
+- Internal files (CHANGELOG.md, the other .md files, /scripts, /netlify, /tests, /content, /watches, /data, /tools, package files) now return 404 on the public site.
+- /home-value.html: going Back from step 3 no longer leaves a dead button or sends a second lead, and the "Send the details" button now shows an error if the details did not send.
+- google-reviews function: failures are no longer cached and Google's error text is no longer public.
+- Phones: long buttons wrap, so resources, vendors, buy and home tours are no longer wider than the screen.
+- AEO: the Midland and Penetanguishene interview pages open with the sentence pattern approved earlier today for Tiny, Tay and Wasaga Beach; the Midland "how long to sell" answer leads with 44 days (October 2026); FAQ schema answers match the visible answers; two article authors use the #jonathan @id; sitemap lists /listings/.
+- Not changed: RateMyAgent wording and counts (on hold in PRs 354 and 300), tracking tags, colours.
+
+
 ## 2026-12-09: Tighter gaps between sections on every page
 
 Why: Jonathan Wallace asked on Dec 9 to tighten the large gaps between sections (the About page showed about 130px of empty space between "Call or text 705-433-2525" and "Giving back"). Audit of 69 pages at 1440px and 390px: two plain sections in a row stacked a full bottom padding on a full top padding (about 104px, plus a trailing paragraph margin), and the hero, footer and ask pages added more on top.

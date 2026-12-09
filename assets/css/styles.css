@@ -655,3 +655,11 @@ body .post-scope .post-foot{margin-top:32px;padding-top:22px;padding-bottom:32px
 .footer>.footer__legal:first-child{margin-top:0;border-top:none;padding-top:0;}
 /* Blog posts in the .post-scope layout end with .post-foot (outside main): cut its dead space after main. */
 body .post-scope>.post-foot{margin-top:0;padding-top:20px;padding-bottom:24px;}
+
+/* Proof and cost tables (Dec 9, 2026) */
+.glance{width:100%;border-collapse:collapse;margin:8px 0 34px;font-size:1rem;background:#FDFBF7;}
+.glance caption{text-align:left;font-family:"Playfair Display",Georgia,serif;font-size:1.25rem;font-weight:700;padding:0 0 10px;color:#1B1B1B;}
+.glance th,.glance td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid rgba(138,131,120,.3);line-height:1.45;}
+.glance th{font-weight:700;color:#1B1B1B;width:34%;}
+.glance thead th{background:#1B1B1B;color:#F7F3EC;width:auto;}
+.glance td a{color:#1B1B1B;font-weight:700;text-decoration:underline;text-underline-offset:2px;}

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Weekly market update, November 30 to December 6, 2026
+
+Why: the weekly post from Jeff Barr's stats, approved by Jonathan. The November monthly review publishes separately on December 10.
+- New post /blog-market-update-nov-30-dec-6-2026.html with its card image.
+- blog.html: new post in the latest market update slot, November 23 to 29 moved to the top of the archive, Blog ItemList rebuilt. Homepage and weekly.html cards synced.
+- sitemap.xml, llms.txt and the /market-update-latest redirects updated.
+
 ## 2026-12-09: AI visibility build 1: proof tables and the cost-to-sell page
 
 Why: Jonathan asked for deep research on AI visibility, executed and merged. 2026 studies of how AI picks agents point to countable proof (reviews, years, sales volume, awards) and tables.

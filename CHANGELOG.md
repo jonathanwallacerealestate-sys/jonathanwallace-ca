@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09 (10:45 AM): Inside the Numbers December 9 post rewritten as a story (draft PR #355, not merged)
+
+Why: Jonathan said the blog posts had become hard to read, reading like stacked random facts rather than a story someone would sit and read for 3 to 5 minutes. Clarification: stats may stay in the body if explained in simple terms.
+
+- Body of /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 rewritten in first person as a flowing story (about 975 words, byline now says ~5 min read): opening on the 9:45 decision and why it matters on Georgian Bay, one short "In short" summary sentence naming Jonathan and Faris Team, Bank reasoning with Macklem quote and plain-words restatement, economists who agreed, economists who wanted a hold, what comes next, what it means for variable, HELOC, fixed and 2027 renewals with Jonathan's own payment math explained, then his take and a soft invitation. No subheadings in the body, no bullet lists, no stats block or short-answer box.
+- Dense detail moved to the Q&A at the bottom: 8 questions (decision, reasons, economists who agreed, economists who wanted a hold, what next, variable payment math, fixed rates, 2027 renewals), answer-first, sources linked. FAQPage JSON-LD matches the 8 visible questions.
+- Title, URL slug, card image and series label unchanged, so the Buffer social drafts still point to the same page.
+- check_site.py passes.
+
 ## 2026-12-09: Inside the Numbers: Bank of Canada raised the rate to 2.75%, what the economists are saying
 
 Why: Jonathan asked for today's Inside the Numbers post to be the after-the-decision breakdown of what economists say about the December 9 Bank of Canada decision (+25 bps to 2.75%). It does not repeat the December 7 post (odds, 1.13% vs 3.2% history, oil, big-city sales, power of sale, delinquencies, jobs, savings) or the December 9 preview (payment math at $500,000 and $400,000). Sources are named and linked inline: Globe and Mail live updates and Reuters (December 9), Canadian Press via BNN Bloomberg, Global News, Dow Jones via Morningstar, Canadian Mortgage Trends, ING, TD Economics via FXStreet, nesto.ca. Written at 10:00 a.m. ET, before Governor Macklem's 10:30 press conference and before big six bank economists' written reactions were indexed; a refresh can add both.

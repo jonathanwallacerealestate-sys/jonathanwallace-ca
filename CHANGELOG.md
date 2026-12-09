@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-09: Tighter gaps between sections on every page
+
+Why: Jonathan Wallace asked on Dec 9 to tighten the large gaps between sections (the About page showed about 130px of empty space between "Call or text 705-433-2525" and "Giving back"). Audit of 69 pages at 1440px and 390px: two plain sections in a row stacked a full bottom padding on a full top padding (about 104px, plus a trailing paragraph margin), and the hero, footer and ask pages added more on top.
+- assets/css/styles.css: .section padding is now var(--sec-y) = clamp(32px,4vw,52px) (was clamp(28px,4vw,52px)); a plain section directly after a plain section drops its top padding, so the gap is one padding (52px desktop, 36px phone, was 104px and 56px). Next to a coloured band (hero, sand, navy, footer) the plain side uses 65% of that. Same-colour bands touching collapse to one padding. A trailing paragraph or list margin at the end of a section no longer adds space.
+- .page-hero padding clamp(48px,6vw,84px) 0 clamp(36px,5vw,64px) is now clamp(44px,5vw,64px) 0 clamp(32px,4vw,48px). .footer top padding 64px is now 48px; a footer with only the legal line no longer adds a 48px gap above it.
+- Blog posts and market-history pages: body .post-hero padding 72px 0 56px is now clamp(40px,5vw,60px) 0 clamp(30px,4vw,44px) (set from styles.css so no post file changed). Posts with the .post-scope layout: main bottom padding 24px to 8px, .post-foot top margin 56px to 32px and padding 28px/44px to 22px/32px.
+- assets/css/ask.css: .ask-hero padding clamp(40px,6vw,72px) 0 clamp(30px,4.5vw,52px) is now clamp(36px,5vw,56px) 0 clamp(26px,3.5vw,40px); .ask-q bottom padding clamp(28px,4vw,52px) is now clamp(24px,3vw,36px).
+- No page markup, fonts, colours or layouts changed. The home page hero and the home-value address box are untouched.
 ## 2026-12-09: December 9 Bank of Canada rate decision blog updated with the result
 
 Why: The Bank of Canada announced its December 9, 2026 rate decision at 9:45 a.m. ET. Its press release says it increased the target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. The December 7 preview post still framed the decision as a question, with markets pricing about a 90% chance of a hike.

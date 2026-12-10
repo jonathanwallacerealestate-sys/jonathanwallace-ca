@@ -325,12 +325,68 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="section section--navy">
   <div class="wrap center"><p class="eyebrow">My promise to you</p><h2>A risk-free listing, and the marketing to back it</h2><p style="max-width:60ch;margin:0 auto;">List your Tay Township home with Jonathan Wallace and you get a personal, risk-free guarantee, one point of contact, and a full-service marketing package built to sell for more.</p></div>
-  <div class="wrap steps" style="margin-top:44px;">
-    <div class="step"><h3>A risk-free guarantee</h3><p>If you are ever not happy with my service, you can cancel the listing and pay nothing. I am paid only when your home sells for a price you are happy with.</p></div>
-    <div class="step"><h3>Premium photography and video</h3><p>Magazine-quality photography and cinematic video, because most buyers shop online first and presentation drives price.</p></div>
-    <div class="step"><h3>3D tours and floor plans</h3><p>A 3D virtual tour plus accurate floor plans with measurements, so buyers can picture themselves and their furniture in your home.</p></div>
-    <div class="step"><h3>Industry-leading marketing</h3><p>Professional staging, custom feature books, aerial, and broad online and paid exposure, plus a private network of qualified buyers who can preview your home before MLS.</p></div>
+  <div class="wrap promise-grid" style="margin-top:44px;">
+    <button type="button" class="promise-card" data-promise="guarantee" aria-haspopup="dialog" data-ga4="promise_guarantee">
+      <span class="promise-card__img"><img src="assets/img/sell-promise-guarantee-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async"></span>
+      <span class="promise-card__body"><span class="promise-card__num">01</span><span class="promise-card__h">A risk-free guarantee</span><span class="promise-card__p">If you are ever not happy with my service, you can cancel the listing and pay nothing. I am paid only when your home sells for a price you are happy with.</span><span class="promise-card__more">See what's included &rarr;</span></span>
+    </button>
+    <button type="button" class="promise-card" data-promise="photo-video" aria-haspopup="dialog" data-ga4="promise_photo-video">
+      <span class="promise-card__img"><img src="assets/img/sell-promise-photo-video-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async"></span>
+      <span class="promise-card__body"><span class="promise-card__num">02</span><span class="promise-card__h">Premium photography and video</span><span class="promise-card__p">Magazine-quality photography and cinematic video, because most buyers shop online first and presentation drives price.</span><span class="promise-card__more">See what's included &rarr;</span></span>
+    </button>
+    <button type="button" class="promise-card" data-promise="floor-plans" aria-haspopup="dialog" data-ga4="promise_floor-plans">
+      <span class="promise-card__img"><img src="assets/img/sell-promise-floor-plans-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async"></span>
+      <span class="promise-card__body"><span class="promise-card__num">03</span><span class="promise-card__h">3D tours and floor plans</span><span class="promise-card__p">A 3D virtual tour plus accurate floor plans with measurements, so buyers can picture themselves and their furniture in your home.</span><span class="promise-card__more">See what's included &rarr;</span></span>
+    </button>
+    <button type="button" class="promise-card" data-promise="marketing" aria-haspopup="dialog" data-ga4="promise_marketing">
+      <span class="promise-card__img"><img src="assets/img/sell-promise-marketing-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async"></span>
+      <span class="promise-card__body"><span class="promise-card__num">04</span><span class="promise-card__h">Industry-leading marketing</span><span class="promise-card__p">Professional staging, custom feature books, aerial, and broad online and paid exposure, plus a private network of qualified buyers who can preview your home before MLS.</span><span class="promise-card__more">See what's included &rarr;</span></span>
+    </button>
   </div>
+  <dialog class="promise-dlg" id="promise-guarantee" aria-labelledby="promise-guarantee-h">
+    <button type="button" class="promise-dlg__x" aria-label="Close">&times;</button>
+    <img src="assets/img/sell-promise-guarantee-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async">
+    <div class="promise-dlg__body">
+      <p class="eyebrow">01 · My promise to you</p>
+      <h3 id="promise-guarantee-h">A risk-free guarantee</h3>
+      <p class="promise-dlg__lead">Choosing an agent should not feel like a gamble, so I take the gamble out of it.</p>
+      <ul><li>If you are ever not happy with my service, you can cancel the listing and pay nothing.</li><li>I am paid only when your home sells for a price you are happy with.</li><li>You deal with one person from start to finish: me. I price your home, guide the strategy, negotiate your offers and manage the sale through to closing.</li><li>It keeps me accountable to deliver, and it takes the fear out of the biggest decision in the process: which agent to trust with your home.</li></ul>
+      <p class="promise-dlg__cta"><a class="btn btn--primary" href="#valuation" data-ga4="promise_guarantee_value">Get my home's value</a><a href="/blog-how-your-home-gets-sold">How your home gets sold</a></p>
+    </div>
+  </dialog>
+  <dialog class="promise-dlg" id="promise-photo-video" aria-labelledby="promise-photo-video-h">
+    <button type="button" class="promise-dlg__x" aria-label="Close">&times;</button>
+    <img src="assets/img/sell-promise-photo-video-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async">
+    <div class="promise-dlg__body">
+      <p class="eyebrow">02 · My promise to you</p>
+      <h3 id="promise-photo-video-h">Premium photography and video</h3>
+      <p class="promise-dlg__lead">Nearly every buyer starts online, so this is where a sale is won or lost.</p>
+      <ul><li>Your home is professionally staged first, using your own furniture, so it shows its best in person and on screen.</li><li>Magazine-quality photography, shot properly, not on a phone.</li><li>Cinematic video plus aerial photo and video, so buyers see the home, the lot and the neighbourhood around it.</li><li>A dedicated YouTube home tour in the same series Georgian Bay buyers already watch every week.</li></ul>
+      <p class="promise-dlg__cta"><a class="btn btn--primary" href="#valuation" data-ga4="promise_photo-video_value">Get my home's value</a><a href="/blog-how-your-home-gets-sold">How your home gets sold</a></p>
+    </div>
+  </dialog>
+  <dialog class="promise-dlg" id="promise-floor-plans" aria-labelledby="promise-floor-plans-h">
+    <button type="button" class="promise-dlg__x" aria-label="Close">&times;</button>
+    <img src="assets/img/sell-promise-floor-plans-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async">
+    <div class="promise-dlg__body">
+      <p class="eyebrow">03 · My promise to you</p>
+      <h3 id="promise-floor-plans-h">3D tours and floor plans</h3>
+      <p class="promise-dlg__lead">Buyers want to know how a home lives before they walk through the door.</p>
+      <ul><li>A 3D virtual tour buyers can walk through room by room, from anywhere.</li><li>Accurate floor plans with measurements, so buyers can check whether their furniture fits and how the rooms connect.</li><li>Buyers moving up from the city can tour your home properly before they make the drive.</li><li>The buyers who book a showing already know the layout works for them.</li></ul>
+      <p class="promise-dlg__cta"><a class="btn btn--primary" href="#valuation" data-ga4="promise_floor-plans_value">Get my home's value</a><a href="/blog-how-your-home-gets-sold">How your home gets sold</a></p>
+    </div>
+  </dialog>
+  <dialog class="promise-dlg" id="promise-marketing" aria-labelledby="promise-marketing-h">
+    <button type="button" class="promise-dlg__x" aria-label="Close">&times;</button>
+    <img src="assets/img/sell-promise-marketing-800.webp" width="800" height="597" alt="" loading="lazy" decoding="async">
+    <div class="promise-dlg__body">
+      <p class="eyebrow">04 · My promise to you</p>
+      <h3 id="promise-marketing-h">Industry-leading marketing</h3>
+      <p class="promise-dlg__lead">The system that goes to work the day you list with me.</p>
+      <ul><li>Professional staging using your own furniture.</li><li>Custom feature books go out the day your home hits the market, so buyers keep connecting with your home after the showing ends.</li><li>Broad online and paid exposure, plus a private network of active, qualified buyers who can preview your home before it reaches MLS.</li><li>Buyer questions answered fast, seven days a week, by phone, text, email or live chat, so no interested buyer is left waiting.</li></ul>
+      <p class="promise-dlg__cta"><a class="btn btn--primary" href="#valuation" data-ga4="promise_marketing_value">Get my home's value</a><a href="/blog-how-your-home-gets-sold">How your home gets sold</a></p>
+    </div>
+  </dialog>
 </section>
 
 <section class="section">
@@ -407,5 +463,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/hv-hero-go.js" defer></script>
 <script src="/assets/js/reviews-rotate.js" defer></script>
+<script src="/assets/js/promise-cards.js" defer></script>
 </body>
 </html>

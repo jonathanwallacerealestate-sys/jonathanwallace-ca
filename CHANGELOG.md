@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Daily trending blog: REMAX 2027 Housing Outlook, buyers borrowing less than their full approval
+
+Why: Daily trending blog: REMAX Canada 2027 Housing Outlook (buyers borrowing below their maximum mortgage approval). Google Trends' Canada and Ontario daily feeds had no real estate terms (sports, celebrity and weather only), so the topic comes from the day's leading Canadian real estate news. The Bank of Canada hike and big-bank prime story was skipped because the site already covers it (December 9 rate decision post, Inside the Numbers post, November big six prime post). Search Console showed mortgage-rate and septic queries in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 10, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-full-mortgage-approval-midland-2027 with card image assets/img/blog-full-mortgage-approval-midland-2027-card.jpg.
+- Card image is newly generated in the same type layout as the December 9 card (subtitle says north simcoe, not Georgian Bay), using today's REALM listing S14247338 (418 Dominion Ave, Midland; Sutton Group Incentive Realty Inc., another brokerage) as loose scene reference only (older brick home). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+- Fixed blog.html BreadcrumbList: "Blog" is position 2 again. Earlier daily-blog runs had bumped it to 4 by mistake while renumbering the ItemList.
+
 ## 2026-12-09: Weekly market update, November 30 to December 6, 2026
 
 Why: the weekly post from Jeff Barr's stats, approved by Jonathan. The November monthly review publishes separately on December 10.

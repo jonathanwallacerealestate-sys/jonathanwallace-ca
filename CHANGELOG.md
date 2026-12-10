@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Full mortgage approval post rewritten, no other brokerages
+
+Why: Jonathan Wallace does not want blogs to use other real estate brokerages as resources, and said the posts are clunky with percentages and hard for everyday people to read.
+- /blog-full-mortgage-approval-midland-2027: every REMAX reference is gone (copy, stats box, Q&A, links, meta, schema). Rewritten as a short plain-language story with a credit card comparison. The stats box is removed. Sources are now government pages only. Same URL, title and card image.
+- blog.html card, homepage card and llms.txt blurb updated to match.
+- Both rules added to the standing rules below, so the daily trending blog follows them.
+
 ## 2026-12-10: Private comparables page for 2 Joshua Court, Orillia
 
 Why: Jonathan Wallace asked for a page in the private evaluation format, with no letter of opinion, to walk a client through the home and the sold comparables photo by photo.
@@ -810,6 +817,8 @@ Why: Visited evaluation for Michael Cory Denholm and Vanessa West. Jonathan view
 - `scripts/test_ai30.mjs`: the pace-lock check used fixed Nov 10 timestamps, so from Nov 11 the lock had expired, the test failed and every Netlify deploy failed (PR #237 deploy preview and its production deploy). The check now uses timestamps relative to the build time. No site behaviour changed. Reason: unblock deploys so the Faris Team listings removal from PR #237 goes live.
 
 ## Standing rules for anyone editing the site
+- Blog sources (Jonathan Wallace, Dec 10, 2026): never use or name another real estate brokerage as a source in a blog post (REMAX, Royal LePage, Century 21 and so on: no reports, surveys, outlooks or agent quotes). National and local news are fine. If a topic depends on a brokerage's report, pick another topic. Brokerage attribution on listing pages stays.
+- Blog writing (Jonathan Wallace, Dec 9 and 10, 2026): write for everyday people, not engineers. Story first, short sentences, common words, easy real-life examples. Avoid percentages; say it in dollars or plain words. No stats box in a regular post. This applies to the daily trending blog too. Full version: project SOP SOPs/blog-building-sop.md.
 - Brand: Midnight Estate. Charcoal #1B1B1B, champagne gold #C9A96A (accent only), ivory #F7F3EC. No pure white (#fff); ivory is the lightest tone. Headlines in Playfair Display only (DEC-20261022-01), body and labels in Nunito Sans. No Source Serif or Inter.
 - Blog card thumbnails are never a header at the top of an article (DEC-20261012-01). The article opens on kicker, title, byline and intro; the card can sit lower in the body.
 - Byline is "Jonathan Wallace, REALTOR®" (DEC-20261022-02). No em dashes in headers or written copy (DEC-20261021-13). Footer column titles are p.footer__h, not h4, so page headings stay in order.

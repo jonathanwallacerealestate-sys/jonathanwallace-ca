@@ -90,14 +90,6 @@
 /assets/img/spring-guide/*
   X-Robots-Tag: noindex, nofollow
 
-# Hidden Meta ad landing. Not in the nav or sitemap.
-/seller-valuation
-  X-Robots-Tag: noindex, nofollow
-/seller-valuation/
-  X-Robots-Tag: noindex, nofollow
-/seller-valuation/index.html
-  X-Robots-Tag: noindex, nofollow
-
 # Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
 /eval/188-old-mill-road
   X-Robots-Tag: noindex, nofollow

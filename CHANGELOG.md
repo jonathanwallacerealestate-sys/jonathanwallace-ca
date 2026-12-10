@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Blog page "market hub" block replaced with a Friday newsletter sign-up
+
+Why: Jonathan Wallace said the "Every Wednesday / weekly Georgian Bay market hub" block was awkward and inaccurate, since nothing happens on Wednesdays and blogs go up all the time. He wanted a call to action to join the Friday newsletter instead.
+- blog.html: the hub card and its "Open the weekly market hub" button are gone. In their place is a slim dark band, "Get the market in your inbox every Friday", with an inline email field, a "Join the Friday email" button and the standard CASL consent checkbox. It posts to the existing Netlify "newsletter" form (same fields and consent text as /newsletter.html), with loc=blog so blog sign-ups can be told apart. Stacks on mobile.
+- No gradient or drop shadow on the band. /weekly.html is unchanged and still reachable from the market update posts.
+
 ## 2026-12-10: Rate hike thumbnail on the December 9 economists post
 
 Why: both Inside the Numbers posts showed the same card. Jonathan Wallace asked for the rate increase post to use the Rate Hike thumbnail, matching the November one.

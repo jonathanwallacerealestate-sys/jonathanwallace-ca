@@ -8,6 +8,7 @@ Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this befor
 Why: Jonathan Wallace said the two-step valuation page shouldn't be hidden ("That's the best one"). It had been noindex, nofollow as an ads-only landing page, so it could not earn organic visits.
 - _headers: the X-Robots-Tag noindex rules for /seller-valuation are removed.
 - seller-valuation/index.html: robots meta is now index, follow.
+- Search title and description now name Midland, Penetanguishene and Tiny, the three towns Jonathan wants to own. Nothing visible on the page changed.
 - Added to sitemap.xml and llms.txt. No change to the form, its fields or where leads go.
 
 ## 2026-12-10: November 2026 monthly market review and town snapshots

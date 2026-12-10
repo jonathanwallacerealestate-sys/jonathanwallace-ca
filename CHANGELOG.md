@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Sell page header is now an Artlist video
+
+Why: Jonathan Wallace is giving each top tab its own Artlist header video, like the homepage boats. First one: Sell, an all-brick 2010s bungalow with a double garage at golden hour, slow push-in, no water. He asked to see it live before deciding on a drone-style version.
+- sell.html: the static hero photo is replaced by a muted 9-second loop (assets/video/sell-hero-desktop.mp4, 1080p, 2 MB; sell-hero-mobile.mp4, 720p) with a matching still (assets/img/sell-hero-poster-1920/1280.webp) that shows first and stays for reduced-motion and data-saver visitors. The loop crossfades its last second into its first so there is no jump.
+- styles.css: new .page-hero--video rules. The dark wash fades left to right, so it sits behind the headline and leaves the house bright. Phones get a light even wash. Other pages unchanged.
+- The five town sell pages still use the old photo.
+
 ## 2026-12-10: Sell pages: "My promise to you" cards get moving Artlist images and detail pop-ups
 
 Why: Jonathan Wallace wanted the four promise cards to have Artlist images with a little movement, stay clickable with the basics showing, and open the details of each promise, adding motion to the site without slowing it down.

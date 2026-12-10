@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Sell pages: "My promise to you" cards get moving Artlist images and detail pop-ups
+
+Why: Jonathan Wallace wanted the four promise cards to have Artlist images with a little movement, stay clickable with the basics showing, and open the details of each promise, adding motion to the site without slowing it down.
+- sell.html and the five town sell pages: each card now has an Artlist image (Nano Banana 2, blue hour, December, average family home, no text, people or house numbers) above the same number, title and short text, plus "See what's included". Images are 800 px WebP, 48 to 63 KB each, lazy-loaded. The movement is a slow CSS drift (18 s, staggered per card), so no video files load. It switches off for visitors who ask for reduced motion.
+- Clicking a card opens a pop-up (native dialog, assets/js/promise-cards.js) with the image, a one-line lead, four plain points and two links: Get my home's value (jumps to the hero box) and How your home gets sold. The pop-up wording comes from the existing copy on /blog-how-your-home-gets-sold and the sell page; no new claims.
+- Files: assets/img/sell-promise-{guarantee,photo-video,floor-plans,marketing}-800.webp. No gradient or shadow on the cards.
+
 ## 2026-12-10: Sell pages: compact stats, three rotating reviews up top, shorter hero
 
 Why: Jonathan Wallace wanted the stats band on the sell pages to match the smaller homepage version, three revolving reviews right under it, the reviews at the bottom of the page gone so they show only once, and the "You get a complete ... marketing plan" sentence out of the header.

@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Rate hike thumbnail on the December 9 economists post
+
+Why: both Inside the Numbers posts showed the same card. Jonathan Wallace asked for the rate increase post to use the Rate Hike thumbnail, matching the November one.
+- /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 now uses assets/img/blog-bank-of-canada-rate-hike-economists-december-2026-card.jpg, the same image as his December 10 LinkedIn post. Blog card and share image only. Title and copy unchanged.
+
 ## 2026-12-10: New thumbnail for the mortgage approval post
 
 Why: the old card said "2027 Housing Outlook", the name of another brokerage's report, and Jonathan Wallace asked for a more appropriate title.

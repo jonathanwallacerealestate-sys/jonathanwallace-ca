@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Sell pages: compact stats, three rotating reviews up top, shorter hero
+
+Why: Jonathan Wallace wanted the stats band on the sell pages to match the smaller homepage version, three revolving reviews right under it, the reviews at the bottom of the page gone so they show only once, and the "You get a complete ... marketing plan" sentence out of the header.
+- sell.html and the five town sell pages: the proof band now uses the homepage stats (same figures and data-stat hooks, smaller type), followed by a row of three review cards that reshuffles on every visit (assets/js/reviews-rotate.js, drawing from all 13 reviews in assets/data/reviews.json). Swipeable row on phones.
+- sell.html: the "What clients have said" section at the bottom is removed. The town pages had no bottom reviews.
+- Hero intro sentence removed on all six pages; the headline goes straight to the See the plan / Text me links and the valuation box.
+- reviews-rotate.js: data-review-pool accepts more than one pool name, separated by spaces. Homepage and /home-value behave as before.
+
 ## 2026-12-10: Sell pages lead with the two-step valuation box; long valuation form removed
 
 Why: Jonathan Wallace wanted the sell page's call to action right at the top and as simple as the homepage's, and the long nine-field valuation form gone from the site, replaced by the simple two-step flow.

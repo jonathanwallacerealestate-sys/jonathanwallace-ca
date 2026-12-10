@@ -671,3 +671,13 @@ body .post-scope>.post-foot{margin-top:0;padding-top:20px;padding-bottom:24px;}
 .sell-hero__card-h{font-family:var(--serif);font-size:1.25rem !important;color:#1B1B1B !important;margin:0 0 10px !important;line-height:1.25;}
 .page-hero .hv-hero__card .form__note{color:var(--muted);font-size:.85rem;}
 @media(max-width:860px){.sell-hero__grid{grid-template-columns:1fr;gap:14px;}.sell-hero__intro > p:not(.eyebrow){display:none;}.sell-hero__intro h1{font-size:1.75rem;margin-bottom:0;}.page-hero:has(.sell-hero__grid){padding:22px 0 24px;}}
+
+/* Sell pages: compact stats like the homepage, then 3 rotating reviews (2026-12-10) */
+.sell-proof{background:#1B1B1B;padding:16px 0 30px;}
+.sell-proof .proof__grid{gap:8px 20px;align-items:start;}
+.sell-proof .stat__num{font-size:clamp(1.2rem,2vw,1.55rem);}
+.sell-proof .stat__label{font-size:.68rem;letter-spacing:.06em;line-height:1.25;margin-top:3px;color:rgba(247,243,236,.95);}
+.sell-proof .review-row{margin-top:22px;}
+@media(max-width:860px){.sell-proof .proof__grid{grid-template-columns:repeat(2,1fr);}}
+.sell-proof .review-row{min-height:0 !important;align-items:start;}
+@media(max-width:760px){.sell-proof .review-row{display:grid;grid-auto-flow:column;grid-auto-columns:86%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;}.sell-proof .review-card{scroll-snap-align:start;}}

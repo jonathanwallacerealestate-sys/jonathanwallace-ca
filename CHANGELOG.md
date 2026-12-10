@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: /seller-valuation/ is open to search engines
+
+Why: Jonathan Wallace said the two-step valuation page shouldn't be hidden ("That's the best one"). It had been noindex, nofollow as an ads-only landing page, so it could not earn organic visits.
+- _headers: the X-Robots-Tag noindex rules for /seller-valuation are removed.
+- seller-valuation/index.html: robots meta is now index, follow.
+- Added to sitemap.xml and llms.txt. No change to the form, its fields or where leads go.
+
 ## 2026-12-10: November 2026 monthly market review and town snapshots
 
 Why: the monthly post from Jeff Barr's November stats, approved by Jonathan to publish a day after the weekly.

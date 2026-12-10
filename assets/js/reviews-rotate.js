@@ -30,7 +30,8 @@
   fetch('/assets/data/reviews.json', { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.reviews) return;
     Array.prototype.forEach.call(rows, function (row) {
-      var pool = d.reviews.filter(function (r) { return r.pool === row.getAttribute('data-review-pool'); });
+      var pools = (row.getAttribute('data-review-pool') || '').split(/\s+/);
+      var pool = d.reviews.filter(function (r) { return pools.indexOf(r.pool) !== -1; });
       var n = d.show || 3;
       if (pool.length < n) return;
       var pick = shuffle(pool.slice()).slice(0, n);

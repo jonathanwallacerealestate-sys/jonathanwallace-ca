@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Private comparables page for 2 Joshua Court, Orillia
+
+Why: Jonathan Wallace asked for a page in the private evaluation format, with no letter of opinion, to walk a client through the home and the sold comparables photo by photo.
+- Added /eval/2-joshua-court: the home, then 12 sales from his December 10, 2026 REALM email, newest first. Every listing photo is included at up to 1280 px, and on this page the photo viewer shows the whole photo instead of cropping it. No opinion of value, client name, PDFs or downloads.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-12-10: /seller-valuation/ is open to search engines
 
 Why: Jonathan Wallace said the two-step valuation page shouldn't be hidden ("That's the best one"). It had been noindex, nofollow as an ads-only landing page, so it could not earn organic visits.

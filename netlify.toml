@@ -1957,3 +1957,22 @@
   to = "/eval/17-henry-ball-court"
   status = 301
   force = true
+
+# Private client page (2 Joshua Court, Orillia).
+[[redirects]]
+  from = "/eval/2-joshua-court"
+  to = "/eval/2-joshua-court/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/2-joshua-court/"
+  to = "/eval/2-joshua-court"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/2-joshua-court/index.html"
+  to = "/eval/2-joshua-court"
+  status = 301
+  force = true

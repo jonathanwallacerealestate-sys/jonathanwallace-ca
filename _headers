@@ -293,3 +293,13 @@
   X-Robots-Tag: noindex, nofollow
 /eval/17-henry-ball-court*
   X-Robots-Tag: noindex, nofollow
+
+# Private client page. Not in the nav, sitemap.xml, or llms.txt.
+/eval/2-joshua-court
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court/
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court/*
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court*
+  X-Robots-Tag: noindex, nofollow

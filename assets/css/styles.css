@@ -663,3 +663,11 @@ body .post-scope>.post-foot{margin-top:0;padding-top:20px;padding-bottom:24px;}
 .glance th{font-weight:700;color:#1B1B1B;width:34%;}
 .glance thead th{background:#1B1B1B;color:#F7F3EC;width:auto;}
 .glance td a{color:#1B1B1B;font-weight:700;text-decoration:underline;text-underline-offset:2px;}
+
+/* Sell pages: two-step valuation box in the hero, same as the homepage (2026-12-10) */
+.sell-hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,420px);gap:32px;align-items:center;}
+.ctaband.sell-cta{background:#1B1B1B;}
+#valuation{scroll-margin-top:110px;}
+.sell-hero__card-h{font-family:var(--serif);font-size:1.25rem !important;color:#1B1B1B !important;margin:0 0 10px !important;line-height:1.25;}
+.page-hero .hv-hero__card .form__note{color:var(--muted);font-size:.85rem;}
+@media(max-width:860px){.sell-hero__grid{grid-template-columns:1fr;gap:14px;}.sell-hero__intro > p:not(.eyebrow){display:none;}.sell-hero__intro h1{font-size:1.75rem;margin-bottom:0;}.page-hero:has(.sell-hero__grid){padding:22px 0 24px;}}

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: November 2026 monthly market review and town snapshots
+
+Why: the monthly post from Jeff Barr's November stats, approved by Jonathan to publish a day after the weekly.
+- New post /blog-market-update-november-2026.html with its card image. The weekly post keeps the latest market update slot; the November card is first in the archive. Blog ItemList rebuilt. The review carries the jw:backfill period-review marker so /market-update-latest stays on the weekly post.
+- Five town pages: snapshot box and town box now show November 2026 (data/town-market.json). Jeff's email has no town new or active listing counts, so those lines are out and the town box shows homes sold. The sentence comparing today's prices with 2021 was removed at Jonathan's direction (2021 was the peak market).
+- Weekly post (November 30 to December 6) links to the November review. weekly.html monthly reviews, sitemap.xml and llms.txt updated.
+
 ## 2026-12-10: Daily trending blog: REMAX 2027 Housing Outlook, buyers borrowing less than their full approval
 
 Why: Daily trending blog: REMAX Canada 2027 Housing Outlook (buyers borrowing below their maximum mortgage approval). Google Trends' Canada and Ontario daily feeds had no real estate terms (sports, celebrity and weather only), so the topic comes from the day's leading Canadian real estate news. The Bank of Canada hike and big-bank prime story was skipped because the site already covers it (December 9 rate decision post, Inside the Numbers post, November big six prime post). Search Console showed mortgage-rate and septic queries in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 10, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

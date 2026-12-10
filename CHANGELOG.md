@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: New thumbnail for the mortgage approval post
+
+Why: the old card said "2027 Housing Outlook", the name of another brokerage's report, and Jonathan Wallace asked for a more appropriate title.
+- New Artlist card per SOPs/blog-thumbnail-sop.md: a large and a small house side by side, "How Much House?", no shadow or gradient. Saved as assets/img/blog-full-mortgage-approval-midland-2027-card-v2.jpg so browsers don't show the cached one; the old filename holds the same new image.
+
 ## 2026-12-10: Full mortgage approval post rewritten, no other brokerages
 
 Why: Jonathan Wallace does not want blogs to use other real estate brokerages as resources, and said the posts are clunky with percentages and hard for everyday people to read.

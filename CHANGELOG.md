@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: First-time buyer guide: what it costs to buy in Midland, and whether to wait
+
+Why: Jonathan Wallace workshopped this post by voice from his own buyer conversation ("is now a good time to buy, or should I wait?") after the December 9 rate hike, and said to push it live.
+- New post /blog-first-time-buyer-midland-buy-now-or-wait with card image assets/img/blog-first-time-buyer-midland-buy-now-or-wait-card.jpg (Artlist Nano Banana 2 text-to-image plate, lettering in code per the blog thumbnail SOP; no reference photo, since he was driving).
+- Numbers: $550,000 home, minimum down payment ($30,000), Ontario land transfer tax $7,475 ($3,475 after the $4,000 first-time rebate, no Midland municipal tax), 8% PST on the 4% CMHC premium ($1,664), about $5,000 closing costs, 4.40% five-year fixed, 25-year amortization. Waiting scenarios: price down 3% with rates flat ($2,879 a month) or up half a point ($3,026), against $2,963 today.
+- The 95 to 96% sale-to-list figure is Jonathan's market read, written as about 4% to 5% under asking with no source. Down payment programs (FHSA, RRSP Home Buyers' Plan, Home Buyers' Amount, first-time GST rebate on new homes, County of Simcoe Affordable Homeownership Program, on a waitlist) sourced to CRA, CMHC and the County. No brokerage sources.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-11: 425 Farquhar Street opinion range final at $425,000 to $450,000
 
 Why: Jonathan Wallace settled on $425,000 as the low end.

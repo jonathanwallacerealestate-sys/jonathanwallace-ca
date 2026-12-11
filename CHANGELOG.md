@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: First-time buyer card image redone (no snow, no water)
+
+Why: Jonathan said there is no snow on the ground yet and to stop putting water in the background unless he asks for waterfront. He picked the third plate, then asked that the couple not stand in the street.
+- Replaced assets/img/blog-first-time-buyer-midland-buy-now-or-wait-card.jpg: bare trees, dormant lawn, no water, couple on the front walk. Alt text updated on the post and blog cards.
+- Blog thumbnail SOP updated with the no-snow and no-water rules (DEC-20261211-01, DEC-20261211-02).
+
 ## 2026-12-11: Blog: 2026 year in review (January to November)
 
 Why: Jonathan Wallace asked for a plain-language full-year analysis to back the December 11 newsletter, comparing the whole year with last year rather than November to November.

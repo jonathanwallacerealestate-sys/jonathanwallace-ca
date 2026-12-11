@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: Blog: 2026 year in review (January to November)
+
+Why: Jonathan Wallace asked for a plain-language full-year analysis to back the December 11 newsletter, comparing the whole year with last year rather than November to November.
+- New post /blog-market-update-2026-year-in-review, built from last week's post file (byline "Jonathan Wallace, REALTOR®", card in the body, not as a header). Figures from Jeff Barr's monthly reports (January to October CSV plus his November 2026 email); averages weighted by monthly sales. Plain-language rules from the blog SOP: one stats table, six Q&A with matching FAQ schema.
+- Card assets/img/market-2026-year-in-review-card.jpg: Artlist Nano Banana 2 text-to-image plate (no reference photo supplied), "GEORGIAN BAY MARKET UPDATE" in ivory Playfair caps, gold rule, "2026 Year in Review" enlarged at Jonathan's request. No shadow or gradient.
+- blog.html: new card in the LATEST MARKET UPDATE slot; the Nov 30 to Dec 6 weekly moved to the top of the archive. ItemList JSON-LD rebuilt from the visible card order. sitemap.xml, llms.txt, netlify.toml (/market-update-latest and the pretty URL) updated. Homepage synced by scripts/sync_home_slots.py.
+
 ## 2026-12-11: First-time buyer guide: what it costs to buy in Midland, and whether to wait
 
 Why: Jonathan Wallace workshopped this post by voice from his own buyer conversation ("is now a good time to buy, or should I wait?") after the December 9 rate hike, and said to push it live.

@@ -150,13 +150,13 @@
 # Change both "to" lines when a new market update is published.
 [[redirects]]
   from = "/market-update-latest"
-  to = "/blog-market-update-nov-30-dec-6-2026.html"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 302
   force = true
 
 [[redirects]]
   from = "/market-update-latest/"
-  to = "/blog-market-update-nov-30-dec-6-2026.html"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 302
   force = true
 
@@ -1027,6 +1027,12 @@
 [[redirects]]
   from = "/blog-market-update-january-may-2026"
   to = "/blog-market-update-january-may-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-2026-year-in-review"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 301
   force = true
 

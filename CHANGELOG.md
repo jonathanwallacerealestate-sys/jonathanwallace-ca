@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: 425 Farquhar Street opinion range is $425,000 to $450,000
+
+Why: Jonathan Wallace revised the opinion after confirming the interior is in good shape.
+- The hero and the meta, Open Graph, and Twitter descriptions now read $425,000 to $450,000. Suggested list price stays not higher than $449,900.
+- Replaced letter-of-opinion.pdf with the revised signed letter and rebuilt the combined PDF. sold-comparables.pdf was not changed.
+
 ## 2026-12-11: Private evaluation for 425 Farquhar Street, Gravenhurst
 
 Why: Jonathan Wallace asked for the letter of opinion landing page for The Estate of Robert Matson, following the Personalized Home Value Report SOP. He has visited the home.

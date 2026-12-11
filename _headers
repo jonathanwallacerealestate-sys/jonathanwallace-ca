@@ -303,3 +303,13 @@
   X-Robots-Tag: noindex, nofollow
 /eval/2-joshua-court*
   X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/425-farquhar-street
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street/
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street/*
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street*
+  X-Robots-Tag: noindex, nofollow

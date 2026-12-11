@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-10: Buy page header is now an Artlist drone video; intro line removed
+
+Why: second tab in Jonathan Wallace's run of Artlist header videos. He picked a two-storey brick-and-stone family home on a curving subdivision street, asked for a real drone move with a car driving in the background, and asked to drop the paragraph under the headline.
+- buy.html: hero photo replaced by a muted 9-second drone loop (assets/video/buy-hero-desktop.mp4, 1080p, 2 MB; buy-hero-mobile.mp4, 720p) with matching stills (assets/img/buy-hero-poster-1920/1280.webp). Same .page-hero--video setup as the Sell page: left-side scrim only, still image for reduced-motion and data-saver visitors, last second crossfades into the first.
+- buy.html: removed "From first-time buyers to waterfront dreamers..." under "Find your place on Georgian Bay." Eyebrow, headline and both buttons unchanged. On desktop the headline now wraps onto two balanced lines (.buy-hero h1) so it stays on the street side and off the house.
+
 ## 2026-12-10: Sell page header is now an Artlist video
 
 Why: Jonathan Wallace is giving each top tab its own Artlist header video, like the homepage boats. First one: Sell, an all-brick 2010s bungalow with a double garage at golden hour, slow push-in, no water. He asked to see it live before deciding on a drone-style version.

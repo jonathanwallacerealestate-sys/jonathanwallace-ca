@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: Sell header video replaced with a realistic drone pull-out
+
+Why: Jonathan Wallace said the first Sell clip's zoom-out made new detail appear as it moved and did not look real. He picked a new realistic wide drone still (brick bungalow in an established Midland-style subdivision, couple walking a golden retriever, no recycling bins) and a slow drone climb and pull-back over it.
+- New assets/video/sell-hero-desktop-v2.mp4 (1080p, 2.6 MB) and sell-hero-mobile-v2.mp4 (720p, 0.9 MB), posters assets/img/sell-hero-v2-poster-1920/1280.webp. Old sell-hero-* video and poster files removed. New file names so browsers do not keep the old clip cached.
+- Markup and styles unchanged.
+
 ## 2026-12-11: First-time buyer card image redone (no snow, no water)
 
 Why: Jonathan said there is no snow on the ground yet and to stop putting water in the background unless he asks for waterfront. He picked the third plate, then asked that the couple not stand in the street.

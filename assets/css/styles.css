@@ -443,6 +443,7 @@ a.listing *{pointer-events:none;}
 .page-hero--video .wrap{width:100%;}
 .page-hero--video h1,.page-hero--video .eyebrow{text-shadow:0 1px 10px rgba(0,0,0,.45);}
 @media(prefers-reduced-motion:reduce){.page-hero__video{display:none;}}
+.buy-hero h1{max-width:14ch;text-wrap:balance;}
 @media(max-width:860px){.page-hero--video{min-height:0;}.page-hero--video::after{background:rgba(20,18,13,.45);}}
 
 /* This month's market box. Numbers come from data/town-market.json. */

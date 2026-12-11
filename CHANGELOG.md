@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: Blog page Friday email sign-up simplified
+
+Why: Jonathan Wallace said the sign-up band on the blog page did not look good and asked for something simpler with cleaner lines.
+- blog.html (.nl-band styles only): heading and one line of copy on top; one row below with a rounded email field the same height and shape as the button; the Google one-tap sits beside it behind a thin divider with a small caps label; consent text is one small line under the field with a gold-accent checkbox. Phones stack everything in one column. Copy, form fields, CASL consent text and Google sign-in logic are unchanged.
+
 ## 2026-12-10: Buy page header is now an Artlist drone video; intro line removed
 
 Why: second tab in Jonathan Wallace's run of Artlist header videos. He picked a two-storey brick-and-stone family home on a curving subdivision street, asked for a real drone move with a car driving in the background, and asked to drop the paragraph under the headline.

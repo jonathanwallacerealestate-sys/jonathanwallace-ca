@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: Private evaluation for 425 Farquhar Street, Gravenhurst
+
+Why: Jonathan Wallace asked for the letter of opinion landing page for The Estate of Robert Matson, following the Personalized Home Value Report SOP. He has visited the home.
+- New page at /eval/425-farquhar-street, same section order as 188 Old Mill Road, formal letter of opinion framing (no free-report heading). Opinion $420,000 to $440,000 as of December 11, 2026, with a suggested list price not higher than $449,900. No unvisited disclosure, because Jonathan walked the home on December 9.
+- Four sold comparables (365 Pinegrove St, 190 Winewood Ave W, 570 Pinedale Rd, 430 Farquhar St) and one for sale (160 Isaac St), from his December 11 REALM email. Photos at 640 px, up to 25 per sold and 20 for the active.
+- letter-of-opinion.pdf is the signed one-page Faris letter. sold-comparables.pdf is the portrait summary. The combined PDF is the letter followed by the summary.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-12-11: Recognition row icons
 
 Why: Jonathan Wallace asked for Artlist-made icons for the Recognition cards, which were text-only apart from the 2025 Readers' Choice tile.

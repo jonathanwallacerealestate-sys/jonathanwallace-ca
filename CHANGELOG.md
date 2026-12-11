@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: 425 Farquhar Street opinion range is $430,000 to $450,000
+
+Why: Jonathan Wallace raised the low end of the opinion again.
+- Hero and description meta tags now read $430,000 to $450,000. Suggested list price stays not higher than $449,900.
+- Replaced letter-of-opinion.pdf and rebuilt the combined PDF. sold-comparables.pdf unchanged.
+
 ## 2026-12-11: 425 Farquhar Street opinion range is $425,000 to $450,000
 
 Why: Jonathan Wallace revised the opinion after confirming the interior is in good shape.

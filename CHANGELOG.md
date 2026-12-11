@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-11: Recognition row icons
+
+Why: Jonathan Wallace asked for Artlist-made icons for the Recognition cards, which were text-only apart from the 2025 Readers' Choice tile.
+- New assets/img/emblem-rookie-of-the-year.jpg, emblem-platinum-masters-club.jpg, emblem-top-10-percent.jpg, emblem-certified-luxury-agent.jpg: champagne-gold line art on charcoal, no lettering, matched to emblem-readers-choice-2025.jpg. Generic symbols, not imitations of any organisation's badge.
+- Every page with the Recognition/award row now shows all five tiles. Several pages (index, join, newsletter, home-value, the "which agent" pages, seller-valuation) were also missing the Readers' Choice tile; it is now filled in everywhere.
+- Open idea: swap the Platinum + Masters Club icon for the official Faris Team badges from his 2026 award graphic if he wants it.
+
 ## 2026-12-11: Blog page Friday email sign-up simplified
 
 Why: Jonathan Wallace said the sign-up band on the blog page did not look good and asked for something simpler with cleaner lines.

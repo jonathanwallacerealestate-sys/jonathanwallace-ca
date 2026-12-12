@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: 15 Meadows Avenue opinion lowered to $600,000 to $650,000, new comparables
+
+Why: Jonathan Wallace arrived at the home and said it reads closer to $600,000 to $625,000, $650,000 at most. He asked for Waubaushene and Victoria Harbour sales in that range from REALM.
+- Hero, meta descriptions and the signed letter now read $600,000 to $650,000. Still no suggested list price.
+- Sold section replaced with seven 2026 sales between $615,000 and $650,000: 24 Crescent Dr, 83 King Rd, 28 Hunter Ave, 49 Becketts Sdrd, 147 Lumber Rd, 1810 Gratrix Rd, 218 Jephson St. The waterfront and $800,000-plus sales from the first version are removed. For sale keeps 161 Forest Harbour Pkwy ($699,999, 267 days); 193 Gouett St (waterfront) removed.
+- letter-of-opinion.pdf, sold-comparables.pdf and the combined PDF rebuilt. The unvisited disclosure stays until Jonathan confirms he has walked the home.
+
 ## 2026-12-12: Private evaluation for 15 Meadows Avenue, Waubaushene
 
 Why: Jonathan Wallace asked for the letter of opinion landing page for Wayne Boyer, following the Personalized Home Value Report SOP, ahead of his noon appointment at the home. He set the range and may revise it after the visit.

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: 15 Meadows Avenue opinion is $550,000 to $600,000 after the walk-through
+
+Why: Jonathan Wallace viewed the home and set the sale price between $550,000 and $600,000 (large flat lot).
+- Hero, meta descriptions and the signed letter read $550,000 to $600,000. Still no suggested list price.
+- Removed the unvisited disclosure, since he has now been to the home. The "not an appraisal" line stays.
+- Replaced letter-of-opinion.pdf and rebuilt the combined PDF. Comparables and sold-comparables.pdf unchanged.
+
 ## 2026-12-12: 15 Meadows Avenue opinion lowered to $600,000 to $650,000, new comparables
 
 Why: Jonathan Wallace arrived at the home and said it reads closer to $600,000 to $625,000, $650,000 at most. He asked for Waubaushene and Victoria Harbour sales in that range from REALM.

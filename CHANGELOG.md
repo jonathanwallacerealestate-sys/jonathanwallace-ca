@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: 15 Meadows Avenue suggested list price $589,900
+
+Why: Jonathan Wallace set the suggested list price after the walk-through.
+- Hero now shows "Suggested list price: not higher than $589,900." under the $550,000 to $600,000 range, as on 425 Farquhar Street.
+- Letter value sentence now ends "supporting a maximum recommended list price of $589,900." Replaced letter-of-opinion.pdf and rebuilt the combined PDF.
+
 ## 2026-12-12: 15 Meadows Avenue opinion is $550,000 to $600,000 after the walk-through
 
 Why: Jonathan Wallace viewed the home and set the sale price between $550,000 and $600,000 (large flat lot).

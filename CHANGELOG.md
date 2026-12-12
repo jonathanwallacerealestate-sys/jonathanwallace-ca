@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: Private evaluation for 15 Meadows Avenue, Waubaushene
+
+Why: Jonathan Wallace asked for the letter of opinion landing page for Wayne Boyer, following the Personalized Home Value Report SOP, ahead of his noon appointment at the home. He set the range and may revise it after the visit.
+- New page at /eval/15-meadows-avenue, same section order as 425 Farquhar Street. Opinion $700,000 to $750,000 as of December 12, 2026. No suggested list price given. The unvisited disclosure sits under the downloads; remove it once Jonathan confirms he has walked the home.
+- Six sales and two for sale from his two December 12 REALM emails: 83 King Rd, 172 Duck Bay Rd (waterfront, shows what $800,000 buys on the water), 66 Meadows Ave, 295 Duck Bay Rd, 52 Meadows Ave, 38 Forest Harbour Pkwy; for sale 161 Forest Harbour Pkwy and 193 Gouett St. The earlier 295 Duck Bay Rd record (S12020135, $749,500, no sale date) is left out because the home relisted and sold for $685,000 on July 4, 2025. Photos at 1024 px, up to 25 per sale and 20 per active (66 Meadows Ave has 20; five of its photos would not download).
+- letter-of-opinion.pdf is the signed one-page Faris letter. sold-comparables.pdf is the portrait summary. The combined PDF is the letter followed by the summary.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-12-11: Sell header video replaced with a realistic drone pull-out
 
 Why: Jonathan Wallace said the first Sell clip's zoom-out made new detail appear as it moved and did not look real. He picked a new realistic wide drone still (brick bungalow in an established Midland-style subdivision, couple walking a golden retriever, no recycling bins) and a slow drone climb and pull-back over it.

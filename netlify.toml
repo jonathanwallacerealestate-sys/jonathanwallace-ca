@@ -1966,6 +1966,26 @@
 
 # Private client evaluation (425 Farquhar Street, Gravenhurst).
 # Do not add this URL to the nav, sitemap.xml, or llms.txt. The page is noindex.
+# Private client evaluation (15 Meadows Avenue, Waubaushene).
+# force is on because eval/15-meadows-avenue/ is a real directory (the PDFs live there).
+[[redirects]]
+  from = "/eval/15-meadows-avenue"
+  to = "/eval/15-meadows-avenue/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/15-meadows-avenue/"
+  to = "/eval/15-meadows-avenue"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/15-meadows-avenue/index.html"
+  to = "/eval/15-meadows-avenue"
+  status = 301
+  force = true
+
 # force is on because eval/425-farquhar-street/ is a real directory (the PDFs live there).
 [[redirects]]
   from = "/eval/425-farquhar-street"

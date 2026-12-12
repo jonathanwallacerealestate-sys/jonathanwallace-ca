@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: 15 Meadows Avenue comparables matched to the home
+
+Why: after the walk-through Jonathan Wallace described the home as a 3-bedroom, 1-bath bungalow, about 1,100 to 1,200 sq. ft. on the main floor, unfinished basement, double garage, on a large flat lot, at $550,000 to $600,000.
+- Sold section now leads with closer matches between $530,000 and $610,000: 24 Glacier Tr, 72 Bay St, 8 John Dillingno St, 490 Park St, 382 Rope Blvd. 24 Crescent Dr and 1810 Gratrix Rd stay as the large-lot, well-and-septic sales at the top. Removed 83 King Rd, 28 Hunter Ave, 49 Becketts Sdrd, 147 Lumber Rd and 218 Jephson St.
+- New comparables carry up to 15 photos each (490 Park St has 14; one would not download). sold-comparables.pdf and the combined PDF rebuilt. Letter unchanged ($550,000 to $600,000, list not higher than $589,900).
+
 ## 2026-12-12: 15 Meadows Avenue suggested list price $589,900
 
 Why: Jonathan Wallace set the suggested list price after the walk-through.

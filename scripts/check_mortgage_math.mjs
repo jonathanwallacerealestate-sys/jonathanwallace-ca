@@ -231,29 +231,37 @@ const sameTwentyFive = calculate({
 });
 assert(sameTwentyFive.ok && sameTwentyFive.premiumRate === 0.04, "a first-time buyer on 25 years pays the standard 4% premium, not Home Start");
 
-// Closing costs, new-home HST relief, cash to close (default closing costs total $7,550).
+// Closing costs, new-home HST relief, cash to close (default closing costs total $8,196.50).
 {
   const a = calculate({ price: 450000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true });
-  assert(a.closingCostsCents === 755000, "default closing costs are $7,550");
-  assert(a.totalCashToCloseCents === 2250000 + 147500 + 143640 + 755000, "first-time $450,000 cash to close $32,961.40, got " + money(a.totalCashToCloseCents));
+  assert(a.closingCostsCents === 819650, "default closing costs are $8,196.50");
+  assert(a.totalCashToCloseCents === 2250000 + 147500 + 143640 + 819650, "first-time $450,000 cash to close $33,607.90, got " + money(a.totalCashToCloseCents));
   assert(a.hbtcCents === 150000, "first-time credit is $1,500");
   const b = calculate({ price: 650000, down: 20, downMode: "percent", rate: 5, amortization: 25, frequency: "monthly" });
   assert(b.paymentCents === 302435, "repeat buyer payment is $3,024.35, got " + money(b.paymentCents));
-  assert(b.totalCashToCloseCents === 14702500, "repeat buyer cash to close $147,025, got " + money(b.totalCashToCloseCents));
+  assert(b.totalCashToCloseCents === 14767150, "repeat buyer cash to close $147,671.50, got " + money(b.totalCashToCloseCents));
   const c = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true });
   assert(c.ok, "new build example calculates");
   assert(c.rebate.hstCents === 9087000, "13% HST on $699,000 is $90,870, got " + money(c.rebate.hstCents));
   assert(c.rebate.totalCents === 9087000, "full HST relief under $1,000,000");
   // Relief paid after closing is not taken off cash to close: the buyer pays the full 13% HST.
-  assert(c.totalCashToCloseCents === 4490000 + 645500 + 219778 + 755000 + 9087000, "new build cash to close $151,972.78, got " + money(c.totalCashToCloseCents));
+  assert(c.totalCashToCloseCents === 4490000 + 645500 + 219778 + 819650 + 9087000, "new build cash to close $152,619.28, got " + money(c.totalCashToCloseCents));
   assert(c.hstReliefAfterClosingCents === 9087000 && c.hstReliefAtClosingCents === 0, "relief shows as after closing by default");
   const cc = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true, builderCredits: true });
-  assert(cc.totalCashToCloseCents === 4490000 + 645500 + 219778 + 755000, "builder credit toggle: cash to close $61,102.78, got " + money(cc.totalCashToCloseCents));
+  assert(cc.totalCashToCloseCents === 4490000 + 645500 + 219778 + 819650, "builder credit toggle: cash to close $61,749.28, got " + money(cc.totalCashToCloseCents));
   assert(cc.hstReliefAtClosingCents === 9087000 && cc.hstReliefAfterClosingCents === 0, "builder credit moves relief to closing");
   const noMortgageLegal = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true, mortgageLegal: "0" });
-  assert(noMortgageLegal.closingCostsCents === 675000, "mortgage lawyer fee is an editable line");
+  assert(noMortgageLegal.closingCostsCents === 729250, "mortgage lawyer fee is an editable line");
   const inc = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true, hstIncluded: true });
-  assert(inc.lttCents < c.lttCents, "land transfer tax uses the price without HST when HST is included, got " + money(inc.lttCents));
+  // Price includes HST and the builder takes the full relief: the price before HST is still $699,000.
+  assert(inc.lttCents === c.lttCents, "first-time buyer, builder takes relief: LTT is on $699,000, got " + money(inc.lttCents));
+  assert(inc.lttCents === 1045500, "LTT on $699,000 is $10,455, got " + money(inc.lttCents));
+  const incRepeat = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: false, newBuild: true, hstIncluded: true, inWindow: false });
+  assert(incRepeat.lttCents < c.lttCents, "repeat buyer, price with HST: LTT is on a lower price without HST, got " + money(incRepeat.lttCents));
+  const hi = calculate({ price: 1113000, down: 400000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: true, newBuild: true, hstIncluded: true });
+  assert(hi.rebate.federalCents === 5000000 && hi.rebate.provincialCents === 8000000 && hi.rebate.hstCents === 14300000, "$1.1M before HST ($1,113,000 with HST, relief to builder): $50,000 + $80,000 in the window, got " + money(hi.rebate.federalCents) + " + " + money(hi.rebate.provincialCents));
+  const hiLate = calculate({ price: 1139000, down: 400000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: true, newBuild: true, hstIncluded: true, inWindow: false });
+  assert(hiLate.rebate.federalCents === 4000000 && hiLate.rebate.provincialCents === 6400000, "$1.1M before HST outside the window: $40,000 + $64,000, got " + money(hiLate.rebate.federalCents) + " + " + money(hiLate.rebate.provincialCents));
   const nb5 = calculate({ price: 699000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true });
   assert(!nb5.ok, "5% down is under the minimum at $699,000");
   const late = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true, inWindow: false });
@@ -262,7 +270,13 @@ assert(sameTwentyFive.ok && sameTwentyFive.premiumRate === 0.04, "a first-time b
   assert(mid.rebate.federalCents === 2500000, "federal rebate is half of $50,000 at $1,250,000");
   assert(mid.rebate.provincialCents === 4000000, "Ontario first-time buyer rebate is half of $80,000 at $1,250,000");
   const lateRepeat = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: false, newBuild: true, inWindow: false });
-  assert(lateRepeat.rebate.totalCents === 0, "outside the window a repeat buyer gets no relief");
+  assert(lateRepeat.rebate.federalCents === 0 && lateRepeat.rebate.provincialCents === 2400000, "outside the window a repeat buyer gets the Ontario new housing rebate, $24,000");
+  const nearCap = calculate({ price: 1450000, down: 400000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: true, newBuild: true, inWindow: false });
+  assert(nearCap.rebate.provincialCents === 2400000, "Ontario first-time buyer rebate keeps a $24,000 minimum at $1,450,000, got " + money(nearCap.rebate.provincialCents));
+  const over = calculate({ price: 1600000, down: 400000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: true, newBuild: true, inWindow: false });
+  assert(over.rebate.federalCents === 0 && over.rebate.provincialCents === 2400000, "at $1,500,000 or more only the $24,000 Ontario new housing rebate applies");
+  const lowPrice = calculate({ price: 200000, down: 40000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: false, newBuild: true, inWindow: false });
+  assert(lowPrice.rebate.provincialCents === Math.round(lowPrice.rebate.hstCents * 8 / 13 * 0.75) || Math.abs(lowPrice.rebate.provincialCents - lowPrice.rebate.hstCents * 8 / 13 * 0.75) < 2, "low price: 75% of the 8% part");
   const bad = calculate({ price: 450000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, legal: "-5" });
   assert(!bad.ok, "negative closing cost is refused");
 }

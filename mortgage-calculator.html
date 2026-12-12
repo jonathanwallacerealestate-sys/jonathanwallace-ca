@@ -167,9 +167,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow" style="color:#C9A96A;">Buyer tool · Midland, Penetanguishene, Tiny, Tay, Wasaga Beach</p>
-    <h1>What would the mortgage payment be?</h1>
-    <p>Put in a price and a down payment. You get the monthly payment and the cash you need on closing day. It is an estimate, not a mortgage offer, and the 5% rate is a sample.</p>
+    <p class="eyebrow" style="color:#C9A96A;">Mortgage calculator</p>
+    <h1>What would my payment be?</h1>
+    <p>Put in a price and a down payment. You get the monthly payment and the cash to close. An estimate, not an offer.</p>
     <p><a class="btn btn--primary" href="#calculator">Start with your numbers</a></p>
   </div>
 </section>
@@ -256,16 +256,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <label class="mc-check"><input type="checkbox" name="hstIncluded" id="mc-hst"> <span>My new-home price already includes HST</span></label>
       <p class="mc-help">Leave this unticked if the price is before HST. The calculator then adds 13% HST and takes off the relief. Only used for a newly built home.</p>
       <label class="mc-check"><input type="checkbox" name="inWindow" id="mc-window" checked> <span>I sign with the builder between April 1, 2026 and March 31, 2027</span></label>
-      <p class="mc-help" id="window-help">The larger Ontario relief only covers builder agreements signed in that window. Untick it and a first-time buyer gets the first-time buyer GST/HST rebate and the Ontario first-time buyer rebate instead. Other buyers get none of the relief.</p>
+      <p class="mc-help" id="window-help">The larger Ontario relief only covers builder agreements signed in that window. Untick it and a first-time buyer gets the first-time buyer GST/HST rebate and the Ontario first-time buyer rebate instead. Other buyers of a new main home get the Ontario new housing rebate, 75% of the 8% part, up to $24,000.</p>
       <label class="mc-check"><input type="checkbox" name="builderCredits" id="mc-credit"> <span>My builder takes the HST relief off at closing</span></label>
       <p class="mc-help">Leave this unticked if the relief is paid to you after closing. Part of it, the Ontario new home payment, is expected to start in early 2027. Unticked, the relief shows on its own line as money that may come back and does not lower your cash to close.</p>
 
       <fieldset class="mc-closing">
         <legend>Closing costs you can change</legend>
-        <p class="mc-help">Starting figures for North Simcoe, not quotes. Replace them with your lawyer's and inspector's numbers. The mortgage lawyer fee only counts when you have a mortgage.</p>
+        <p class="mc-help">Starting figures for North Simcoe, not quotes. Replace them with your lawyer's and inspector's numbers. Enter the lawyer fees before HST. The calculator adds 13% HST. The mortgage lawyer fee only counts when you have a mortgage.</p>
         <div class="form__row">
-          <div class="field"><label for="mc-legal">Lawyer fee ($)</label><input id="mc-legal" name="legal" inputmode="decimal" value="2250" aria-describedby="legal-error"><p id="legal-error" class="mc-field-error" data-error-for="legal"></p></div>
-          <div class="field"><label for="mc-mlegal">Lawyer fee for the mortgage ($)</label><input id="mc-mlegal" name="mortgageLegal" inputmode="decimal" value="800" aria-describedby="mortgageLegal-error"><p id="mortgageLegal-error" class="mc-field-error" data-error-for="mortgageLegal"></p></div>
+          <div class="field"><label for="mc-legal">Lawyer fee, plus HST ($)</label><input id="mc-legal" name="legal" inputmode="decimal" value="2250" aria-describedby="legal-error"><p id="legal-error" class="mc-field-error" data-error-for="legal"></p></div>
+          <div class="field"><label for="mc-mlegal">Lawyer fee for the mortgage, plus HST ($)</label><input id="mc-mlegal" name="mortgageLegal" inputmode="decimal" value="800" aria-describedby="mortgageLegal-error"><p id="mortgageLegal-error" class="mc-field-error" data-error-for="mortgageLegal"></p></div>
         </div>
         <div class="form__row">
           <div class="field"><label for="mc-disb">Lawyer disbursements ($)</label><input id="mc-disb" name="disbursements" inputmode="decimal" value="500" aria-describedby="disbursements-error"><p id="disbursements-error" class="mc-field-error" data-error-for="disbursements"></p></div>
@@ -273,7 +273,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="form__row">
           <div class="field"><label for="mc-insp">Home inspection ($)</label><input id="mc-insp" name="inspection" inputmode="decimal" value="600" aria-describedby="inspection-error"><p id="inspection-error" class="mc-field-error" data-error-for="inspection"></p></div>
-          <div class="field"><label for="mc-appr">Appraisal ($)</label><input id="mc-appr" name="appraisal" inputmode="decimal" value="400" aria-describedby="appraisal-error"><p id="appraisal-error" class="mc-field-error" data-error-for="appraisal"></p></div>
+          <div class="field"><label for="mc-appr">Appraisal ($)</label><input id="mc-appr" name="appraisal" inputmode="decimal" value="650" aria-describedby="appraisal-error"><p id="appraisal-error" class="mc-field-error" data-error-for="appraisal"></p></div>
         </div>
         <div class="form__row">
           <div class="field"><label for="mc-adj">Adjustments ($)</label><input id="mc-adj" name="adjustments" inputmode="decimal" value="1000" aria-describedby="adjustments-error"><p id="adjustments-error" class="mc-field-error" data-error-for="adjustments"></p></div>
@@ -289,7 +289,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="field"><label for="mc-hbp">From your RRSP, Home Buyers' Plan ($)</label><input id="mc-hbp" name="hbp" inputmode="decimal" placeholder="0" aria-describedby="hbp-help hbp-error"><p id="hbp-error" class="mc-field-error" data-error-for="hbp"></p></div>
         </div>
         <p id="fhsa-help" class="mc-help">First Home Savings Account: $8,000 a year, $40,000 for life. Withdrawals for a first home are tax-free.</p>
-        <p id="hbp-help" class="mc-help">Home Buyers' Plan: borrow up to $60,000 from your RRSP and repay it over 15 years. If your first withdrawal is from 2026 to 2028, you do not start repaying until the fifth year after you take it out.</p>
+        <p id="hbp-help" class="mc-help">Home Buyers' Plan: borrow up to $60,000 from your RRSP and repay it over 15 years. If your first withdrawal is from 2026 to 2028, you do not start repaying until the fifth year after you take it out (a 2026 withdrawal starts repaying in 2031).</p>
       </fieldset>
 
       <button class="btn btn--primary btn--block btn--lg" type="submit">Calculate</button>
@@ -305,8 +305,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div><dt>Total mortgage, including insurance</dt><dd>$500,000.00</dd></div>
         <div><dt>Insurance premium</dt><dd>$0.00</dd></div>
         <div><dt>Ontario land transfer tax</dt><dd>$8,975.00</dd></div>
-        <div><dt>Closing costs, starting figures (lawyer, mortgage lawyer, disbursements, title insurance, inspection, appraisal, adjustments, moving)</dt><dd>$7,550.00</dd></div>
-        <div><dt>Cash to close</dt><dd>$141,525.00</dd></div>
+        <div><dt>Closing costs, starting figures (lawyer, mortgage lawyer, disbursements, title insurance, inspection, appraisal, adjustments, moving)</dt><dd>$8,196.50</dd></div>
+        <div><dt>Cash to close</dt><dd>$142,171.50</dd></div>
       </dl>
       <p class="mc-note">No default insurance. The down payment is 20%. The stress-test rate on a 5.00% contract is 7.00%, and the payment at that rate would be $3,502.08 a month. You would not pay the stress-test rate.</p>
       <noscript><p>The live calculator needs JavaScript. The sample figures on this page are already worked out.</p></noscript>
@@ -338,12 +338,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>The City of Toronto charges its own <a href="https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/">municipal land transfer tax</a>. Midland, Penetanguishene, Tiny, Tay, Wasaga Beach, and the rest of North Simcoe and Georgian Bay do not. This calculator is provincial tax only.</p>
 
     <h3>Closing costs, credits, and new-home HST relief</h3>
-    <p>The lawyer fee ($2,250), the lawyer fee for the mortgage ($800, only when you have a mortgage), lawyer disbursements ($500), and title insurance ($500) are starting figures you can change. So are the inspection, appraisal, adjustments, and moving lines. They are not quotes, and the numbers vary by lawyer and by home. Your lawyer gives you the exact figure before closing.</p>
+    <p>The lawyer fee ($2,250 plus HST), the lawyer fee for the mortgage ($800 plus HST, only when you have a mortgage), lawyer disbursements ($500), and title insurance ($500) are starting figures you can change. So are the inspection, appraisal, adjustments, and moving lines. They are not quotes, and the numbers vary by lawyer and by home. Your lawyer gives you the exact figure before closing.</p>
     <p>The <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html">First-Time Home Buyers' Tax Credit</a> is a $10,000 amount at the 15% federal rate, so it is worth up to $1,500 on your tax return. It does not lower the cash you need on closing day.</p>
     <p>For a newly built home, the <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html">Ontario Enhanced New Housing Rebate</a> returns the 8% provincial part of the HST, up to $80,000, and the <a href="https://www.ontario.ca/page/ontario-new-home-affordability-payment">Ontario New Home Affordability Payment</a> covers the 5% federal part, up to $50,000, for agreements signed April 1, 2026 to March 31, 2027. Ontario pays that new home payment, and payments are expected to begin in early 2027, unless your builder credits it to you at closing.</p>
-    <p>Outside that window, a first-time buyer can get the <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html">first-time home buyers' GST/HST rebate</a> for the federal 5% part, up to $50,000 for a home up to $1,000,000, less on a straight line up to $1,500,000. A first-time buyer also gets the matching Ontario first-time buyer rebate on the 8% part, up to $80,000, on the same straight line. This calculator does not estimate relief at $1,500,000 or more. Rules for these programs have been changing, so confirm with the builder and your lawyer.</p>
+    <p>Outside that window, a first-time buyer can get the <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html">first-time home buyers' GST/HST rebate</a> for the federal 5% part, up to $50,000 for a home up to $1,000,000, less on a straight line up to $1,500,000. A first-time buyer also gets the matching Ontario first-time buyer rebate on the 8% part, up to $80,000, on a straight line, but never below $24,000. Any other buyer of a new home for their main home gets the Ontario new housing rebate, 75% of the 8% part, up to $24,000, at any price. At $1,500,000 or more that is the only relief the calculator counts. If your price already includes HST and the builder takes the relief, the calculator works back to the price before HST and uses it for land transfer tax and the price tests. Rules for these programs have been changing, so confirm with the builder and your lawyer.</p>
     <p>Relief that is paid to you after closing does not lower the cash you need on closing day, so the calculator shows it on its own line as money that may come back. If your builder takes it off the price at closing, tick the builder box and the calculator subtracts it.</p>
-    <p>The <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html">Home Buyers' Plan</a> lets you take up to $60,000 from your RRSP and repay it over 15 years. If your first withdrawal is from 2026 to 2028, repayments start in the fifth year after the withdrawal, not the second. The First Home Savings Account allows $8,000 a year and $40,000 for life, and withdrawals for a first home are tax-free.</p>
+    <p>The <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html">Home Buyers' Plan</a> lets you take up to $60,000 from your RRSP and repay it over 15 years. If your first withdrawal is from 2026 to 2028, repayments start in the fifth year after the withdrawal, not the second (a 2026 withdrawal starts repaying in 2031). The First Home Savings Account allows $8,000 a year and $40,000 for life, and withdrawals for a first home are tax-free.</p>
 
     <h3>Stress test</h3>
     <p>The <a href="https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html">Financial Consumer Agency of Canada</a> says federally regulated lenders use the higher of your contract rate plus 2 percentage points, or 5.25%. <a href="https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages">OSFI</a> sets the same minimum qualifying rate for uninsured mortgages. You do not make the payment at that rate. The calculator shows it so you can see the test. It does not know your income, debts, or credit, so it cannot tell you that you qualify. Credit unions and other lenders that are not federally regulated do not have to use this test.</p>
@@ -363,19 +363,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <article class="mc-example">
       <h3>20% down, no insurance</h3>
       <p>Price $625,000. Down payment $125,000. Amortization 25 years. Monthly payments.</p>
-      <p>Mortgage $500,000. Insurance premium $0. Payment $2,908.02 a month. Ontario land transfer tax $8,975. Cash for the down payment and the tax: $133,975. With the $7,550 of closing costs, cash to close is $141,525. Stress-test rate 7.00%, payment $3,502.08 a month.</p>
+      <p>Mortgage $500,000. Insurance premium $0. Payment $2,908.02 a month. Ontario land transfer tax $8,975. Cash for the down payment and the tax: $133,975. With the $8,196.50 of closing costs, cash to close is $142,171.50. Stress-test rate 7.00%, payment $3,502.08 a month.</p>
     </article>
 
     <article class="mc-example">
       <h3>Minimum down, with CMHC insurance</h3>
       <p>Price $600,000. Minimum down payment $35,000, which is 5% of the first $500,000 ($25,000) plus 10% of the remaining $100,000 ($10,000). Amortization 25 years. Not a first-time buyer. Monthly payments.</p>
-      <p>Base loan $565,000. The loan is 94.17% of the price, so the CMHC Purchase premium is 4.00%, or $22,600. Mortgage including the premium: $587,600. Payment $3,417.51 a month. Ontario retail sales tax of 8% on the premium is $1,808, paid in cash, not added to the mortgage. Land transfer tax $8,475. Cash for the down payment, the land transfer tax, and the insurance tax: $45,283. With the $7,550 of closing costs, cash to close is $52,833.</p>
+      <p>Base loan $565,000. The loan is 94.17% of the price, so the CMHC Purchase premium is 4.00%, or $22,600. Mortgage including the premium: $587,600. Payment $3,417.51 a month. Ontario retail sales tax of 8% on the premium is $1,808, paid in cash, not added to the mortgage. Land transfer tax $8,475. Cash for the down payment, the land transfer tax, and the insurance tax: $45,283. With the $8,196.50 of closing costs, cash to close is $53,479.50.</p>
     </article>
 
     <article class="mc-example">
       <h3>First-time buyer, 30 years, land transfer tax refund</h3>
       <p>Price $450,000. Down payment 5% ($22,500). First-time buyer. Amortization 30 years. Monthly payments.</p>
-      <p>Base loan $427,500, which is 95% of the price. CMHC Home Start premium is 4.20%, or $17,955. Mortgage including the premium: $445,455. Payment $2,377.35 a month. Ontario tax on the premium: $1,436.40. Land transfer tax before the refund is $5,475. The refund is capped at $4,000, so the tax due is $1,475. Cash for the down payment, the net tax, and the insurance tax: $25,411.40. With the $7,550 of closing costs, cash to close is $32,961.40.</p>
+      <p>Base loan $427,500, which is 95% of the price. CMHC Home Start premium is 4.20%, or $17,955. Mortgage including the premium: $445,455. Payment $2,377.35 a month. Ontario tax on the premium: $1,436.40. Land transfer tax before the refund is $5,475. The refund is capped at $4,000, so the tax due is $1,475. Cash for the down payment, the net tax, and the insurance tax: $25,411.40. With the $8,196.50 of closing costs, cash to close is $33,607.90.</p>
       <p>The same buyer on a 25-year amortization would use the standard 4.00% premium, not the Home Start 4.20%.</p>
     </article>
   </div>

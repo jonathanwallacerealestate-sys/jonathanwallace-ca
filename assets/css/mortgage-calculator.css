@@ -191,3 +191,7 @@
   .mc-sticky{display:none;}
   .mc-page{padding-bottom:0;}
 }
+
+.mc-closing{border:1px solid rgba(27,27,27,.15);border-radius:8px;padding:12px 14px;margin:18px 0;min-width:0;}
+.mc-closing legend{font-weight:700;padding:0 6px;}
+.mc-dl--total{border-top:2px solid #1B1B1B;padding-top:6px;font-weight:700;}

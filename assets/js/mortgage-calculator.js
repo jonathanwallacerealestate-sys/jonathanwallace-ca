@@ -94,6 +94,47 @@ export function cmhcPremiumRate(loanCents, priceCents, homeStart) {
   return rate;
 }
 
+export const CLOSING_DEFAULTS = {
+  legal: 1800,
+  titleInsurance: 350,
+  inspection: 600,
+  appraisal: 400,
+  adjustments: 1000,
+  moving: 1500,
+};
+
+/**
+ * New-home HST relief in cents, an estimate. A price of 1,500,000 or more is not estimated.
+ * Federal 5% part: First-Time Home Buyers' GST/HST Rebate (first-time buyers, agreements
+ * from 2025 to 2030), or the Ontario New Home Affordability Payment (any eligible buyer,
+ * agreements signed April 1, 2026 to March 31, 2027). Ontario 8% part: Ontario Enhanced
+ * New Housing Rebate, same window, up to $80,000.
+ */
+export function newHomeRebateCents(priceCents, opts) {
+  const out = { totalCents: 0, federalCents: 0, provincialCents: 0, hstCents: 0, unsupported: false };
+  const included = opts.hstIncluded === true;
+  const hst = included ? Math.round(priceCents * 13 / 113) : Math.round(priceCents * 0.13);
+  const fedPart = Math.round(hst * 5 / 13);
+  const provPart = hst - fedPart;
+  out.hstCents = hst;
+  if (priceCents >= 150000000) { out.unsupported = true; return out; }
+  const inWindow = opts.inWindow !== false;
+  let federal = 0;
+  let provincial = 0;
+  if (inWindow) {
+    federal = priceCents <= 100000000 ? Math.min(fedPart, 5000000) : 5000000;
+    provincial = Math.min(provPart, 8000000);
+  } else if (opts.firstTime) {
+    federal = priceCents <= 100000000
+      ? Math.min(fedPart, 5000000)
+      : Math.round(5000000 * (150000000 - priceCents) / 50000000);
+  }
+  out.federalCents = federal;
+  out.provincialCents = provincial;
+  out.totalCents = federal + provincial;
+  return out;
+}
+
 function periodicRate(annual, ppy) {
   return Math.pow(1 + annual / 2, 2 / ppy) - 1;
 }
@@ -198,6 +239,23 @@ export function calculate(raw) {
   } else if (termRaw != null && AMORTIZATIONS.includes(amortization) && termRaw > amortization) {
     errors.push({ field: "term", message: "The term cannot be longer than the amortization." });
   }
+  const closingLabels = {
+    legal: "Legal fees", titleInsurance: "Title insurance", inspection: "Home inspection",
+    appraisal: "Appraisal", adjustments: "Adjustments", moving: "Moving",
+  };
+  const closingItems = [];
+  Object.keys(closingLabels).forEach(function (key) {
+    const v = raw[key] === undefined ? CLOSING_DEFAULTS[key] : (raw[key] === "" ? 0 : parseNumber(raw[key]));
+    if (!Number.isFinite(v) || v < 0) {
+      errors.push({ field: key, message: closingLabels[key] + " has to be zero or more." });
+    } else {
+      closingItems.push({ key: key, label: closingLabels[key], cents: toCents(v) });
+    }
+  });
+  const fhsaRaw = raw.fhsa === undefined || raw.fhsa === "" ? 0 : parseNumber(raw.fhsa);
+  const hbpRaw = raw.hbp === undefined || raw.hbp === "" ? 0 : parseNumber(raw.hbp);
+  if (!Number.isFinite(fhsaRaw) || fhsaRaw < 0) errors.push({ field: "fhsa", message: "FHSA amount has to be zero or more." });
+  if (!Number.isFinite(hbpRaw) || hbpRaw < 0) errors.push({ field: "hbp", message: "Home Buyers' Plan amount has to be zero or more." });
   if (errors.length) return fail(errors);
 
   const priceCents = toCents(price);
@@ -261,6 +319,18 @@ export function calculate(raw) {
   const lttRebateCents = firstTime ? Math.min(400000, lttCents) : 0;
   const netLttCents = lttCents - lttRebateCents;
   const cashToCloseCents = downCents + netLttCents + pstCents;
+  const closingCostsCents = closingItems.reduce(function (sum, item) { return sum + item.cents; }, 0);
+  const rebate = newBuild
+    ? newHomeRebateCents(priceCents, { firstTime: firstTime, hstIncluded: raw.hstIncluded, inWindow: raw.inWindow })
+    : { totalCents: 0, federalCents: 0, provincialCents: 0, hstCents: 0, unsupported: false };
+  const hbtcCents = firstTime ? 150000 : 0;
+  const fhsaCents = toCents(fhsaRaw);
+  const hbpCents = toCents(hbpRaw);
+  const hstIncluded = newBuild && raw.hstIncluded === true;
+  const hstPayableCents = newBuild && !hstIncluded ? rebate.hstCents : 0;
+  const hstReliefAppliedCents = hstIncluded ? 0 : rebate.totalCents;
+  const totalCashToCloseCents = downCents + netLttCents + pstCents + closingCostsCents + hstPayableCents - hstReliefAppliedCents;
+  const ownSavingsCents = Math.max(0, totalCashToCloseCents - fhsaCents - hbpCents);
 
   const annual = rate / 100;
   const freq = FREQUENCIES[frequency];
@@ -346,6 +416,17 @@ export function calculate(raw) {
     lttRebateCents,
     netLttCents,
     cashToCloseCents,
+    closingItems: closingItems,
+    closingCostsCents: closingCostsCents,
+    rebate: rebate,
+    hstIncluded: hstIncluded,
+    hstPayableCents: hstPayableCents,
+    hbtcCents: hbtcCents,
+    fhsaCents: fhsaCents,
+    hbpCents: hbpCents,
+    hbpYearlyCents: Math.round(hbpCents / 15),
+    totalCashToCloseCents: totalCashToCloseCents,
+    ownSavingsCents: ownSavingsCents,
     paymentCents,
     paymentLabel: freq.label,
     paymentsPerYear: freq.ppy,
@@ -365,7 +446,7 @@ function fieldError(form, name, message) {
 }
 
 function clearErrors(form) {
-  ["price", "down", "rate", "amortization", "frequency", "term"].forEach(function (name) {
+  ["price", "down", "rate", "amortization", "frequency", "term", "legal", "titleInsurance", "inspection", "appraisal", "adjustments", "moving", "fhsa", "hbp"].forEach(function (name) {
     fieldError(form, name, "");
   });
 }
@@ -382,7 +463,61 @@ function readForm(form) {
     term: form.elements.term.value.trim(),
     firstTime: form.elements.firstTime.checked,
     newBuild: form.elements.newBuild.checked,
+    hstIncluded: form.elements.hstIncluded.checked,
+    inWindow: form.elements.inWindow.checked,
+    legal: form.elements.legal.value,
+    titleInsurance: form.elements.titleInsurance.value,
+    inspection: form.elements.inspection.value,
+    appraisal: form.elements.appraisal.value,
+    adjustments: form.elements.adjustments.value,
+    moving: form.elements.moving.value,
+    fhsa: form.elements.fhsa.value,
+    hbp: form.elements.hbp.value,
   };
+}
+
+function closingHtml(result) {
+  const r = result.rebate;
+  let h = "<h3>Closing costs</h3><dl class=\"mc-dl\">" +
+    "<div><dt>Down payment</dt><dd>" + formatCAD(result.downCents) + "</dd></div>" +
+    "<div><dt>Ontario land transfer tax" + (result.lttRebateCents ? ", after the first-time refund of " + formatCAD(result.lttRebateCents) : "") + "</dt><dd>" + formatCAD(result.netLttCents) + "</dd></div>" +
+    (result.pstCents ? "<div><dt>Ontario 8% tax on the insurance premium</dt><dd>" + formatCAD(result.pstCents) + "</dd></div>" : "") +
+    result.closingItems.map(function (item) {
+      return "<div><dt>" + item.label + "</dt><dd>" + formatCAD(item.cents) + "</dd></div>";
+    }).join("");
+  if (result.hstPayableCents) {
+    h += "<div><dt>HST on the new home, 13%</dt><dd>" + formatCAD(result.hstPayableCents) + "</dd></div>";
+    h += "<div><dt>New-home HST relief (estimate)</dt><dd>-" + formatCAD(r.totalCents) + "</dd></div>";
+  }
+  h += "</dl>";
+  if (result.lttRebateCents) {
+    h += "<p class=\"mc-note\">Land transfer tax before the first-time buyer refund is " + formatCAD(result.lttCents) + ".</p>";
+  }
+  if (result.newBuild) {
+    if (r.unsupported) {
+      h += "<p class=\"mc-note\">New-home HST relief is not estimated at $1,500,000 or more. Ask the builder and your lawyer.</p>";
+    } else {
+      h += "<p class=\"mc-note\">HST on this price is about " + formatCAD(r.hstCents) + ". Federal part of the relief: " + formatCAD(r.federalCents) + ". Ontario part: " + formatCAD(r.provincialCents) + ". Many builders quote prices with HST included and keep the relief. If yours does, tick the HST box above. Confirm in writing who receives the relief. Land transfer tax on a new home may be figured on a price that includes HST, so your lawyer's number can differ.</p>";
+    }
+  }
+  if (result.hbtcCents) {
+    h += "<p class=\"mc-note\">Not counted above: the federal First-Time Home Buyers' Tax Credit is worth up to " + formatCAD(result.hbtcCents) + " ($10,000 at 15%). You claim it on your tax return, after closing.</p>";
+  }
+  return h;
+}
+
+function savingsHtml(result) {
+  if (!result.fhsaCents && !result.hbpCents) return "";
+  let h = "<dl class=\"mc-dl\">";
+  if (result.fhsaCents) h += "<div><dt>From your FHSA</dt><dd>" + formatCAD(result.fhsaCents) + "</dd></div>";
+  if (result.hbpCents) h += "<div><dt>From your RRSP, Home Buyers' Plan</dt><dd>" + formatCAD(result.hbpCents) + "</dd></div>";
+  h += "<div><dt>Still to come from other savings</dt><dd>" + formatCAD(result.ownSavingsCents) + "</dd></div></dl>";
+  if (result.hbpCents) {
+    h += "<p class=\"mc-note\">You repay the Home Buyers' Plan to your RRSP over 15 years, about " + formatCAD(result.hbpYearlyCents) + " a year. Repayment starts the second year after the withdrawal.</p>";
+  }
+  if (result.hbpCents > 6000000) h += "<p class=\"mc-note\">The Home Buyers' Plan limit is $60,000 per person.</p>";
+  if (result.fhsaCents > 4000000) h += "<p class=\"mc-note\">The FHSA lifetime contribution limit is $40,000 per person.</p>";
+  return h;
 }
 
 function resultHtml(result) {
@@ -449,13 +584,16 @@ function resultHtml(result) {
     "<div><dt>Insurance premium</dt><dd>" + formatCAD(result.premiumCents) + "</dd></div>" +
     "<div><dt>Ontario land transfer tax</dt><dd>" + formatCAD(result.netLttCents) + "</dd></div>" +
     pstRow +
-    "<div><dt>Cash for down payment, land transfer tax" + (result.pstCents ? ", and insurance tax" : "") + "</dt><dd>" + formatCAD(result.cashToCloseCents) + "</dd></div>" +
     "</dl>" +
+    closingHtml(result) +
+    "<h3>Monthly payment and cash to close</h3>" +
+    "<dl class=\"mc-dl mc-dl--total\">" +
+    "<div><dt>Payment, " + result.paymentLabel + "</dt><dd>" + formatCAD(result.paymentCents) + "</dd></div>" +
+    "<div><dt>Cash to close</dt><dd id=\"mc-cash\">" + formatCAD(result.totalCashToCloseCents) + "</dd></div>" +
+    "</dl>" +
+    savingsHtml(result) +
     "<p class=\"mc-note\">" + insuranceNote + "</p>" +
-    (result.lttRebateCents
-      ? "<p class=\"mc-note\">Land transfer tax before the first-time buyer refund is " + formatCAD(result.lttCents) + ". The refund used here is " + formatCAD(result.lttRebateCents) + ".</p>"
-      : "<p class=\"mc-note\">Land transfer tax of " + formatCAD(result.lttCents) + " uses the Ontario brackets for a house or cottage. No first-time buyer refund is applied.</p>") +
-    "<p class=\"mc-note\">Cash to close here is the down payment, the land transfer tax, and, when insurance applies, the 8% Ontario retail sales tax on the premium. Legal fees, title insurance, adjustments, and moving costs are extra. A lawyer totals those.</p>" +
+    "<p class=\"mc-note\">Cash to close is the down payment, plus land transfer tax after any refund, plus the 8% Ontario tax on the insurance premium, plus the closing costs above, minus any new-home HST relief. Your lawyer will give you the exact figure.</p>" +
     "<h3>Stress test, for information</h3>" +
     "<p>Federally regulated lenders qualify you at <strong>" + formatRate(result.stressRate) + "</strong>, the higher of your rate plus 2 percentage points or 5.25%. You would not pay that rate. The payment at the qualifying rate would be <strong>" + formatCAD(result.stressPaymentCents) + "</strong> " + result.paymentLabel + ".</p>" +
     termBlock +
@@ -562,6 +700,17 @@ const SAMPLES = {
     firstTime: false,
     newBuild: false,
   },
+  newBuild: {
+    price: "699000",
+    down: "44900",
+    downMode: "dollars",
+    rate: "5",
+    amortization: "30",
+    frequency: "monthly",
+    term: "",
+    firstTime: true,
+    newBuild: true,
+  },
   firstTime: {
     price: "450000",
     down: "5",
@@ -585,6 +734,8 @@ function applySample(form, key) {
   form.elements.term.value = sample.term;
   form.elements.firstTime.checked = sample.firstTime;
   form.elements.newBuild.checked = sample.newBuild;
+  form.elements.hstIncluded.checked = false;
+  form.elements.inWindow.checked = true;
   setDownMode(form, sample.downMode);
 }
 

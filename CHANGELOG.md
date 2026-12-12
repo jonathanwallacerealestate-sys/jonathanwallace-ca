@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-12: Mortgage calculator, closing costs and first-time buyer programs
+
+Why: bridge job bridge-2026-12-12-0004. Buyers asked for the payment, the credits they qualify for, the closing costs and the cash needed on closing day in one place. Builds on PR #329 (replaces it).
+- Closing costs you can edit: legal fees, title insurance, home inspection, appraisal, adjustments, moving. The starting numbers are guesses, not quotes. Land transfer tax (after the first-time refund) and the 8% Ontario tax on the insurance premium are worked out.
+- New-home HST relief estimate when "newly built" is ticked: Ontario Enhanced New Housing Rebate (up to $80,000) plus the federal 5% part, for agreements signed April 1, 2026 to March 31, 2027, and the first-time buyer GST rebate (full to $1,000,000, phased out to $1,500,000) otherwise. Not estimated at $1,500,000 or more.
+- First-Time Home Buyers' Tax Credit shown as a note ($10,000 amount, up to $1,500), not subtracted from cash to close because it is claimed on the tax return.
+- Optional FHSA and Home Buyers' Plan amounts, with the 15-year HBP repayment.
+- Cash to close line and payment line side by side. New sample button for a first-time new build.
+- Rates and thresholds were checked December 12, 2026 against CRA, Ontario and CMHC pages (see the PR for links). The Ontario Ministry of Finance pages could not be opened in this run, so the land transfer tax brackets and $4,000 refund are carried over from PR #329 and need a second look.
+
 ## 2026-12-07: Mortgage calculator
 
 Why: buyers in Midland, Penetanguishene, Tiny, Tay, and Wasaga Beach needed an on-site way to estimate a Canadian fixed-rate payment, default insurance, and Ontario land transfer tax without leaving for a generic calculator.

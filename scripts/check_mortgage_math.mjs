@@ -231,6 +231,30 @@ const sameTwentyFive = calculate({
 });
 assert(sameTwentyFive.ok && sameTwentyFive.premiumRate === 0.04, "a first-time buyer on 25 years pays the standard 4% premium, not Home Start");
 
+// Closing costs, new-home HST relief, cash to close (default closing-cost guesses total $5,650).
+{
+  const a = calculate({ price: 450000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true });
+  assert(a.closingCostsCents === 565000, "default closing costs are $5,650");
+  assert(a.totalCashToCloseCents === 2250000 + 147500 + 143640 + 565000, "first-time $450,000 cash to close $31,061.40, got " + money(a.totalCashToCloseCents));
+  assert(a.hbtcCents === 150000, "first-time credit is $1,500");
+  const b = calculate({ price: 650000, down: 20, downMode: "percent", rate: 5, amortization: 25, frequency: "monthly" });
+  assert(b.paymentCents === 302435, "repeat buyer payment is $3,024.35, got " + money(b.paymentCents));
+  assert(b.totalCashToCloseCents === 14512500, "repeat buyer cash to close $145,125, got " + money(b.totalCashToCloseCents));
+  const c = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true });
+  assert(c.ok, "new build example calculates");
+  assert(c.rebate.hstCents === 9087000, "13% HST on $699,000 is $90,870, got " + money(c.rebate.hstCents));
+  assert(c.rebate.totalCents === 9087000, "full HST relief under $1,000,000");
+  assert(c.totalCashToCloseCents === 4490000 + 645500 + 219778 + 565000, "new build cash to close $59,202.78, got " + money(c.totalCashToCloseCents));
+  const nb5 = calculate({ price: 699000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true });
+  assert(!nb5.ok, "5% down is under the minimum at $699,000");
+  const late = calculate({ price: 699000, down: 44900, downMode: "dollars", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, newBuild: true, inWindow: false });
+  assert(late.rebate.federalCents === 3495000 && late.rebate.provincialCents === 0, "outside the window only the federal 5% part for a first-time buyer");
+  const mid = calculate({ price: 1250000, down: 250000, downMode: "dollars", rate: 5, amortization: 25, frequency: "monthly", firstTime: true, newBuild: true, inWindow: false });
+  assert(mid.rebate.federalCents === 2500000, "federal rebate is half of $50,000 at $1,250,000");
+  const bad = calculate({ price: 450000, down: 5, downMode: "percent", rate: 5, amortization: 30, frequency: "monthly", firstTime: true, legal: "-5" });
+  assert(!bad.ok, "negative closing cost is refused");
+}
+
 if (failed) {
   console.error(failed + " assertion(s) failed");
   process.exit(1);

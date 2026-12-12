@@ -95,8 +95,10 @@ export function cmhcPremiumRate(loanCents, priceCents, homeStart) {
 }
 
 export const CLOSING_DEFAULTS = {
-  legal: 1800,
-  titleInsurance: 350,
+  legal: 2250,
+  mortgageLegal: 800,
+  disbursements: 500,
+  titleInsurance: 500,
   inspection: 600,
   appraisal: 400,
   adjustments: 1000,
@@ -108,7 +110,9 @@ export const CLOSING_DEFAULTS = {
  * Federal 5% part: First-Time Home Buyers' GST/HST Rebate (first-time buyers, agreements
  * from 2025 to 2030), or the Ontario New Home Affordability Payment (any eligible buyer,
  * agreements signed April 1, 2026 to March 31, 2027). Ontario 8% part: Ontario Enhanced
- * New Housing Rebate, same window, up to $80,000.
+ * New Housing Rebate, same window, up to $80,000. Outside the window, a first-time buyer
+ * gets the Ontario first-time buyer rebate for the 8% part, up to $80,000, with the same
+ * straight-line phase-out as the federal rebate between $1,000,000 and $1,500,000.
  */
 export function newHomeRebateCents(priceCents, opts) {
   const out = { totalCents: 0, federalCents: 0, provincialCents: 0, hstCents: 0, unsupported: false };
@@ -125,14 +129,24 @@ export function newHomeRebateCents(priceCents, opts) {
     federal = priceCents <= 100000000 ? Math.min(fedPart, 5000000) : 5000000;
     provincial = Math.min(provPart, 8000000);
   } else if (opts.firstTime) {
+    const phase = priceCents <= 100000000 ? 1 : (150000000 - priceCents) / 50000000;
     federal = priceCents <= 100000000
       ? Math.min(fedPart, 5000000)
-      : Math.round(5000000 * (150000000 - priceCents) / 50000000);
+      : Math.round(5000000 * phase);
+    provincial = priceCents <= 100000000
+      ? Math.min(provPart, 8000000)
+      : Math.round(8000000 * phase);
   }
   out.federalCents = federal;
   out.provincialCents = provincial;
   out.totalCents = federal + provincial;
   return out;
+}
+
+/** True after March 31, 2027, when the builder agreement window in the form has ended. */
+export function windowHasPassed(now) {
+  const d = now || new Date();
+  return d.getTime() >= new Date(2027, 3, 1).getTime();
 }
 
 function periodicRate(annual, ppy) {
@@ -240,7 +254,8 @@ export function calculate(raw) {
     errors.push({ field: "term", message: "The term cannot be longer than the amortization." });
   }
   const closingLabels = {
-    legal: "Legal fees", titleInsurance: "Title insurance", inspection: "Home inspection",
+    legal: "Lawyer fee", mortgageLegal: "Lawyer fee for the mortgage", disbursements: "Lawyer disbursements",
+    titleInsurance: "Title insurance", inspection: "Home inspection",
     appraisal: "Appraisal", adjustments: "Adjustments", moving: "Moving",
   };
   const closingItems = [];
@@ -315,10 +330,19 @@ export function calculate(raw) {
 
   const mortgageCents = loanCents + premiumCents;
   const pstCents = Math.round(premiumCents * 0.08);
-  const lttCents = ontarioLttCents(priceCents);
+  // Land transfer tax is figured on a price without HST. When the builder's price already
+  // includes HST, take the 13/113 out first. Your lawyer confirms the final figure.
+  const lttBaseCents = newBuild && raw.hstIncluded === true ? Math.round(priceCents * 100 / 113) : priceCents;
+  const lttCents = ontarioLttCents(lttBaseCents);
   const lttRebateCents = firstTime ? Math.min(400000, lttCents) : 0;
   const netLttCents = lttCents - lttRebateCents;
   const cashToCloseCents = downCents + netLttCents + pstCents;
+  // The mortgage lawyer fee only applies when there is a mortgage.
+  if (loanCents <= 0) {
+    for (let k = closingItems.length - 1; k >= 0; k--) {
+      if (closingItems[k].key === "mortgageLegal") closingItems.splice(k, 1);
+    }
+  }
   const closingCostsCents = closingItems.reduce(function (sum, item) { return sum + item.cents; }, 0);
   const rebate = newBuild
     ? newHomeRebateCents(priceCents, { firstTime: firstTime, hstIncluded: raw.hstIncluded, inWindow: raw.inWindow })
@@ -328,8 +352,12 @@ export function calculate(raw) {
   const hbpCents = toCents(hbpRaw);
   const hstIncluded = newBuild && raw.hstIncluded === true;
   const hstPayableCents = newBuild && !hstIncluded ? rebate.hstCents : 0;
-  const hstReliefAppliedCents = hstIncluded ? 0 : rebate.totalCents;
-  const totalCashToCloseCents = downCents + netLttCents + pstCents + closingCostsCents + hstPayableCents - hstReliefAppliedCents;
+  // Relief paid after closing does not lower cash to close. It only counts at closing when
+  // the builder credits it on the statement of adjustments.
+  const builderCredits = newBuild && !hstIncluded && raw.builderCredits === true;
+  const hstReliefAtClosingCents = builderCredits ? rebate.totalCents : 0;
+  const hstReliefAfterClosingCents = newBuild && !hstIncluded && !builderCredits ? rebate.totalCents : 0;
+  const totalCashToCloseCents = downCents + netLttCents + pstCents + closingCostsCents + hstPayableCents - hstReliefAtClosingCents;
   const ownSavingsCents = Math.max(0, totalCashToCloseCents - fhsaCents - hbpCents);
 
   const annual = rate / 100;
@@ -421,6 +449,9 @@ export function calculate(raw) {
     rebate: rebate,
     hstIncluded: hstIncluded,
     hstPayableCents: hstPayableCents,
+    builderCredits: builderCredits,
+    hstReliefAtClosingCents: hstReliefAtClosingCents,
+    hstReliefAfterClosingCents: hstReliefAfterClosingCents,
     hbtcCents: hbtcCents,
     fhsaCents: fhsaCents,
     hbpCents: hbpCents,
@@ -446,7 +477,7 @@ function fieldError(form, name, message) {
 }
 
 function clearErrors(form) {
-  ["price", "down", "rate", "amortization", "frequency", "term", "legal", "titleInsurance", "inspection", "appraisal", "adjustments", "moving", "fhsa", "hbp"].forEach(function (name) {
+  ["price", "down", "rate", "amortization", "frequency", "term", "legal", "mortgageLegal", "disbursements", "titleInsurance", "inspection", "appraisal", "adjustments", "moving", "fhsa", "hbp"].forEach(function (name) {
     fieldError(form, name, "");
   });
 }
@@ -465,7 +496,10 @@ function readForm(form) {
     newBuild: form.elements.newBuild.checked,
     hstIncluded: form.elements.hstIncluded.checked,
     inWindow: form.elements.inWindow.checked,
+    builderCredits: form.elements.builderCredits.checked,
     legal: form.elements.legal.value,
+    mortgageLegal: form.elements.mortgageLegal.value,
+    disbursements: form.elements.disbursements.value,
     titleInsurance: form.elements.titleInsurance.value,
     inspection: form.elements.inspection.value,
     appraisal: form.elements.appraisal.value,
@@ -487,9 +521,14 @@ function closingHtml(result) {
     }).join("");
   if (result.hstPayableCents) {
     h += "<div><dt>HST on the new home, 13%</dt><dd>" + formatCAD(result.hstPayableCents) + "</dd></div>";
-    h += "<div><dt>New-home HST relief (estimate)</dt><dd>-" + formatCAD(r.totalCents) + "</dd></div>";
+    if (result.hstReliefAtClosingCents) {
+      h += "<div><dt>New-home HST relief the builder credits at closing (estimate)</dt><dd>-" + formatCAD(result.hstReliefAtClosingCents) + "</dd></div>";
+    }
   }
   h += "</dl>";
+  if (result.hstReliefAfterClosingCents) {
+    h += "<dl class=\"mc-dl\"><div><dt>May come back to you after closing: new-home HST relief (estimate, not taken off cash to close)</dt><dd>" + formatCAD(result.hstReliefAfterClosingCents) + "</dd></div></dl>";
+  }
   if (result.lttRebateCents) {
     h += "<p class=\"mc-note\">Land transfer tax before the first-time buyer refund is " + formatCAD(result.lttCents) + ".</p>";
   }
@@ -497,7 +536,7 @@ function closingHtml(result) {
     if (r.unsupported) {
       h += "<p class=\"mc-note\">New-home HST relief is not estimated at $1,500,000 or more. Ask the builder and your lawyer.</p>";
     } else {
-      h += "<p class=\"mc-note\">HST on this price is about " + formatCAD(r.hstCents) + ". Federal part of the relief: " + formatCAD(r.federalCents) + ". Ontario part: " + formatCAD(r.provincialCents) + ". Many builders quote prices with HST included and keep the relief. If yours does, tick the HST box above. Confirm in writing who receives the relief. Land transfer tax on a new home may be figured on a price that includes HST, so your lawyer's number can differ.</p>";
+      h += "<p class=\"mc-note\">HST on this price is about " + formatCAD(r.hstCents) + ". Federal part of the relief: " + formatCAD(r.federalCents) + ". Ontario part: " + formatCAD(r.provincialCents) + ". Many builders quote prices with HST included and keep the relief. If yours does, tick the HST box above. Part of the relief is paid to you after closing, and the Ontario new home payment is expected to start in early 2027, so it is not taken off the cash you need on closing day unless your builder credits it. If your builder does, tick the builder credit box above. Confirm in writing who receives the relief. Ontario land transfer tax is figured on the price without HST, so your lawyer's number can differ.</p>";
     }
   }
   if (result.hbtcCents) {
@@ -513,7 +552,7 @@ function savingsHtml(result) {
   if (result.hbpCents) h += "<div><dt>From your RRSP, Home Buyers' Plan</dt><dd>" + formatCAD(result.hbpCents) + "</dd></div>";
   h += "<div><dt>Still to come from other savings</dt><dd>" + formatCAD(result.ownSavingsCents) + "</dd></div></dl>";
   if (result.hbpCents) {
-    h += "<p class=\"mc-note\">You repay the Home Buyers' Plan to your RRSP over 15 years, about " + formatCAD(result.hbpYearlyCents) + " a year. Repayment starts the second year after the withdrawal.</p>";
+    h += "<p class=\"mc-note\">You repay the Home Buyers' Plan to your RRSP over 15 years, about " + formatCAD(result.hbpYearlyCents) + " a year. If your first withdrawal is from 2026 to 2028, repayment does not start until the fifth year after the withdrawal.</p>";
   }
   if (result.hbpCents > 6000000) h += "<p class=\"mc-note\">The Home Buyers' Plan limit is $60,000 per person.</p>";
   if (result.fhsaCents > 4000000) h += "<p class=\"mc-note\">The FHSA lifetime contribution limit is $40,000 per person.</p>";
@@ -593,7 +632,7 @@ function resultHtml(result) {
     "</dl>" +
     savingsHtml(result) +
     "<p class=\"mc-note\">" + insuranceNote + "</p>" +
-    "<p class=\"mc-note\">Cash to close is the down payment, plus land transfer tax after any refund, plus the 8% Ontario tax on the insurance premium, plus the closing costs above, minus any new-home HST relief. Your lawyer will give you the exact figure.</p>" +
+    "<p class=\"mc-note\">Cash to close is the down payment, plus land transfer tax after any refund, plus the 8% Ontario tax on the insurance premium, plus the closing costs above, plus HST on a new home, minus any HST relief your builder credits at closing. Relief paid to you after closing is shown on its own line and is not taken off. Your lawyer will give you the exact figure.</p>" +
     "<h3>Stress test, for information</h3>" +
     "<p>Federally regulated lenders qualify you at <strong>" + formatRate(result.stressRate) + "</strong>, the higher of your rate plus 2 percentage points or 5.25%. You would not pay that rate. The payment at the qualifying rate would be <strong>" + formatCAD(result.stressPaymentCents) + "</strong> " + result.paymentLabel + ".</p>" +
     termBlock +
@@ -735,7 +774,8 @@ function applySample(form, key) {
   form.elements.firstTime.checked = sample.firstTime;
   form.elements.newBuild.checked = sample.newBuild;
   form.elements.hstIncluded.checked = false;
-  form.elements.inWindow.checked = true;
+  form.elements.inWindow.checked = !windowHasPassed();
+  form.elements.builderCredits.checked = false;
   setDownMode(form, sample.downMode);
 }
 
@@ -746,6 +786,11 @@ function init() {
 
   let downMode = "percent";
   setDownMode(form, downMode);
+  if (windowHasPassed()) {
+    form.elements.inWindow.checked = false;
+    const note = document.getElementById("window-help");
+    if (note) note.textContent = "That signing window ended on March 31, 2027, so this box starts unticked. Tick it only if your builder agreement was signed inside the window.";
+  }
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     render(form, output, true);

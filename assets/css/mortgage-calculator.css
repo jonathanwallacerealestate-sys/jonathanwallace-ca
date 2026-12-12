@@ -8,7 +8,7 @@
 }
 .mc-form{margin:0;}
 .mc-output{
-  background:#fff;
+  background:#F7F3EC;
   border:1px solid var(--line);
   border-radius:var(--radius);
   padding:22px 18px 26px;
@@ -72,7 +72,7 @@
   padding:8px 12px;
   border:1px solid var(--line);
   border-radius:999px;
-  background:#fff;
+  background:#F7F3EC;
   font-weight:600;
   color:var(--navy);
   cursor:pointer;
@@ -99,7 +99,7 @@
   max-width:100%;
   border-radius:999px;
   border:1px solid var(--line);
-  background:#fff;
+  background:#F7F3EC;
   color:var(--navy);
   cursor:pointer;
 }

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-13: Faris Team listings drop one, relist one
+
+Why: daily Faris Team sync with REALTOR.ca: one listing gone, one relisted under a new MLS number. Confirmed 2026-12-13.
+- Removed 45 Sheppard Street, Severn (Coldwater), MLS S14149548 (REALTOR.ca ID 30479865). MLS search and address search are both empty, and the REALTOR.ca page 404s.
+- 5395 Line 8 N, Oro-Medonte is back under a new MLS number. MLS S13754446 (removed 2026-12-09, PR #352) to S14245560, REALTOR.ca URL now ID 30582678. Price $1,329,900, 3 bedrooms, 3 bathrooms, House. Address, town (Oro-Medonte), neighbourhood (Rural Oro-Medonte) and type are the same as the old entry. The new highres photo returns HTTP 200.
+- Faris Team cards on /listings/ stay at 50 (one removed, one added). The file updated date is 2026-12-13, and the file note count is 50. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
 ## 2026-12-13: Daily trending blog: property tax increases 2027 North Simcoe
 
 Why: Daily trending blog: property tax increases 2027 North Simcoe. Google Trends' Canada and Ontario daily feeds had no real estate terms and the past-24-hour real estate explore returned no related queries, so the 7-day rising list was used: Ontario "property tax" searches were rising (town of caledon property tax breakout, city of kingston property tax +300%, Ontario energy and property tax credit +90%), while every North Simcoe council is in 2027 budget season. The Royal LePage 2027 forecast breakout was skipped under the December 10 no-brokerage-report rule; rent prices were skipped as covered December 9. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 13, 2026" block with named municipal sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

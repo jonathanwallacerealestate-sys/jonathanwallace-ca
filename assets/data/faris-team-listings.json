@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
@@ -148,18 +148,6 @@
       "mls": "S14160294",
       "url": "https://www.realtor.ca/real-estate/30491535/5-scott-street-penetanguishene",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639296551835170000/reb82/highres/4/s14160294_1.jpg"
-    },
-    {
-      "address": "45 Sheppard Street",
-      "town": "Severn (Coldwater)",
-      "neighbourhood": "Coldwater",
-      "price": 949900,
-      "beds": "3 + 2",
-      "baths": "3",
-      "type": "House",
-      "mls": "S14149548",
-      "url": "https://www.realtor.ca/real-estate/30479865/45-sheppard-street-severn-coldwater",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639294047525370000/reb82/highres/8/s14149548_1.jpg"
     },
     {
       "address": "775 Ontario Street",
@@ -532,6 +520,18 @@
       "mls": "S13761402",
       "url": "https://www.realtor.ca/real-estate/30253532/77-stans-circle-midland",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639245611833000000/reb82/highres/2/s13761402_1.jpg"
+    },
+    {
+      "address": "5395 Line 8 N",
+      "town": "Oro-Medonte",
+      "neighbourhood": "Rural Oro-Medonte",
+      "price": 1329900,
+      "beds": "3",
+      "baths": "3",
+      "type": "House",
+      "mls": "S14245560",
+      "url": "https://www.realtor.ca/real-estate/30582678/5395-line-8-n-oro-medonte-rural-oro-medonte",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639325107801300000/reb82/highres/0/s14245560_1.jpg"
     },
     {
       "address": "50 Beaufort Crescent",

@@ -2,6 +2,14 @@
 
 What each Faris Team listing sync found, when, and what changed. Newest first. One entry per run.
 
+## 2026-12-13
+
+Daily Faris Team sync with REALTOR.ca: one listing gone, one relisted under a new MLS number.
+- Removed 45 Sheppard Street, Severn (Coldwater). MLS S14149548 / REALTOR.ca ID 30479865. House, $949,900. MLS search and address search are both empty; the REALTOR.ca page 404s.
+- Relisted 5395 Line 8 N, Oro-Medonte. Old MLS S13754446 (removed 2026-12-09) to S14245560 / REALTOR.ca ID 30582678. House, $1,329,900, 3 bed, 3 bath. Neighbourhood Rural Oro-Medonte. Highres photo returns HTTP 200.
+- Count stays 50 (one removed, one added).
+- Jonathan Wallace's own listings were left unchanged.
+
 ## 2026-12-09
 
 Removed one Faris Team listing confirmed gone from REALTOR.ca.

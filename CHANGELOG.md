@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-13: Daily trending blog: property tax increases 2027 North Simcoe
+
+Why: Daily trending blog: property tax increases 2027 North Simcoe. Google Trends' Canada and Ontario daily feeds had no real estate terms and the past-24-hour real estate explore returned no related queries, so the 7-day rising list was used: Ontario "property tax" searches were rising (town of caledon property tax breakout, city of kingston property tax +300%, Ontario energy and property tax credit +90%), while every North Simcoe council is in 2027 budget season. The Royal LePage 2027 forecast breakout was skipped under the December 10 no-brokerage-report rule; rent prices were skipped as covered December 9. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 13, 2026" block with named municipal sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-property-tax-increase-2027-north-simcoe with card image assets/img/blog-property-tax-increase-2027-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 10 card as typography reference), subtitle says North Simcoe, not Georgian Bay. Today's REALM listing S14254560 (1031 Cook Dr, Midland; RE/MAX Georgian Bay Realty Ltd, another brokerage) was a loose scene reference only (newer two-storey townhouse row). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-12: 15 Meadows Avenue comparables matched to the home
 
 Why: after the walk-through Jonathan Wallace described the home as a 3-bedroom, 1-bath bungalow, about 1,100 to 1,200 sq. ft. on the main floor, unfinished basement, double garage, on a large flat lot, at $550,000 to $600,000.

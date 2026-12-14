@@ -253,10 +253,13 @@ jwOnIdle(function () {
       if (!name && data.name) name = String(data.name).trim();
       var tags = ['Website Lead', 'Website: ' + formName, 'Page: ' + cleanPath()];
       var attr = readAttribution();
-      if (attr.utm_medium === 'cpc' || attr.utm_medium === 'paid_social') {
+      if (attr.utm_medium === 'cpc' || attr.utm_medium === 'paid_social' || attr.utm_medium === 'paid') {
         /* Paid attribution tag, rolls monthly. Same rule lives in Make scenario 5888704 for Calendly bookings. */
         tags.push('Ads:' + new Date().toISOString().slice(0, 7));
+        var adSrc = String(attr.utm_source || '').toLowerCase();
+        if (adSrc === 'meta' || adSrc === 'facebook' || adSrc === 'fb') tags.push('Ads:Meta');
       }
+      if (formName === 'home-valuation') tags.push('Seller Valuation');
       if (formName === 'newsletter') tags.push('Newsletter: Weekly');
       if (data.listing_alert) tags.push('Listing alert: ' + String(data.listing_alert).slice(0, 80));
       if (String(data.out_of_area || '') === 'yes') tags.push('out_of_area');

@@ -36,6 +36,24 @@
     } catch (e) {}
   }
 
+  /* Meta Lead event on a successful lead post (mirrors the seller page). The pixel itself loads through GTM. */
+  function whenFbq(fn) {
+    if (typeof window.fbq === "function") { fn(); return; }
+    var tries = 0;
+    var timer = window.setInterval(function () {
+      tries += 1;
+      if (typeof window.fbq === "function") { window.clearInterval(timer); fn(); }
+      else if (tries >= 20) window.clearInterval(timer);
+    }, 250);
+  }
+
+  function fireLead() {
+    var eventId = "hv-" + Date.now() + "-" + Math.random().toString(36).slice(2, 10);
+    whenFbq(function () {
+      try { window.fbq("track", "Lead", { content_name: "Home Value" }, { eventID: eventId }); } catch (e) {}
+    });
+  }
+
   function norm(text) {
     return String(text || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
   }
@@ -274,6 +292,7 @@
     post(lead).then(function (r) {
       if (!r.ok) throw new Error("post");
       leadSent = true;
+      fireLead();
       btn.disabled = false;
       lead.setAttribute("data-beacon", "off"); /* already in the CRM: going Back must not send it twice */
       track("hv_contact_submit", { out_of_area: field(lead, "out_of_area").value || "" });

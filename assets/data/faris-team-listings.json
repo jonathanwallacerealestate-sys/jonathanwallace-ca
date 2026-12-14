@@ -1,22 +1,10 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (50 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
+  "note": "Full Faris Team set on /listings/ (49 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
-    {
-      "address": "857 Birchwood Drive",
-      "town": "Midland",
-      "neighbourhood": "",
-      "price": 439900,
-      "beds": "3 + 1",
-      "baths": "2",
-      "type": "House",
-      "mls": "S14220492",
-      "url": "https://www.realtor.ca/real-estate/30556643/857-birchwood-drive-midland",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639316334032430000/reb82/highres/2/s14220492_1.jpg"
-    },
     {
       "address": "1780 Methodist Point Road",
       "town": "Tiny",

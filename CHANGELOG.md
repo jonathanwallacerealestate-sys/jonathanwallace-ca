@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-14: Faris Team listings drop 857 Birchwood Drive
+
+Why: 857 Birchwood Drive, Midland is no longer on REALTOR.ca. MLS search for S14220492 redirects to https://www.realtor.ca/real-estate/30556643/857-birchwood-drive-midland, which 404s ("no longer exists"), and an address search finds no 857. Confirmed 2026-12-14.
+- Removed 857 Birchwood Drive, Midland, MLS S14220492 (REALTOR.ca ID 30556643).
+- Faris Team cards on /listings/ go from 50 to 49. The file updated date is 2026-12-14, and the file note count is 49. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
 ## 2026-12-14: Daily trending blog: lowball offers in a buyer's market
 
 Why: Daily trending blog: lowball offers in a buyer's market. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, sports, an outage), and the real estate category explore returned 429 (rate-limited) on related queries, so the day's Canadian real estate news and Search Console were used: RBC Economics (December 7) and CMP (December 11) reported buyers gaining leverage as November resales slipped, and jonathanwallace.ca drew Search Console impressions for "low ball offer", "lowball offer on house" and "low balling a house offer". Local data was already on the site: November 2026 list-to-sale ratios (95.1% Midland and Penetanguishene, 93.9% Tiny and Tay, 95.3% Wasaga Beach). Skipped as covered in the last 14 days: Bank of Canada December 9 hike, CMHC rental vacancy and rents, brokerage 2027 forecasts (December 10 rule), property tax 2027. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 14, 2026" block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

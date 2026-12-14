@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-14: Daily trending blog: lowball offers in a buyer's market
+
+Why: Daily trending blog: lowball offers in a buyer's market. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, sports, an outage), and the real estate category explore returned 429 (rate-limited) on related queries, so the day's Canadian real estate news and Search Console were used: RBC Economics (December 7) and CMP (December 11) reported buyers gaining leverage as November resales slipped, and jonathanwallace.ca drew Search Console impressions for "low ball offer", "lowball offer on house" and "low balling a house offer". Local data was already on the site: November 2026 list-to-sale ratios (95.1% Midland and Penetanguishene, 93.9% Tiny and Tay, 95.3% Wasaga Beach). Skipped as covered in the last 14 days: Bank of Canada December 9 hike, CMHC rental vacancy and rents, brokerage 2027 forecasts (December 10 rule), property tax 2027. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 14, 2026" block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-lowball-offer-midland-north-simcoe with card image assets/img/blog-lowball-offer-midland-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 13 card as typography reference), kicker says North Simcoe, not Georgian Bay. Today's REALM listing S14255086 (247 Donalda St, Midland; RE/MAX Georgian Bay Realty Ltd, another brokerage) was a loose scene reference only (older two-storey home with a gambrel-style roof, brick lower storey). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-13: Faris Team listings drop one, relist one
 
 Why: daily Faris Team sync with REALTOR.ca: one listing gone, one relisted under a new MLS number. Confirmed 2026-12-13.

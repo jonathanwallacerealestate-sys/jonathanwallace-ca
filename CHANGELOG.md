@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-14: 1555 Baseline Road South relisted under a new MLS® number
+
+Why: Scheduled listing pages vs REALTOR.ca check. The old REALTOR.ca page (ID 30251863, S13760056) now says the listing no longer exists. The same address is live from Faris Team Real Estate Brokerage as MLS® S14248960 at https://www.realtor.ca/real-estate/30586115/1555-baseline-road-s-tiny-rural-tiny, price unchanged at $1,499,900.
+
+- Updated MLS® S13760056 to S14248960 in listings/1555-baseline-road-south-tiny.html (listing-mls, data-listing-mls, hidden mls field, SMS and text-link bodies, page text), llms.txt and scripts/build_newsletter_listings.py. Price and everything else unchanged.
+
 ## 2026-12-14: Faris Team listings drop 857 Birchwood Drive
 
 Why: 857 Birchwood Drive, Midland is no longer on REALTOR.ca. MLS search for S14220492 redirects to https://www.realtor.ca/real-estate/30556643/857-birchwood-drive-midland, which 404s ("no longer exists"), and an address search finds no 857. Confirmed 2026-12-14.

@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-15: Daily trending blog: public land building fine (dock and boathouse permits)
+
+Why: Daily trending blog: public land building fine. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, a Porter Airlines strike notice, an outage), and the real estate category's rising searches over the past 7 days were led by "public land building fine" (Breakout in Ontario, +4,600% in Canada) after the Province announced on December 11 that two Smooth Rock Falls residents were fined for building on public land without a work permit. The same Public Lands Act covers the Georgian Bay shore lands in North Simcoe, so the post answers the local question: do you need a permit to build a dock or boathouse? Skipped: Royal LePage 2027 forecast (December 10 no-brokerage-report rule), rent prices (covered December 9), and the CREA November release (national market stats belong to the Wednesday market update). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 15, 2026" block with named sources (Ontario, Ontario Court of Justice, Township of Tiny, Fisheries and Oceans Canada, board MLS® figures), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-dock-permit-georgian-bay-north-simcoe with card image assets/img/blog-dock-permit-georgian-bay-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 14 card as typography reference), kicker says North Simcoe, not Georgian Bay. No REALM reference was used today (PropTx sign-in not available in the automated run); the cottage and dock are generated and are not a real property.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-14: 1555 Baseline Road South relisted under a new MLS® number
 
 Why: Scheduled listing pages vs REALTOR.ca check. The old REALTOR.ca page (ID 30251863, S13760056) now says the listing no longer exists. The same address is live from Faris Team Real Estate Brokerage as MLS® S14248960 at https://www.realtor.ca/real-estate/30586115/1555-baseline-road-s-tiny-rural-tiny, price unchanged at $1,499,900.

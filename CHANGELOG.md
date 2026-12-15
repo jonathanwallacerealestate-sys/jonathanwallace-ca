@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-15: 267 Robins Point Road relisted at a lower price
+
+Why: REALTOR.ca shows 267 Robins Point Road relisted as S14256746 at $465,900, down from $469,000 under S14171996, confirmed on its listing page.
+- Replaced the Faris Team card for 267 Robins Point Road, Tay (Victoria Harbour). MLS S14171996 to S14256746, price $469,000 to $465,900, REALTOR.ca ID now 30594410. Town, neighbourhood, beds, baths and type are unchanged. The new highres photo returns HTTP 200.
+- Faris Team cards on /listings/ stay at 49. The file updated date is 2026-12-15. listings/index.html rebuilt from the data file. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
 ## 2026-12-15: Daily trending blog: public land building fine (dock and boathouse permits)
 
 Why: Daily trending blog: public land building fine. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, a Porter Airlines strike notice, an outage), and the real estate category's rising searches over the past 7 days were led by "public land building fine" (Breakout in Ontario, +4,600% in Canada) after the Province announced on December 11 that two Smooth Rock Falls residents were fined for building on public land without a work permit. The same Public Lands Act covers the Georgian Bay shore lands in North Simcoe, so the post answers the local question: do you need a permit to build a dock or boathouse? Skipped: Royal LePage 2027 forecast (December 10 no-brokerage-report rule), rent prices (covered December 9), and the CREA November release (national market stats belong to the Wednesday market update). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 15, 2026" block with named sources (Ontario, Ontario Court of Justice, Township of Tiny, Fisheries and Oceans Canada, board MLS® figures), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

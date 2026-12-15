@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
@@ -45,13 +45,13 @@
       "address": "267 Robins Point Road",
       "town": "Tay (Victoria Harbour)",
       "neighbourhood": "Victoria Harbour",
-      "price": 469000,
+      "price": 465900,
       "beds": "3",
       "baths": "2",
       "type": "House",
-      "mls": "S14171996",
-      "url": "https://www.realtor.ca/real-estate/30503987/267-robins-point-road-tay-victoria-harbour",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639300097322800000/reb82/highres/6/s14171996_1.jpg"
+      "mls": "S14256746",
+      "url": "https://www.realtor.ca/real-estate/30594410/267-robins-point-road-tay-victoria-harbour",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639328573742730000/reb82/highres/6/s14256746_1.jpg"
     },
     {
       "address": "301 Concession 4 Road E",

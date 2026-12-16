@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-16: 7 Dock Lane page disabled (no longer on REALTOR.ca)
+
+Why: Scheduled listing pages vs REALTOR.ca check. REALTOR.ca (ID 30384907) says MLS® S13879870 no longer exists, and the address search and map show no active listing.
+- Page file kept. /listings/7-dock-lane-tay, its trailing-slash form and .html now 302 to / in netlify.toml (reversible).
+- Removed from own-listings.json (so /listings/ cards and ItemList rebuild without it), llms.txt (count now 10) and sitemap.xml.
+
 ## 2026-12-16: Daily trending blog: downsizing (Kevin O'Leary smaller-homes comments)
 
 Why: Daily trending blog: downsizing. Google Trends' Canada daily feed was led by "kevin o'leary" (also #2 in Ontario), with the news items all about his December 13 comments that buyers should expect smaller homes now that low rates are over (Fortune, December 15). His comments were about the US, so the post uses them only as the hook and answers the local question: is it a good time to downsize in Midland and North Simcoe? The real estate category's 7-day rising searches were otherwise covered or excluded: Royal LePage 2027 forecast (December 10 no-brokerage-report rule), public land building fine (covered December 15), rent prices (covered December 9), US mortgage rates (US only). Downsizing was last covered in the September 18 retirement living interview, not in the last 14 days, and does not overlap today's Wednesday market update (CREA November stats). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 16, 2026" block with board MLS® figures from the November review, Bank of Canada and Ontario land transfer tax sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

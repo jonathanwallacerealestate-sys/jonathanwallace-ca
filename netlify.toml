@@ -630,19 +630,20 @@
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay"
-  to = "/listings/7-dock-lane-tay.html"
-  status = 200
+  to = "/"
+  status = 302
+  force = true
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay/"
-  to = "/listings/7-dock-lane-tay"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay.html"
-  to = "/listings/7-dock-lane-tay"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]

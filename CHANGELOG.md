@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: Daily trending blog: why homes remain unaffordable
+
+Why: Daily trending blog: why homes remain unaffordable. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, Porter Airlines pilots deal, Anthropic, cricket), and the real estate category's 7-day rising searches showed a new term, "why homes remain unaffordable" (+1,750% in Ontario, +950% in Canada), after the Parliamentary Budget Office's December 15 house price assessment and a CBC News story on December 16 asking why housing still feels unaffordable when prices are falling. The post answers the local question for Midland and North Simcoe with board MLS® figures and Bank of Canada average mortgage rates. Other rising terms were covered or excluded: public land building fine (covered December 15), Toronto and Vancouver rent prices (covered December 9), and non-real-estate noise. The angle is affordability math (payment, stress test income, down payment), not the December 11 first-time buyer cost guide, which it links to. No collision with open PRs, the Wednesday market update or the Friday newsletter. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 17, 2026" block with named sources (board MLS®, Bank of Canada, PBO, CBC News), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-why-homes-still-unaffordable-midland-north-simcoe with card image assets/img/blog-why-homes-still-unaffordable-midland-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 16 card as typography reference), kicker says North Simcoe, not Georgian Bay. No REALM reference was used today (PropTx sign-in not available in the automated run); the house is generated and is not a real property.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-16: 7 Dock Lane page disabled (no longer on REALTOR.ca)
 
 Why: Scheduled listing pages vs REALTOR.ca check. REALTOR.ca (ID 30384907) says MLS® S13879870 no longer exists, and the address search and map show no active listing.

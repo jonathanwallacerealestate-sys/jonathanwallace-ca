@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: RateMyAgent #1 claim kept, asterisk and dated footnote (PR #354, per Jonathan)
+
+Why: On December 17, 2026 Jonathan approved shipping the asterisk version and restated that the "#1 in Midland on RateMyAgent" wording stays static on the site, marked with an asterisk and a small dated footnote, so search and AI answers keep quoting the #1 he held.
+- PR #354 (December 9) re-applied onto current main. The sell pages and the Midland interview page had been redesigned since, so their proof bands and the Midland paragraph got the same asterisk and footnote by hand. Current layouts, ratings and copy are otherwise unchanged.
+- Footnote now dated, per Jonathan's December 17 note that the asterisk should say as of the date the ranking changed: "*Based on RateMyAgent's Midland agent ranking, through November 7, 2026. Rankings update regularly." (Saved RateMyAgent captures show him #1 through the November 7 period and not first from the November 8 update.)
+- Waterfront cottage interview page: "ranked #1 in Penetanguishene and #2 in Midland on RateMyAgent as of December 2026" changed to "the number one rated agent in Midland and Penetanguishene on RateMyAgent*" with the same footnote, so the site never shows him as #2.
+- Rating and review counts are handled separately.
+
 ## 2026-12-17: Daily trending blog: why homes remain unaffordable
 
 Why: Daily trending blog: why homes remain unaffordable. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, Porter Airlines pilots deal, Anthropic, cricket), and the real estate category's 7-day rising searches showed a new term, "why homes remain unaffordable" (+1,750% in Ontario, +950% in Canada), after the Parliamentary Budget Office's December 15 house price assessment and a CBC News story on December 16 asking why housing still feels unaffordable when prices are falling. The post answers the local question for Midland and North Simcoe with board MLS® figures and Bank of Canada average mortgage rates. Other rising terms were covered or excluded: public land building fine (covered December 15), Toronto and Vancouver rent prices (covered December 9), and non-real-estate noise. The angle is affordability math (payment, stress test income, down payment), not the December 11 first-time buyer cost guide, which it links to. No collision with open PRs, the Wednesday market update or the Friday newsletter. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 17, 2026" block with named sources (board MLS®, Bank of Canada, PBO, CBC News), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.

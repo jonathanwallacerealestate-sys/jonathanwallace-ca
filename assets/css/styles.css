@@ -725,3 +725,11 @@ body .post-scope>.post-foot{margin-top:0;padding-top:20px;padding-bottom:24px;}
 @media(max-width:1000px){.promise-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:560px){.promise-grid{grid-template-columns:1fr;}.promise-card__img{aspect-ratio:16/9;}}
 @media(prefers-reduced-motion:reduce){.promise-card__img img{animation:none;}.promise-card,.promise-dlg[open]{transition:none;animation:none;}}
+
+/* Footnote under RateMyAgent ranking claims */
+.jw-fn{display:block;font-size:.78rem;line-height:1.4;font-weight:400;letter-spacing:0;text-transform:none;color:var(--warm-grey,#6B645A);margin-top:6px;}
+p>.jw-fn,li>.jw-fn{margin-top:4px;}
+.hv-hero__stats .jw-fn,.proof .jw-fn,.post-proof .jw-fn,.section--navy .jw-fn,.guide-proof .jw-fn{color:rgba(247,243,236,.78);}
+.hv-hero__stats .jw-fn{font-size:.62rem;margin-top:6px;text-align:center;}
+.post-proof .jw-fn{margin:-6px 0 12px;text-align:center;}
+.sell-proof .jw-fn{text-align:center;}

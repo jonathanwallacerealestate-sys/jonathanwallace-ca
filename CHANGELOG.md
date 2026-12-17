@@ -3,6 +3,15 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: Tay and Tiny town pages rewritten for striking-distance searches (draft for Jonathan's review)
+
+Why: Search Console shows "tay township real estate", "tay real estate", "tiny township realtor", "tiny township real estate" and "tiny beaches cottages for sale waterfront" sitting close to page one. Jonathan approved tightening these pages on December 17, 2026.
+- Titles: Tay "Tay Township Real Estate & Tay Real Estate Guide | Jonathan Wallace"; Tiny "Tiny Township Real Estate & Tiny Township Realtor | Jonathan Wallace". Meta, og and twitter descriptions rewritten to lead with the town and the target phrases.
+- H1s name the target phrases; the opening paragraph now answers what the town's real estate is in the first two sentences, grounded in the towns, beaches and Jonathan's local ownership and residence.
+- Two new answer-first questions at the top of each FAQ, with matching FAQPage schema entries.
+- Internal links: the selling-waterfront Tiny blog's Keep reading line links to the Tiny and Tay guides; the moving-to-Georgian-Bay blog links "Tay Township" and "Tiny Township" to their guides.
+- No spacing changes. The "#1 in Midland on RateMyAgent*" wording and dated footnote are unchanged. Built on top of the December 17 rating sync.
+
 ## 2026-12-17: RateMyAgent rating synced to the live profile (4.97 from 15 verified reviews)
 
 Why: Town pages, interview pages, market history pages and blog proof cards still said 4.96 stars across 16 reviews. The live RateMyAgent profile (rate-my-agent.com/jonathan-wallace-ratings-midland-121710), checked December 17, 2026, shows 4.97 overall from 15 reviews.

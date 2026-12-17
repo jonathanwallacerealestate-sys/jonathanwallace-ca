@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: Faris Team listings drop 1 Hallen Drive
+
+Why: 1 Hallen Drive, Penetanguishene is no longer on REALTOR.ca. MLS search for S14085416 lands on a 404 page ("listing no longer exists", REALTOR.ca ID 30409860), and the address search is empty with no relist. Confirmed 2026-12-17.
+- Removed 1 Hallen Drive, Penetanguishene, MLS S14085416 (REALTOR.ca ID 30409860), $765,000.
+- Faris Team cards on /listings/ go from 49 to 48. The file updated date is 2026-12-17, and the file note count is 48. listings/index.html rebuilt from the data file. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
 ## 2026-12-17: RateMyAgent rating synced to the live profile (4.97 from 15 verified reviews)
 
 Why: Town pages, interview pages, market history pages and blog proof cards still said 4.96 stars across 16 reviews. The live RateMyAgent profile (rate-my-agent.com/jonathan-wallace-ratings-midland-121710), checked December 17, 2026, shows 4.97 overall from 15 reviews.

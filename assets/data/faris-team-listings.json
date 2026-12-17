@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (49 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
+  "note": "Full Faris Team set on /listings/ (48 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
     {
       "address": "1780 Methodist Point Road",
@@ -256,18 +256,6 @@
       "mls": "S14095000",
       "url": "https://www.realtor.ca/real-estate/30419655/51-beck-boulevard-penetanguishene",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639280209376330000/reb82/highres/0/s14095000_1.jpg"
-    },
-    {
-      "address": "1 Hallen Drive",
-      "town": "Penetanguishene",
-      "neighbourhood": "",
-      "price": 765000,
-      "beds": "3 + 1",
-      "baths": "4",
-      "type": "House",
-      "mls": "S14085416",
-      "url": "https://www.realtor.ca/real-estate/30409860/1-hallen-drive-penetanguishene",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639277415426330000/reb82/highres/6/s14085416_1.jpg"
     },
     {
       "address": "421 Midland Avenue",

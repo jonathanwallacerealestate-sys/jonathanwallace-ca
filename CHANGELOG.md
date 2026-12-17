@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: RateMyAgent rating synced to the live profile (4.97 from 15 verified reviews)
+
+Why: Town pages, interview pages, market history pages and blog proof cards still said 4.96 stars across 16 reviews. The live RateMyAgent profile (rate-my-agent.com/jonathan-wallace-ratings-midland-121710), checked December 17, 2026, shows 4.97 overall from 15 reviews.
+- Every stale 4.96 / 16 count on public pages, llms.txt and the content notes now reads 4.97 / 15, dated December 2026 where the line carries a date. About page stat card now says 15 verified reviews.
+- Town review splits updated to the live profile: five of the reviews in Midland, four in Penetanguishene.
+- Selling waterfront in Tiny blog: "more than $300,000,000 in career volume" corrected to "more than $350 million".
+- The "#1 in Midland on RateMyAgent*" wording and its dated footnote are unchanged.
+
 ## 2026-12-17: RateMyAgent #1 claim kept, asterisk and dated footnote (PR #354, per Jonathan)
 
 Why: On December 17, 2026 Jonathan approved shipping the asterisk version and restated that the "#1 in Midland on RateMyAgent" wording stays static on the site, marked with an asterisk and a small dated footnote, so search and AI answers keep quoting the #1 he held.

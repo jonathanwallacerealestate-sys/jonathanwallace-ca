@@ -1,0 +1,116 @@
+{
+  "_note": "Review pools for the rotating review cards on the homepage (pool \"home-page\") and /home-value.html (pool \"home\"). The two pools do not overlap. Text is copied verbatim from RateMyAgent review cards on the site or from Jonathan's Google review captures. Long Google reviews are trimmed with an ellipsis. Never write or paraphrase review text. Names are exactly as the source shows them. Built by hand; scripts/ does not generate it.",
+  "show": 3,
+  "reviews": [
+    {
+      "name": "Daniel Landry",
+      "source": "ratemyagent",
+      "source_url": "https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Daniel-Landry-2026-07-19-156455",
+      "date": "2026-07-19",
+      "date_label": "July 19, 2026",
+      "text": "Jonathan was extremely helpful and responsive during the sale of our property. He was able to provide us with additional reliable resources to assist with the preparation and sale of the home. He planned and executed a successful strategy for a sale above our expected price and in our required timeframe.",
+      "role": "Seller",
+      "pool": "home"
+    },
+    {
+      "name": "Wendy Shea",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Jonathan worked really hard to sell our house. He got us the best price. Very professional. He will get our next house too. Thanks Jonathan!",
+      "role": "Seller",
+      "pool": "home"
+    },
+    {
+      "name": "Ruth",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Jonathan Wallace is a top notch professional realtor delivering above and beyond expectations and results!!! He is knowledgeable, consistent, reliable, resourceful and brings a lot of experience to his profession. The market was challenging and when the chips were down he brought 4 competing offers driving the price…",
+      "role": "Seller",
+      "pool": "home"
+    },
+    {
+      "name": "Dan Szypka",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "I had the pleasure of working with Jonathan to represent me in the sale of an investment property. He was professional, knowledgeable, and made the entire process smooth from start to finish. I would highly recommend Jonathan to any fellow investor looking to buy or sell a property",
+      "role": "Seller",
+      "pool": "home"
+    },
+    {
+      "name": "Brenda Stevens",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Jonathan is a highly professional realtor. He is very approachable and attentive. Jonathan helped me sell my condo and buy a house that met both my needs and wants perfectly. I would highly recommend Jonathan and will definitely work with him again should I decide to move. I have bought and sold 6 homes in various…",
+      "role": null,
+      "pool": "home"
+    },
+    {
+      "name": "Paul Federici",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "I hired Jonathan to sell my house during a very stressful time in my life. Even though I definitely wasn’t the easiest person to work with, Jonathan was always calm, patient, reliable, professional, and available anytime I needed him. I grew to really respect him both as a person and as an agent. He has great market…",
+      "role": null,
+      "pool": "home"
+    },
+    {
+      "name": "Rachael Bebb",
+      "source": "ratemyagent",
+      "source_url": "https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Rachael-Bebb-2026-07-11-156027",
+      "date": "2026-07-11",
+      "date_label": "July 11, 2026",
+      "text": "Jonathan has been so great to work with. You can tell he is passionate and cares about the work he does. Jonathan took the time to learn what myself and my family were looking for and had patience with us while we house searched. He took us to several listings and helped us find the perfect multigenerational home. I would 100% recommend working with Jonathan, and if we are ever in need of another realtor he will be my first call.",
+      "role": "Buyer",
+      "pool": "home-page"
+    },
+    {
+      "name": "Shane & Danielle Steenhoek",
+      "source": "ratemyagent",
+      "source_url": "https://www.rate-my-agent.com/ratings/Jonathan-Wallace-Reviewed-By-Shane-Danielle-Steenhoek-2026-05-07-151911",
+      "date": "2026-05-07",
+      "date_label": "May 7, 2026",
+      "text": "Jon was incredibly helpful and knowledgeable right from the very first meeting. As first-time homebuyers we had plenty of questions and were looking for guidance through the process. Once we found a home we wanted to offer on is where Jon's ability really shined, negotiating us to a purchase price we were very happy with. Support continued right through until closing, and sitting in our new home we are very grateful for the work that Jon put in to help us get here.",
+      "role": "Buyers",
+      "pool": "home-page"
+    },
+    {
+      "name": "Matt Littzen",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Professional, punctual, realistic and data driven. A pleasure to deal with. Would recommend him to anyone.",
+      "role": null,
+      "pool": "home-page"
+    },
+    {
+      "name": "Cheryl Matson",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "My experience with Jonathan Wallace has been great. He is professional, timely with responses, maintains contact, all with a friendly and relaxed style that I couldn’t appreciate more. He has been my realtor for several years now and has always been excellent to deal with. I highly recommend him to anyone looking to…",
+      "role": null,
+      "pool": "home-page"
+    },
+    {
+      "name": "Francesco De Dominicis",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "It was an absolute please working with Jonathan Wallace. He was easy to work with, quick to respond and always picked up his phone. Looking forward to working together again in the future",
+      "role": null,
+      "pool": "home-page"
+    },
+    {
+      "name": "Carol O Rourke",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Jonathan was a pleasure to work with and have already recommended him to family members. He is very knowledgeable and communication and feedback was great. We are very happy with the service he provided.",
+      "role": null,
+      "pool": "home-page"
+    },
+    {
+      "name": "vishwas acharya",
+      "source": "google",
+      "source_url": "https://g.page/r/CfQzrFkvJUg4EBM",
+      "text": "Jonathan is very good person first, then a realtor. I have been associated with him since over a year now and my experience dealing with him has been very positive. I rely on his for honest and factual advices in my real estate related decisions. He has thorough Midland market knowledge and insights. Where possible…",
+      "role": null,
+      "pool": "home-page"
+    }
+  ]
+}

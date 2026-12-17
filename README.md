@@ -65,6 +65,16 @@ To add the next one:
 5. In `netlify.toml`, copy the three redirect rules for `/listings/193-gouett-street-tay` and change the slug. The clean URL (no `.html`) is the canonical. In `_headers`, copy the `X-Robots-Tag: noindex, follow` lines for the new path.
 6. Do not add the URL to the header, footer, `sitemap.xml`, or `llms.txt`.
 
+### How /listings/ is grouped
+
+`/listings/` groups every active card by town, then by neighbourhood for Tiny, Tay and the nearby towns. Filter buttons sit at the top (All, each town with a count, neighbourhood buttons for the town you pick). Each group is also plain HTML with its own heading and anchor (`/listings/#lafontaine`, `#victoria-harbour`, `#tiny`), so it reads with no JavaScript.
+
+- Data: `assets/data/own-listings.json` (Jonathan's own cards) and `assets/data/faris-team-listings.json` (daily REALTOR.ca sync). Each entry has `town` and `neighbourhood`. Use the REALTOR.ca community, for example `Lafontaine` or `Rural Tiny`, or leave it empty when the listing does not say. A new Faris entry without `neighbourhood` is placed from the bracket in `town` (`Tiny (Wyevale)`) or the REALTOR.ca url (`...-tiny-rural-tiny`). Anything else in Tiny or Tay lands under "Elsewhere in Tiny". Do not guess a neighbourhood.
+- Build: `python3 scripts/build_listings_index.py` rewrites the region between the LISTING GROUPS markers in `listings/index.html` and its ItemList. It runs in the Netlify build before `check_site.py`, and `check_site.py` fails if the page is out of date. Never edit the cards in `listings/index.html` by hand. Edit the JSON and run the script.
+- Filter buttons: `assets/js/listings-filter.js`. Styles: the end of `assets/css/listing.css`.
+- New town or neighbourhood: nothing to add. Towns other than Midland, Penetanguishene, Tiny, Tay and Wasaga Beach go under "Nearby areas", one group each.
+- Sold or removed listings: delete the entry from the JSON. Sold listings never appear in the groups.
+
 Book a showing time opens `https://calendly.com/jonathan-faristeam/private-showing-request?a1=CALENDLY_A1` in a new tab. The same link is the sticky bar's Book a showing button. Both carry `data-cta="calendly-showing"`. People who would rather not use a calendar still get the Netlify form `showing-request` (name, email, phone, preferred times, hidden address and MLS). `assets/js/main.js` already mirrors that submit to the same Make.com lead webhook as the other forms. Call uses `tel:+17054332525`. Text, on small screens, uses `sms:+17054332525`. Display the number as 705-433-2525.
 
 ## Before launch — replace these

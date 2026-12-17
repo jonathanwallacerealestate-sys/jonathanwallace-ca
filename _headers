@@ -90,14 +90,6 @@
 /assets/img/spring-guide/*
   X-Robots-Tag: noindex, nofollow
 
-# Hidden Meta ad landing. Not in the nav or sitemap.
-/seller-valuation
-  X-Robots-Tag: noindex, nofollow
-/seller-valuation/
-  X-Robots-Tag: noindex, nofollow
-/seller-valuation/index.html
-  X-Robots-Tag: noindex, nofollow
-
 # Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
 /eval/188-old-mill-road
   X-Robots-Tag: noindex, nofollow
@@ -260,4 +252,74 @@
 /eval/684-concession-road-18-west/*
   X-Robots-Tag: noindex, nofollow
 /eval/684-concession-road-18-west*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/5-meadowbrook-blvd
+  X-Robots-Tag: noindex, nofollow
+/eval/5-meadowbrook-blvd/
+  X-Robots-Tag: noindex, nofollow
+/eval/5-meadowbrook-blvd/*
+  X-Robots-Tag: noindex, nofollow
+/eval/5-meadowbrook-blvd*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/254-macartney-st
+  X-Robots-Tag: noindex, nofollow
+/eval/254-macartney-st/
+  X-Robots-Tag: noindex, nofollow
+/eval/254-macartney-st/*
+  X-Robots-Tag: noindex, nofollow
+/eval/254-macartney-st*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/lot-18-lakeland-drive
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive/
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive/*
+  X-Robots-Tag: noindex, nofollow
+/eval/lot-18-lakeland-drive*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/17-henry-ball-court
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court/
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court/*
+  X-Robots-Tag: noindex, nofollow
+/eval/17-henry-ball-court*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client page. Not in the nav, sitemap.xml, or llms.txt.
+/eval/2-joshua-court
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court/
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court/*
+  X-Robots-Tag: noindex, nofollow
+/eval/2-joshua-court*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/15-meadows-avenue
+  X-Robots-Tag: noindex, nofollow
+/eval/15-meadows-avenue/
+  X-Robots-Tag: noindex, nofollow
+/eval/15-meadows-avenue/*
+  X-Robots-Tag: noindex, nofollow
+/eval/15-meadows-avenue*
+  X-Robots-Tag: noindex, nofollow
+
+# Private client evaluation. Not in the nav, sitemap.xml, or llms.txt.
+/eval/425-farquhar-street
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street/
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street/*
+  X-Robots-Tag: noindex, nofollow
+/eval/425-farquhar-street*
   X-Robots-Tag: noindex, nofollow

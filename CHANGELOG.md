@@ -3,6 +3,684 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: RateMyAgent #1 claim kept, asterisk and dated footnote (PR #354, per Jonathan)
+
+Why: On December 17, 2026 Jonathan approved shipping the asterisk version and restated that the "#1 in Midland on RateMyAgent" wording stays static on the site, marked with an asterisk and a small dated footnote, so search and AI answers keep quoting the #1 he held.
+- PR #354 (December 9) re-applied onto current main. The sell pages and the Midland interview page had been redesigned since, so their proof bands and the Midland paragraph got the same asterisk and footnote by hand. Current layouts, ratings and copy are otherwise unchanged.
+- Footnote now dated, per Jonathan's December 17 note that the asterisk should say as of the date the ranking changed: "*Based on RateMyAgent's Midland agent ranking, through November 7, 2026. Rankings update regularly." (Saved RateMyAgent captures show him #1 through the November 7 period and not first from the November 8 update.)
+- Waterfront cottage interview page: "ranked #1 in Penetanguishene and #2 in Midland on RateMyAgent as of December 2026" changed to "the number one rated agent in Midland and Penetanguishene on RateMyAgent*" with the same footnote, so the site never shows him as #2.
+- Rating and review counts are handled separately.
+
+## 2026-12-17: Daily trending blog: why homes remain unaffordable
+
+Why: Daily trending blog: why homes remain unaffordable. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, Porter Airlines pilots deal, Anthropic, cricket), and the real estate category's 7-day rising searches showed a new term, "why homes remain unaffordable" (+1,750% in Ontario, +950% in Canada), after the Parliamentary Budget Office's December 15 house price assessment and a CBC News story on December 16 asking why housing still feels unaffordable when prices are falling. The post answers the local question for Midland and North Simcoe with board MLS® figures and Bank of Canada average mortgage rates. Other rising terms were covered or excluded: public land building fine (covered December 15), Toronto and Vancouver rent prices (covered December 9), and non-real-estate noise. The angle is affordability math (payment, stress test income, down payment), not the December 11 first-time buyer cost guide, which it links to. No collision with open PRs, the Wednesday market update or the Friday newsletter. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 17, 2026" block with named sources (board MLS®, Bank of Canada, PBO, CBC News), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-why-homes-still-unaffordable-midland-north-simcoe with card image assets/img/blog-why-homes-still-unaffordable-midland-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 16 card as typography reference), kicker says North Simcoe, not Georgian Bay. No REALM reference was used today (PropTx sign-in not available in the automated run); the house is generated and is not a real property.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-16: 7 Dock Lane page disabled (no longer on REALTOR.ca)
+
+Why: Scheduled listing pages vs REALTOR.ca check. REALTOR.ca (ID 30384907) says MLS® S13879870 no longer exists, and the address search and map show no active listing.
+- Page file kept. /listings/7-dock-lane-tay, its trailing-slash form and .html now 302 to / in netlify.toml (reversible).
+- Removed from own-listings.json (so /listings/ cards and ItemList rebuild without it), llms.txt (count now 10) and sitemap.xml.
+
+## 2026-12-16: Daily trending blog: downsizing (Kevin O'Leary smaller-homes comments)
+
+Why: Daily trending blog: downsizing. Google Trends' Canada daily feed was led by "kevin o'leary" (also #2 in Ontario), with the news items all about his December 13 comments that buyers should expect smaller homes now that low rates are over (Fortune, December 15). His comments were about the US, so the post uses them only as the hook and answers the local question: is it a good time to downsize in Midland and North Simcoe? The real estate category's 7-day rising searches were otherwise covered or excluded: Royal LePage 2027 forecast (December 10 no-brokerage-report rule), public land building fine (covered December 15), rent prices (covered December 9), US mortgage rates (US only). Downsizing was last covered in the September 18 retirement living interview, not in the last 14 days, and does not overlap today's Wednesday market update (CREA November stats). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 16, 2026" block with board MLS® figures from the November review, Bank of Canada and Ontario land transfer tax sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-downsizing-midland-north-simcoe with card image assets/img/blog-downsizing-midland-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 15 card as typography reference), kicker says North Simcoe, not Georgian Bay. No REALM reference was used today (PropTx sign-in not available in the automated run); the house is generated and is not a real property.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-15: 267 Robins Point Road relisted at a lower price
+
+Why: REALTOR.ca shows 267 Robins Point Road relisted as S14256746 at $465,900, down from $469,000 under S14171996, confirmed on its listing page.
+- Replaced the Faris Team card for 267 Robins Point Road, Tay (Victoria Harbour). MLS S14171996 to S14256746, price $469,000 to $465,900, REALTOR.ca ID now 30594410. Town, neighbourhood, beds, baths and type are unchanged. The new highres photo returns HTTP 200.
+- Faris Team cards on /listings/ stay at 49. The file updated date is 2026-12-15. listings/index.html rebuilt from the data file. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
+## 2026-12-15: Daily trending blog: public land building fine (dock and boathouse permits)
+
+Why: Daily trending blog: public land building fine. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, a Porter Airlines strike notice, an outage), and the real estate category's rising searches over the past 7 days were led by "public land building fine" (Breakout in Ontario, +4,600% in Canada) after the Province announced on December 11 that two Smooth Rock Falls residents were fined for building on public land without a work permit. The same Public Lands Act covers the Georgian Bay shore lands in North Simcoe, so the post answers the local question: do you need a permit to build a dock or boathouse? Skipped: Royal LePage 2027 forecast (December 10 no-brokerage-report rule), rent prices (covered December 9), and the CREA November release (national market stats belong to the Wednesday market update). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 15, 2026" block with named sources (Ontario, Ontario Court of Justice, Township of Tiny, Fisheries and Oceans Canada, board MLS® figures), FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-dock-permit-georgian-bay-north-simcoe with card image assets/img/blog-dock-permit-georgian-bay-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 14 card as typography reference), kicker says North Simcoe, not Georgian Bay. No REALM reference was used today (PropTx sign-in not available in the automated run); the cottage and dock are generated and are not a real property.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-14: 1555 Baseline Road South relisted under a new MLS® number
+
+Why: Scheduled listing pages vs REALTOR.ca check. The old REALTOR.ca page (ID 30251863, S13760056) now says the listing no longer exists. The same address is live from Faris Team Real Estate Brokerage as MLS® S14248960 at https://www.realtor.ca/real-estate/30586115/1555-baseline-road-s-tiny-rural-tiny, price unchanged at $1,499,900.
+
+- Updated MLS® S13760056 to S14248960 in listings/1555-baseline-road-south-tiny.html (listing-mls, data-listing-mls, hidden mls field, SMS and text-link bodies, page text), llms.txt and scripts/build_newsletter_listings.py. Price and everything else unchanged.
+
+## 2026-12-14: Faris Team listings drop 857 Birchwood Drive
+
+Why: 857 Birchwood Drive, Midland is no longer on REALTOR.ca. MLS search for S14220492 redirects to https://www.realtor.ca/real-estate/30556643/857-birchwood-drive-midland, which 404s ("no longer exists"), and an address search finds no 857. Confirmed 2026-12-14.
+- Removed 857 Birchwood Drive, Midland, MLS S14220492 (REALTOR.ca ID 30556643).
+- Faris Team cards on /listings/ go from 50 to 49. The file updated date is 2026-12-14, and the file note count is 49. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
+## 2026-12-14: Daily trending blog: lowball offers in a buyer's market
+
+Why: Daily trending blog: lowball offers in a buyer's market. Google Trends' Canada and Ontario daily feeds had no real estate terms (weather, sports, an outage), and the real estate category explore returned 429 (rate-limited) on related queries, so the day's Canadian real estate news and Search Console were used: RBC Economics (December 7) and CMP (December 11) reported buyers gaining leverage as November resales slipped, and jonathanwallace.ca drew Search Console impressions for "low ball offer", "lowball offer on house" and "low balling a house offer". Local data was already on the site: November 2026 list-to-sale ratios (95.1% Midland and Penetanguishene, 93.9% Tiny and Tay, 95.3% Wasaga Beach). Skipped as covered in the last 14 days: Bank of Canada December 9 hike, CMHC rental vacancy and rents, brokerage 2027 forecasts (December 10 rule), property tax 2027. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 14, 2026" block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-lowball-offer-midland-north-simcoe with card image assets/img/blog-lowball-offer-midland-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 13 card as typography reference), kicker says North Simcoe, not Georgian Bay. Today's REALM listing S14255086 (247 Donalda St, Midland; RE/MAX Georgian Bay Realty Ltd, another brokerage) was a loose scene reference only (older two-storey home with a gambrel-style roof, brick lower storey). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-13: Faris Team listings drop one, relist one
+
+Why: daily Faris Team sync with REALTOR.ca: one listing gone, one relisted under a new MLS number. Confirmed 2026-12-13.
+- Removed 45 Sheppard Street, Severn (Coldwater), MLS S14149548 (REALTOR.ca ID 30479865). MLS search and address search are both empty, and the REALTOR.ca page 404s.
+- 5395 Line 8 N, Oro-Medonte is back under a new MLS number. MLS S13754446 (removed 2026-12-09, PR #352) to S14245560, REALTOR.ca URL now ID 30582678. Price $1,329,900, 3 bedrooms, 3 bathrooms, House. Address, town (Oro-Medonte), neighbourhood (Rural Oro-Medonte) and type are the same as the old entry. The new highres photo returns HTTP 200.
+- Faris Team cards on /listings/ stay at 50 (one removed, one added). The file updated date is 2026-12-13, and the file note count is 50. No other listings changed. Jonathan Wallace's own listings are unchanged.
+
+## 2026-12-13: Daily trending blog: property tax increases 2027 North Simcoe
+
+Why: Daily trending blog: property tax increases 2027 North Simcoe. Google Trends' Canada and Ontario daily feeds had no real estate terms and the past-24-hour real estate explore returned no related queries, so the 7-day rising list was used: Ontario "property tax" searches were rising (town of caledon property tax breakout, city of kingston property tax +300%, Ontario energy and property tax credit +90%), while every North Simcoe council is in 2027 budget season. The Royal LePage 2027 forecast breakout was skipped under the December 10 no-brokerage-report rule; rent prices were skipped as covered December 9. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 13, 2026" block with named municipal sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-property-tax-increase-2027-north-simcoe with card image assets/img/blog-property-tax-increase-2027-north-simcoe-card.jpg.
+- Card image is newly generated (Artlist plate plus the December 10 card as typography reference), subtitle says North Simcoe, not Georgian Bay. Today's REALM listing S14254560 (1031 Cook Dr, Midland; RE/MAX Georgian Bay Realty Ltd, another brokerage) was a loose scene reference only (newer two-storey townhouse row). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-12: 15 Meadows Avenue comparables matched to the home
+
+Why: after the walk-through Jonathan Wallace described the home as a 3-bedroom, 1-bath bungalow, about 1,100 to 1,200 sq. ft. on the main floor, unfinished basement, double garage, on a large flat lot, at $550,000 to $600,000.
+- Sold section now leads with closer matches between $530,000 and $610,000: 24 Glacier Tr, 72 Bay St, 8 John Dillingno St, 490 Park St, 382 Rope Blvd. 24 Crescent Dr and 1810 Gratrix Rd stay as the large-lot, well-and-septic sales at the top. Removed 83 King Rd, 28 Hunter Ave, 49 Becketts Sdrd, 147 Lumber Rd and 218 Jephson St.
+- New comparables carry up to 15 photos each (490 Park St has 14; one would not download). sold-comparables.pdf and the combined PDF rebuilt. Letter unchanged ($550,000 to $600,000, list not higher than $589,900).
+
+## 2026-12-12: 15 Meadows Avenue suggested list price $589,900
+
+Why: Jonathan Wallace set the suggested list price after the walk-through.
+- Hero now shows "Suggested list price: not higher than $589,900." under the $550,000 to $600,000 range, as on 425 Farquhar Street.
+- Letter value sentence now ends "supporting a maximum recommended list price of $589,900." Replaced letter-of-opinion.pdf and rebuilt the combined PDF.
+
+## 2026-12-12: 15 Meadows Avenue opinion is $550,000 to $600,000 after the walk-through
+
+Why: Jonathan Wallace viewed the home and set the sale price between $550,000 and $600,000 (large flat lot).
+- Hero, meta descriptions and the signed letter read $550,000 to $600,000. Still no suggested list price.
+- Removed the unvisited disclosure, since he has now been to the home. The "not an appraisal" line stays.
+- Replaced letter-of-opinion.pdf and rebuilt the combined PDF. Comparables and sold-comparables.pdf unchanged.
+
+## 2026-12-12: 15 Meadows Avenue opinion lowered to $600,000 to $650,000, new comparables
+
+Why: Jonathan Wallace arrived at the home and said it reads closer to $600,000 to $625,000, $650,000 at most. He asked for Waubaushene and Victoria Harbour sales in that range from REALM.
+- Hero, meta descriptions and the signed letter now read $600,000 to $650,000. Still no suggested list price.
+- Sold section replaced with seven 2026 sales between $615,000 and $650,000: 24 Crescent Dr, 83 King Rd, 28 Hunter Ave, 49 Becketts Sdrd, 147 Lumber Rd, 1810 Gratrix Rd, 218 Jephson St. The waterfront and $800,000-plus sales from the first version are removed. For sale keeps 161 Forest Harbour Pkwy ($699,999, 267 days); 193 Gouett St (waterfront) removed.
+- letter-of-opinion.pdf, sold-comparables.pdf and the combined PDF rebuilt. The unvisited disclosure stays until Jonathan confirms he has walked the home.
+
+## 2026-12-12: Private evaluation for 15 Meadows Avenue, Waubaushene
+
+Why: Jonathan Wallace asked for the letter of opinion landing page for Wayne Boyer, following the Personalized Home Value Report SOP, ahead of his noon appointment at the home. He set the range and may revise it after the visit.
+- New page at /eval/15-meadows-avenue, same section order as 425 Farquhar Street. Opinion $700,000 to $750,000 as of December 12, 2026. No suggested list price given. The unvisited disclosure sits under the downloads; remove it once Jonathan confirms he has walked the home.
+- Six sales and two for sale from his two December 12 REALM emails: 83 King Rd, 172 Duck Bay Rd (waterfront, shows what $800,000 buys on the water), 66 Meadows Ave, 295 Duck Bay Rd, 52 Meadows Ave, 38 Forest Harbour Pkwy; for sale 161 Forest Harbour Pkwy and 193 Gouett St. The earlier 295 Duck Bay Rd record (S12020135, $749,500, no sale date) is left out because the home relisted and sold for $685,000 on July 4, 2025. Photos at 1024 px, up to 25 per sale and 20 per active (66 Meadows Ave has 20; five of its photos would not download).
+- letter-of-opinion.pdf is the signed one-page Faris letter. sold-comparables.pdf is the portrait summary. The combined PDF is the letter followed by the summary.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-12-11: Sell header video replaced with a realistic drone pull-out
+
+Why: Jonathan Wallace said the first Sell clip's zoom-out made new detail appear as it moved and did not look real. He picked a new realistic wide drone still (brick bungalow in an established Midland-style subdivision, couple walking a golden retriever, no recycling bins) and a slow drone climb and pull-back over it.
+- New assets/video/sell-hero-desktop-v2.mp4 (1080p, 2.6 MB) and sell-hero-mobile-v2.mp4 (720p, 0.9 MB), posters assets/img/sell-hero-v2-poster-1920/1280.webp. Old sell-hero-* video and poster files removed. New file names so browsers do not keep the old clip cached.
+- Markup and styles unchanged.
+
+## 2026-12-11: First-time buyer card image redone (no snow, no water)
+
+Why: Jonathan said there is no snow on the ground yet and to stop putting water in the background unless he asks for waterfront. He picked the third plate, then asked that the couple not stand in the street.
+- Replaced assets/img/blog-first-time-buyer-midland-buy-now-or-wait-card.jpg: bare trees, dormant lawn, no water, couple on the front walk. Alt text updated on the post and blog cards.
+- Blog thumbnail SOP updated with the no-snow and no-water rules (DEC-20261211-01, DEC-20261211-02).
+
+## 2026-12-11: Blog: 2026 year in review (January to November)
+
+Why: Jonathan Wallace asked for a plain-language full-year analysis to back the December 11 newsletter, comparing the whole year with last year rather than November to November.
+- New post /blog-market-update-2026-year-in-review, built from last week's post file (byline "Jonathan Wallace, REALTOR®", card in the body, not as a header). Figures from Jeff Barr's monthly reports (January to October CSV plus his November 2026 email); averages weighted by monthly sales. Plain-language rules from the blog SOP: one stats table, six Q&A with matching FAQ schema.
+- Card assets/img/market-2026-year-in-review-card.jpg: Artlist Nano Banana 2 text-to-image plate (no reference photo supplied), "GEORGIAN BAY MARKET UPDATE" in ivory Playfair caps, gold rule, "2026 Year in Review" enlarged at Jonathan's request. No shadow or gradient.
+- blog.html: new card in the LATEST MARKET UPDATE slot; the Nov 30 to Dec 6 weekly moved to the top of the archive. ItemList JSON-LD rebuilt from the visible card order. sitemap.xml, llms.txt, netlify.toml (/market-update-latest and the pretty URL) updated. Homepage synced by scripts/sync_home_slots.py.
+
+## 2026-12-11: First-time buyer guide: what it costs to buy in Midland, and whether to wait
+
+Why: Jonathan Wallace workshopped this post by voice from his own buyer conversation ("is now a good time to buy, or should I wait?") after the December 9 rate hike, and said to push it live.
+- New post /blog-first-time-buyer-midland-buy-now-or-wait with card image assets/img/blog-first-time-buyer-midland-buy-now-or-wait-card.jpg (Artlist Nano Banana 2 text-to-image plate, lettering in code per the blog thumbnail SOP; no reference photo, since he was driving).
+- Numbers: $550,000 home, minimum down payment ($30,000), Ontario land transfer tax $7,475 ($3,475 after the $4,000 first-time rebate, no Midland municipal tax), 8% PST on the 4% CMHC premium ($1,664), about $5,000 closing costs, 4.40% five-year fixed, 25-year amortization. Waiting scenarios: price down 3% with rates flat ($2,879 a month) or up half a point ($3,026), against $2,963 today.
+- The 95 to 96% sale-to-list figure is Jonathan's market read, written as about 4% to 5% under asking with no source. Down payment programs (FHSA, RRSP Home Buyers' Plan, Home Buyers' Amount, first-time GST rebate on new homes, County of Simcoe Affordable Homeownership Program, on a waitlist) sourced to CRA, CMHC and the County. No brokerage sources.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-11: 425 Farquhar Street opinion range final at $425,000 to $450,000
+
+Why: Jonathan Wallace settled on $425,000 as the low end.
+- Hero and description meta tags read $425,000 to $450,000. Suggested list price stays not higher than $449,900.
+- Replaced letter-of-opinion.pdf and rebuilt the combined PDF. sold-comparables.pdf unchanged.
+
+## 2026-12-11: 425 Farquhar Street opinion range is $430,000 to $450,000
+
+Why: Jonathan Wallace raised the low end of the opinion again.
+- Hero and description meta tags now read $430,000 to $450,000. Suggested list price stays not higher than $449,900.
+- Replaced letter-of-opinion.pdf and rebuilt the combined PDF. sold-comparables.pdf unchanged.
+
+## 2026-12-11: 425 Farquhar Street opinion range is $425,000 to $450,000
+
+Why: Jonathan Wallace revised the opinion after confirming the interior is in good shape.
+- The hero and the meta, Open Graph, and Twitter descriptions now read $425,000 to $450,000. Suggested list price stays not higher than $449,900.
+- Replaced letter-of-opinion.pdf with the revised signed letter and rebuilt the combined PDF. sold-comparables.pdf was not changed.
+
+## 2026-12-11: Private evaluation for 425 Farquhar Street, Gravenhurst
+
+Why: Jonathan Wallace asked for the letter of opinion landing page for The Estate of Robert Matson, following the Personalized Home Value Report SOP. He has visited the home.
+- New page at /eval/425-farquhar-street, same section order as 188 Old Mill Road, formal letter of opinion framing (no free-report heading). Opinion $420,000 to $440,000 as of December 11, 2026, with a suggested list price not higher than $449,900. No unvisited disclosure, because Jonathan walked the home on December 9.
+- Four sold comparables (365 Pinegrove St, 190 Winewood Ave W, 570 Pinedale Rd, 430 Farquhar St) and one for sale (160 Isaac St), from his December 11 REALM email. Photos at 640 px, up to 25 per sold and 20 for the active.
+- letter-of-opinion.pdf is the signed one-page Faris letter. sold-comparables.pdf is the portrait summary. The combined PDF is the letter followed by the summary.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-12-11: Recognition row icons
+
+Why: Jonathan Wallace asked for Artlist-made icons for the Recognition cards, which were text-only apart from the 2025 Readers' Choice tile.
+- New assets/img/emblem-rookie-of-the-year.jpg, emblem-platinum-masters-club.jpg, emblem-top-10-percent.jpg, emblem-certified-luxury-agent.jpg: champagne-gold line art on charcoal, no lettering, matched to emblem-readers-choice-2025.jpg. Generic symbols, not imitations of any organisation's badge.
+- Every page with the Recognition/award row now shows all five tiles. Several pages (index, join, newsletter, home-value, the "which agent" pages, seller-valuation) were also missing the Readers' Choice tile; it is now filled in everywhere.
+- Open idea: swap the Platinum + Masters Club icon for the official Faris Team badges from his 2026 award graphic if he wants it.
+
+## 2026-12-11: Blog page Friday email sign-up simplified
+
+Why: Jonathan Wallace said the sign-up band on the blog page did not look good and asked for something simpler with cleaner lines.
+- blog.html (.nl-band styles only): heading and one line of copy on top; one row below with a rounded email field the same height and shape as the button; the Google one-tap sits beside it behind a thin divider with a small caps label; consent text is one small line under the field with a gold-accent checkbox. Phones stack everything in one column. Copy, form fields, CASL consent text and Google sign-in logic are unchanged.
+
+## 2026-12-10: Buy page header is now an Artlist drone video; intro line removed
+
+Why: second tab in Jonathan Wallace's run of Artlist header videos. He picked a two-storey brick-and-stone family home on a curving subdivision street, asked for a real drone move with a car driving in the background, and asked to drop the paragraph under the headline.
+- buy.html: hero photo replaced by a muted 9-second drone loop (assets/video/buy-hero-desktop.mp4, 1080p, 2 MB; buy-hero-mobile.mp4, 720p) with matching stills (assets/img/buy-hero-poster-1920/1280.webp). Same .page-hero--video setup as the Sell page: left-side scrim only, still image for reduced-motion and data-saver visitors, last second crossfades into the first.
+- buy.html: removed "From first-time buyers to waterfront dreamers..." under "Find your place on Georgian Bay." Eyebrow, headline and both buttons unchanged. On desktop the headline now wraps onto two balanced lines (.buy-hero h1) so it stays on the street side and off the house.
+
+## 2026-12-10: Sell page header is now an Artlist video
+
+Why: Jonathan Wallace is giving each top tab its own Artlist header video, like the homepage boats. First one: Sell, an all-brick 2010s bungalow with a double garage at golden hour, slow push-in, no water. He asked to see it live before deciding on a drone-style version.
+- sell.html: the static hero photo is replaced by a muted 9-second loop (assets/video/sell-hero-desktop.mp4, 1080p, 2 MB; sell-hero-mobile.mp4, 720p) with a matching still (assets/img/sell-hero-poster-1920/1280.webp) that shows first and stays for reduced-motion and data-saver visitors. The loop crossfades its last second into its first so there is no jump.
+- styles.css: new .page-hero--video rules. The dark wash fades left to right, so it sits behind the headline and leaves the house bright. Phones get a light even wash. Other pages unchanged.
+- The five town sell pages still use the old photo.
+
+## 2026-12-10: Sell pages: "My promise to you" cards get moving Artlist images and detail pop-ups
+
+Why: Jonathan Wallace wanted the four promise cards to have Artlist images with a little movement, stay clickable with the basics showing, and open the details of each promise, adding motion to the site without slowing it down.
+- sell.html and the five town sell pages: each card now has an Artlist image (Nano Banana 2, blue hour, December, average family home, no text, people or house numbers) above the same number, title and short text, plus "See what's included". Images are 800 px WebP, 48 to 63 KB each, lazy-loaded. The movement is a slow CSS drift (18 s, staggered per card), so no video files load. It switches off for visitors who ask for reduced motion.
+- Clicking a card opens a pop-up (native dialog, assets/js/promise-cards.js) with the image, a one-line lead, four plain points and two links: Get my home's value (jumps to the hero box) and How your home gets sold. The pop-up wording comes from the existing copy on /blog-how-your-home-gets-sold and the sell page; no new claims.
+- Files: assets/img/sell-promise-{guarantee,photo-video,floor-plans,marketing}-800.webp. No gradient or shadow on the cards.
+
+## 2026-12-10: Sell pages: compact stats, three rotating reviews up top, shorter hero
+
+Why: Jonathan Wallace wanted the stats band on the sell pages to match the smaller homepage version, three revolving reviews right under it, the reviews at the bottom of the page gone so they show only once, and the "You get a complete ... marketing plan" sentence out of the header.
+- sell.html and the five town sell pages: the proof band now uses the homepage stats (same figures and data-stat hooks, smaller type), followed by a row of three review cards that reshuffles on every visit (assets/js/reviews-rotate.js, drawing from all 13 reviews in assets/data/reviews.json). Swipeable row on phones.
+- sell.html: the "What clients have said" section at the bottom is removed. The town pages had no bottom reviews.
+- Hero intro sentence removed on all six pages; the headline goes straight to the See the plan / Text me links and the valuation box.
+- reviews-rotate.js: data-review-pool accepts more than one pool name, separated by spaces. Homepage and /home-value behave as before.
+
+## 2026-12-10: Sell pages lead with the two-step valuation box; long valuation form removed
+
+Why: Jonathan Wallace wanted the sell page's call to action right at the top and as simple as the homepage's, and the long nine-field valuation form gone from the site, replaced by the simple two-step flow.
+- sell.html and the five town sell pages (Midland, Penetanguishene, Tay Township, Tiny Township, Wasaga Beach): the hero now holds the same address box as the homepage ("What's your [town] home worth?", Home address, Get my value). Sample address in the box: 14 Jacqueline Lane, Tiny. It opens /home-value.html at step 1 with the address filled in. "See the plan" and "Text me" stay as small links. On phones the intro paragraph is hidden so the box sits right under the headline.
+- The long "Request your home valuation" form (Netlify form seller-valuation) is removed from all six pages, which were the only places it lived. In its place near the bottom is a short dark band ("What's your home worth?" + Get my value) that jumps back up to the box. Solid colour, no gradient.
+- assets/js/hv-hero-go.js: the box reads data-src, so home-value leads show which sell page they came from (src=sell, sell-midland, etc.). /home-value.html prefills the address for any src, not only homepage. The homepage behaves exactly as before.
+
+## 2026-12-10: Blog page "market hub" block replaced with a Friday newsletter sign-up
+
+Why: Jonathan Wallace said the "Every Wednesday / weekly Georgian Bay market hub" block was awkward and inaccurate, since nothing happens on Wednesdays and blogs go up all the time. He wanted a call to action to join the Friday newsletter instead.
+- blog.html: the hub card and its "Open the weekly market hub" button are gone. In their place is a slim dark band, "Get the market in your inbox every Friday", with an inline email field, a "Join the Friday email" button and the standard CASL consent checkbox. It posts to the existing Netlify "newsletter" form (same fields and consent text as /newsletter.html), with loc=blog so blog sign-ups can be told apart. Stacks on mobile.
+- No gradient or drop shadow on the band. /weekly.html is unchanged and still reachable from the market update posts.
+
+## 2026-12-10: Rate hike thumbnail on the December 9 economists post
+
+Why: both Inside the Numbers posts showed the same card. Jonathan Wallace asked for the rate increase post to use the Rate Hike thumbnail, matching the November one.
+- /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 now uses assets/img/blog-bank-of-canada-rate-hike-economists-december-2026-card.jpg, the same image as his December 10 LinkedIn post. Blog card and share image only. Title and copy unchanged.
+
+## 2026-12-10: New thumbnail for the mortgage approval post
+
+Why: the old card said "2027 Housing Outlook", the name of another brokerage's report, and Jonathan Wallace asked for a more appropriate title.
+- New Artlist card per SOPs/blog-thumbnail-sop.md: a large and a small house side by side, "How Much House?", no shadow or gradient. Saved as assets/img/blog-full-mortgage-approval-midland-2027-card-v2.jpg so browsers don't show the cached one; the old filename holds the same new image.
+
+## 2026-12-10: Full mortgage approval post rewritten, no other brokerages
+
+Why: Jonathan Wallace does not want blogs to use other real estate brokerages as resources, and said the posts are clunky with percentages and hard for everyday people to read.
+- /blog-full-mortgage-approval-midland-2027: every REMAX reference is gone (copy, stats box, Q&A, links, meta, schema). Rewritten as a short plain-language story with a credit card comparison. The stats box is removed. Sources are now government pages only. Same URL, title and card image.
+- blog.html card, homepage card and llms.txt blurb updated to match.
+- Both rules added to the standing rules below, so the daily trending blog follows them.
+
+## 2026-12-10: Private comparables page for 2 Joshua Court, Orillia
+
+Why: Jonathan Wallace asked for a page in the private evaluation format, with no letter of opinion, to walk a client through the home and the sold comparables photo by photo.
+- Added /eval/2-joshua-court: the home, then 12 sales from his December 10, 2026 REALM email, newest first. Every listing photo is included at up to 1280 px, and on this page the photo viewer shows the whole photo instead of cropping it. No opinion of value, client name, PDFs or downloads.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-12-10: /seller-valuation/ is open to search engines
+
+Why: Jonathan Wallace said the two-step valuation page shouldn't be hidden ("That's the best one"). It had been noindex, nofollow as an ads-only landing page, so it could not earn organic visits.
+- _headers: the X-Robots-Tag noindex rules for /seller-valuation are removed.
+- seller-valuation/index.html: robots meta is now index, follow.
+- Search title and description now name Midland, Penetanguishene and Tiny, the three towns Jonathan wants to own. Nothing visible on the page changed.
+- Added to sitemap.xml and llms.txt. No change to the form, its fields or where leads go.
+
+## 2026-12-10: November 2026 monthly market review and town snapshots
+
+Why: the monthly post from Jeff Barr's November stats, approved by Jonathan to publish a day after the weekly.
+- New post /blog-market-update-november-2026.html with its card image. The weekly post keeps the latest market update slot; the November card is first in the archive. Blog ItemList rebuilt. The review carries the jw:backfill period-review marker so /market-update-latest stays on the weekly post.
+- Five town pages: snapshot box and town box now show November 2026 (data/town-market.json). Jeff's email has no town new or active listing counts, so those lines are out and the town box shows homes sold. The sentence comparing today's prices with 2021 was removed at Jonathan's direction (2021 was the peak market).
+- Weekly post (November 30 to December 6) links to the November review. weekly.html monthly reviews, sitemap.xml and llms.txt updated.
+
+## 2026-12-10: Daily trending blog: REMAX 2027 Housing Outlook, buyers borrowing less than their full approval
+
+Why: Daily trending blog: REMAX Canada 2027 Housing Outlook (buyers borrowing below their maximum mortgage approval). Google Trends' Canada and Ontario daily feeds had no real estate terms (sports, celebrity and weather only), so the topic comes from the day's leading Canadian real estate news. The Bank of Canada hike and big-bank prime story was skipped because the site already covers it (December 9 rate decision post, Inside the Numbers post, November big six prime post). Search Console showed mortgage-rate and septic queries in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 10, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-full-mortgage-approval-midland-2027 with card image assets/img/blog-full-mortgage-approval-midland-2027-card.jpg.
+- Card image is newly generated in the same type layout as the December 9 card (subtitle says north simcoe, not Georgian Bay), using today's REALM listing S14247338 (418 Dominion Ave, Midland; Sutton Group Incentive Realty Inc., another brokerage) as loose scene reference only (older brick home). No listing photo or crop is published, and the listing photo was not uploaded to the image generator.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+- Fixed blog.html BreadcrumbList: "Blog" is position 2 again. Earlier daily-blog runs had bumped it to 4 by mistake while renumbering the ItemList.
+
+## 2026-12-09: Weekly market update, November 30 to December 6, 2026
+
+Why: the weekly post from Jeff Barr's stats, approved by Jonathan. The November monthly review publishes separately on December 10.
+- New post /blog-market-update-nov-30-dec-6-2026.html with its card image.
+- blog.html: new post in the latest market update slot, November 23 to 29 moved to the top of the archive, Blog ItemList rebuilt. Homepage and weekly.html cards synced.
+- sitemap.xml, llms.txt and the /market-update-latest redirects updated.
+
+## 2026-12-09: AI visibility build 1: proof tables and the cost-to-sell page
+
+Why: Jonathan asked for deep research on AI visibility, executed and merged. 2026 studies of how AI picks agents point to countable proof (reviews, years, sales volume, awards) and tables.
+- Six interview pages: a "Jonathan Wallace at a glance" table before "What actually separates agents" (brokerage, home town, career sales, families, award, reviews, a recent result). Dated, linked to the source, and no ranking claim. When the numbers change, change these tables too.
+- New page /cost-to-sell-a-home-midland.html: what a Midland seller pays, line by line, with sources. No commission rate is stated. Linked from the Midland sell page, sitemap.xml and llms.txt.
+- Waterfront cottage interview page: new question on capital gains when selling a cottage (page and FAQ schema), sourced to the CRA.
+- assets/css/styles.css: .glance table style.
+- Left alone on purpose: titles and openings of the Midland and Penetanguishene interview pages, because ChatGPT already names Jonathan Wallace from them; RateMyAgent ranking wording (PRs 354 and 300).
+
+## 2026-12-09: Council audit: speed, links, privacy, forms and AI-search fixes
+
+Why: Jonathan asked for a council audit of the site for AEO, functionality, code and speed ("leave no stone unturned").
+- New last build step, scripts/finalize_build.py. It runs on Netlify's build copy only, after check_site.py, so nobody has to do anything on new pages. Do not run it before committing (use --check to test).
+  - Links: nav and body links go straight to the canonical URL. Netlify was rewriting about.html links to /about, which then 301ed back to about.html on nearly every click. [build.processing.html] pretty_urls is now false.
+  - Photos: srcset through Netlify Image CDN, so phones get phone-sized WebP. Originals and src are untouched; a failed resize falls back to the original.
+  - Form labels are connected to their fields, a skip link is added, and sitemap lastmod follows each page's dateModified.
+- Hero (index.html, home-value.html): the poster is now a WebP picture under the video. Phones were downloading both the 1280 and the 1920 JPG.
+- Cookie notice on phones is fixed to the bottom, so it no longer pushes the page down after it loads. Wording, choices and consent behaviour are unchanged.
+- /weekly.html was stuck on Oct 26 to Nov 1. scripts/sync_home_slots.py now syncs its card from blog.html in every build.
+- Internal files (CHANGELOG.md, the other .md files, /scripts, /netlify, /tests, /content, /watches, /data, /tools, package files) now return 404 on the public site.
+- /home-value.html: going Back from step 3 no longer leaves a dead button or sends a second lead, and the "Send the details" button now shows an error if the details did not send.
+- google-reviews function: failures are no longer cached and Google's error text is no longer public.
+- Phones: long buttons wrap, so resources, vendors, buy and home tours are no longer wider than the screen.
+- AEO: the Midland and Penetanguishene interview pages open with the sentence pattern approved earlier today for Tiny, Tay and Wasaga Beach; the Midland "how long to sell" answer leads with 44 days (October 2026); FAQ schema answers match the visible answers; two article authors use the #jonathan @id; sitemap lists /listings/.
+- Not changed: RateMyAgent wording and counts (on hold in PRs 354 and 300), tracking tags, colours.
+
+
+## 2026-12-09: Tighter gaps between sections on every page
+
+Why: Jonathan Wallace asked on Dec 9 to tighten the large gaps between sections (the About page showed about 130px of empty space between "Call or text 705-433-2525" and "Giving back"). Audit of 69 pages at 1440px and 390px: two plain sections in a row stacked a full bottom padding on a full top padding (about 104px, plus a trailing paragraph margin), and the hero, footer and ask pages added more on top.
+- assets/css/styles.css: .section padding is now var(--sec-y) = clamp(32px,4vw,52px) (was clamp(28px,4vw,52px)); a plain section directly after a plain section drops its top padding, so the gap is one padding (52px desktop, 36px phone, was 104px and 56px). Next to a coloured band (hero, sand, navy, footer) the plain side uses 65% of that. Same-colour bands touching collapse to one padding. A trailing paragraph or list margin at the end of a section no longer adds space.
+- .page-hero padding clamp(48px,6vw,84px) 0 clamp(36px,5vw,64px) is now clamp(44px,5vw,64px) 0 clamp(32px,4vw,48px). .footer top padding 64px is now 48px; a footer with only the legal line no longer adds a 48px gap above it.
+- Blog posts and market-history pages: body .post-hero padding 72px 0 56px is now clamp(40px,5vw,60px) 0 clamp(30px,4vw,44px) (set from styles.css so no post file changed). Posts with the .post-scope layout: main bottom padding 24px to 8px, .post-foot top margin 56px to 32px and padding 28px/44px to 22px/32px.
+- assets/css/ask.css: .ask-hero padding clamp(40px,6vw,72px) 0 clamp(30px,4.5vw,52px) is now clamp(36px,5vw,56px) 0 clamp(26px,3.5vw,40px); .ask-q bottom padding clamp(28px,4vw,52px) is now clamp(24px,3vw,36px).
+- No page markup, fonts, colours or layouts changed. The home page hero and the home-value address box are untouched.
+## 2026-12-09: December 9 Bank of Canada rate decision blog updated with the result
+
+Why: The Bank of Canada announced its December 9, 2026 rate decision at 9:45 a.m. ET. Its press release says it increased the target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. The December 7 preview post still framed the decision as a question, with markets pricing about a 90% chance of a hike.
+
+- /blog-bank-of-canada-rate-decision-december-2026: the short-answer block now says the Bank raised the policy rate by a quarter point to 2.75%, its second straight increase (52 words, including the label). The question-style title and H1 are unchanged.
+- Stats block is dated December 9, 2026. The policy rate row is 2.75% since December 9, 2026. The market-odds row is now the December 9 decision: hike of 25 basis points, sourced to the Bank of Canada. The big six prime row stays 4.70%, noted as no new prime announced as of December 9, 2026, sourced to RBC's posted prime of 4.700%.
+- Payment section now starts from the hike that happened. The $69 and $55 monthly figures stay, and the arithmetic is still labelled as a simple monthly-compounding illustration, not a rate quote.
+- FAQ answers in the visible Q&A and in FAQPage JSON-LD now state the hike to 2.75% and that no big six prime change has been announced. The next scheduled announcement is January 27, 2027, from the Bank's press release.
+- Byline updated date, article:modified_time and BlogPosting dateModified are December 9, 2026. datePublished stays December 7, 2026.
+- Body sections that still spoke about the decision as upcoming were rewritten to the result: next announcement, why the Bank raised rates, and the earlier case for holding. Meta description, og:description and BlogPosting description no longer cite the 90% odds.
+
+## 2026-12-09 (10:45 AM): Inside the Numbers December 9 post rewritten as a story (PR #355)
+
+Why: Jonathan said the blog posts had become hard to read, reading like stacked random facts rather than a story someone would sit and read for 3 to 5 minutes. Clarification: stats may stay in the body if explained in simple terms.
+
+- Body of /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 rewritten in first person as a flowing story (about 975 words, byline now says ~5 min read): opening on the 9:45 decision and why it matters on Georgian Bay, one short "In short" summary sentence naming Jonathan and Faris Team, Bank reasoning with Macklem quote and plain-words restatement, economists who agreed, economists who wanted a hold, what comes next, what it means for variable, HELOC, fixed and 2027 renewals with Jonathan's own payment math explained, then his take and a soft invitation. No subheadings in the body, no bullet lists, no stats block or short-answer box.
+- Dense detail moved to the Q&A at the bottom: 8 questions (decision, reasons, economists who agreed, economists who wanted a hold, what next, variable payment math, fixed rates, 2027 renewals), answer-first, sources linked. FAQPage JSON-LD matches the 8 visible questions.
+- Title, URL slug, card image and series label unchanged, so the Buffer social drafts still point to the same page.
+- check_site.py passes.
+
+## 2026-12-09: Inside the Numbers: Bank of Canada raised the rate to 2.75%, what the economists are saying
+
+Why: Jonathan asked for today's Inside the Numbers post to be the after-the-decision breakdown of what economists say about the December 9 Bank of Canada decision (+25 bps to 2.75%). It does not repeat the December 7 post (odds, 1.13% vs 3.2% history, oil, big-city sales, power of sale, delinquencies, jobs, savings) or the December 9 preview (payment math at $500,000 and $400,000). Sources are named and linked inline: Globe and Mail live updates and Reuters (December 9), Canadian Press via BNN Bloomberg, Global News, Dow Jones via Morningstar, Canadian Mortgage Trends, ING, TD Economics via FXStreet, nesto.ca. Written at 10:00 a.m. ET, before Governor Macklem's 10:30 press conference and before big six bank economists' written reactions were indexed; a refresh can add both.
+
+- New post /blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026 (series label series-inside-the-numbers, isPartOf the series, FAQPage JSON-LD mirror) with card image assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-card.jpg (same plate and type as the December 7 card, new subtitle).
+- Social crops for Buffer drafts: assets/img/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026-social-4x5.jpg (1080x1350, instagram and facebook) and -social-16x9.jpg (1200x675, linkedin and google business).
+- Added to blog.html (card directly under the skill-managed latest market update slot, and ItemList position 2), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+- December 7 post now links to this one (update line under its FAQ and a Keep reading link).
+- Payment figures are Jonathan's own arithmetic (monthly compounding, 25 years; $450,000 at 4.00% to 4.25% and 4.75%; HELOC $100,000 interest-only; $380,000 renewal over 20 years at 2.50% to 4.50% and 4.00%), stated as assumptions on the page.
+## 2026-12-09: AI-search (AEO) fixes: who and where on the home page, three town pages, a new cottage page, home-value heading
+
+Why: Research Bot's Dec 9 citation-gap research (ChatGPT names Jonathan for Midland and Penetanguishene interview pages but not Tiny, Tay or Wasaga Beach), approved by Jonathan on Dec 9.
+- Home page: added a visible section just below the hero stats (the address box is still first on screen, and nothing above it moved on mobile or desktop). Heading: "Georgian Bay REALTOR® for Waterfront, Cottage and Home Sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach", plus the first-person opener naming Faris Team Real Estate Brokerage and the five towns. The form heading "What's my home worth?" is unchanged.
+- Tiny Township, Tay Township and Wasaga Beach "which real estate agent should you interview" pages: the first (bold) sentence of the answer block now names Jonathan Wallace, REALTOR® with Faris Team Real Estate Brokerage, and the town. Updated date is December 2026 and Article dateModified is 2026-12-09. No ranking or rating claims were added or changed on these pages.
+- New page /which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay, built on the Tiny Township interview template (answer block, four criteria, seven cottage questions, proof band, eight-question FAQ with FAQPage, Article, BreadcrumbList, RealEstateAgent and Person JSON-LD). It uses existing site photos and links the two existing cottage and waterfront case studies. Its proof line uses the figures confirmed on RateMyAgent on 2026-12-09 (4.97, 15 reviews, #1 in Penetanguishene, #2 in Midland).
+- The new page is linked from the five town interview pages ("Also interviewing" line), the home page and /sell.html interview lines, and /resources.html. Added to sitemap.xml (and lastmod 2026-12-09 for the Tiny, Tay and Wasaga pages), both lists in llms.txt, and a .html to pretty-URL redirect in netlify.toml.
+- /home-value.html: added a visible heading, "Home values in Midland, by Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage", with a two-sentence intro, in its own section below the form. The address box and form are still first.
+- Not changed in this PR: the "#1 in Midland" RateMyAgent wording and the 4.96/16 figures elsewhere on the site. RateMyAgent live on 2026-12-09 shows Jonathan #2 in Midland (9 clients, behind Brian Huma), #1 in Penetanguishene (4 clients), 4.97 from 15 reviews. See the separate PR for that wording.
+
+## 2026-12-09: Home page "who and where" block moved off the visible home page
+
+Why: Jonathan (Dec 9, 10:36 AM): "I dont want this text here on the website... add it somewhere else where the AI can find it". The block was the one added earlier today below the home page stats strip.
+- Removed the visible home page section (heading "Georgian Bay REALTOR® for Waterfront, Cottage and Home Sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach" plus the first-person paragraph) from index.html. Nothing is hidden with CSS; the markup is gone. The hero and stats strip are unchanged.
+- Home page RealEstateAgent JSON-LD (#agent): added "description" with the exact paragraph, and "knowsAbout" (waterfront home sales, cottage sales, home sales, Georgian Bay waterfront property, and the five towns). areaServed already listed Midland, Penetanguishene, Tiny Township, Tay Township and Wasaga Beach, and is unchanged.
+- Home page meta description, og:description and twitter:description now read: "Georgian Bay REALTOR®, Faris Team Real Estate Brokerage: waterfront, cottage and home sales in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach." (148 characters).
+- llms.txt home page entry now carries the same heading facts and the exact paragraph.
+- About page: the same heading and paragraph are now visible copy in a section between "Giving back" and "What I stand for".
+
+## 2026-12-09: Faris Team listings drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca. 5395 Line 8 N, Oro-Medonte is no longer on REALTOR.ca. Confirmed 2026-12-09: it was missing from the office map search, the MLS search for S13754446 lands on a page that says the listing no longer exists, the direct URL 404s, and address searches are empty. No relist.
+- Removed 5395 Line 8 N, Oro-Medonte, MLS S13754446 (REALTOR.ca ID 30245520).
+- Faris Team cards on /listings/ go from 51 to 50. The file updated date is 2026-12-09, and the file note count is 50. No other listings changed. Jonathan Wallace's own listings are unchanged.
+- 47 Georgias Walk, Tay (REALTOR.ca ID 30565959, MLS S14229432) is still on the office search and is still skipped as one of Jonathan Wallace's own listings.
+
+## 2026-12-09: Daily trending blog: CMHC rental market report, vacancy rate highest since 1997
+
+Why: Daily trending blog: CMHC rental market report and rental vacancy rate. Google Trends was rate-limited (HTTP 429) and its Canada and Ontario daily feeds had no real estate terms, so the topic comes from the day's leading Canadian real estate news (CMHC 2026 Rental Market Report, December 8, 2026, covered by CBC News and The Globe and Mail). Search Console showed only an "investment property realtor" query in this area. No collision with posts in the last 14 days or open PRs. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 9, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+
+- New post /blog-rental-vacancy-rate-midland-2026 with card image assets/img/blog-rental-vacancy-rate-midland-2026-card.jpg.
+- Card image is newly generated in the same type layout as the December 8 card (subtitle says north simcoe, not Georgian Bay), using today's REALM listing S14244328 (817 Eighth Ave, Tay; another brokerage) as loose scene reference only. No listing photo or crop is published.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+## 2026-12-08: Removed realtor lingo "CMA" from visitor-facing copy
+
+Why: Removed realtor lingo 'CMA' from visitor-facing copy at Jonathan's request ("Nobody understands the lingo CMA. Change that on the website. That's realtor lingo.").
+
+- Booking button "Book an in-home evaluation (full CMA)" now reads "Book an in-home evaluation" on /contact.html ("Book a time / Pick the door that fits"), /thank-you.html, and the five "which real estate agent should you interview in..." pages (Midland, Penetanguishene, Tay Township, Tiny Township, Wasaga Beach).
+- /blog-selling-your-home-in-midland: "a current comparative market analysis of your specific home" is now "a current, detailed report on what your specific home would sell for"; "The foundation is a comparative market analysis: recent solds..." is now "The foundation is a detailed report on what your home would sell for: recent sales...".
+- /blog/get-ready-to-sell-in-spring/get-your-number/: checklist and HowTo schema "Review a fresh comparative market analysis" is now "Review what homes like yours have recently sold for"; FAQ (visible and FAQPage schema) "we'll go over a fresh comparative market analysis based on..." is now "we'll go over a fresh look at what homes like yours have sold for and...".
+- Printable spring seller checklist PDF (assets/downloads/spring-seller-checklist.pdf): "Review pricing (fresh CMA) with Jonathan" is now "Review a fresh home evaluation with Jonathan".
+- Left alone: the Calendly booking URL slug (.../jonathan-wallace-in-home-evaluation-full-cma), which is Calendly's own event link and is not shown as text, and the noindex AI 30 Days realtor bootcamp kit (ai-30-days/, robots-disallowed) where "CMA prep" is written for agents.
+
+Also: foreign buyer ban reel cache-bust. The reel was swapped in place on Dec 7 (PR #348) to the Ontario CTV background, but the poster still used ?v=2 and the mp4 had no version, so browsers that cached them for 7 days could still show the old B.C. version.
+- Every reference to /assets/img/ask/is-the-foreign-buyer-ban-ending.jpg is now ?v=3 (index.html card, ask/index.html og:image and card, the ask/*.html related cards, and the video's own og:image, JSON-LD thumbnailUrl and poster).
+- The mp4 <source> on ask/is-the-foreign-buyer-ban-ending.html is now ?v=3. The JSON-LD contentUrl is unchanged.
+- scripts/build_ask.py got per-video overrides (POSTER_V_BY_SLUG, VIDEO_V_BY_SLUG) so a rebuild keeps ?v=3 on this video only.
+
+## 2026-12-08: Daily trending blog: Ontario new home HST rebate ending March 31, 2027
+
+Why: Daily trending blog: Ontario new home HST rebate ending March 31, 2027. Google Trends was rate-limited (HTTP 429), so the topic comes from Ontario 2026 Fall Statement coverage (Torkin Manes via Legal 500, December 1, 2026) and the site's own Search Console queries about new builds and builders in Penetanguishene, Wasaga Beach and North Simcoe. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 8, 2026" stats block with named sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+- New post /blog-ontario-new-home-hst-rebate-2027 with card image assets/img/blog-ontario-new-home-hst-rebate-2027-card.jpg.
+- Card image is newly generated in the same type layout as the December 7 card (subtitle says North Simcoe, not Georgian Bay), using today's REALM listing S14240106 (Lot 43 Explorers Landing, Tiny) as loose scene inspiration only. No listing photo or crop is published.
+- Added to blog.html (card and ItemList), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
+## 2026-12-07: Home-value form changes, "Certified Luxury Agent" award, and rotating reviews
+
+Why: Jonathan's follow-up asks on /home-value.html and the awards list.
+
+- Home-value form, step 3: the visible label "2020 or later" now reads "2020 or newer" in the kitchen, bathroom, roof, windows and furnace age questions. Each option's submitted value stays "2020 or later", so leads into Follow Up Boss and the Make scenario do not change.
+- Confirmation step: the heading now reads "We received your request." (the page script used to write "You're set."). The 24-hour review line stays under it. A new line sits above the "Book an in-home evaluation" button: "If an in-person visit feels right for you now, you can book one right into my calendar."
+- The separate Friday email (newsletter) sign-up box on the confirmation step is removed, per Jonathan. The newsletter form is not sent from this page any more. Nothing hidden was added.
+- The required consent checkbox next to the "Email me my home value" button now reads: "I agree to be contacted by Jonathan Wallace about my home's value. By submitting, you agree to get my weekly market update by email. Unsubscribe anytime. (CASL)". The checkbox name and value are unchanged.
+- "Certified Luxury Agent" is added as a badge after the existing awards on every page that shows the award badges (12 badge rows), and to the Person schema "award" list (87 lists) and assets/data/stats.json. Same style, no logo, no certifying body named.
+- Reviews: the homepage and /home-value.html review rows now rotate. A small script (assets/js/reviews-rotate.js) picks 3 reviews at random on load from that page's pool in assets/data/reviews.json. The static HTML still shows 3 RateMyAgent reviews, so no-JS users and crawlers see reviews. The row height is locked before the swap so the page does not jump. The two pools do not overlap:
+  - Homepage pool (7): RateMyAgent Rachael Bebb and Shane & Danielle Steenhoek, plus Google reviews from Matt, Cheryl, Francesco, Carol and vishwas.
+  - Home-value pool (6, seller-leaning): RateMyAgent Daniel Landry, plus Google reviews from Wendy, Ruth, Dan (sellers) and Brenda and Paul (bought and sold).
+  - Google review text comes from Jonathan's Google review card captures (/workspace/google-review-cards/google-reviews-full.json), copied verbatim, long ones trimmed with an ellipsis. Google cards use the same card design with a Google source label. The live Google reviews function is broken (Places API billing is not enabled), so the pool is static.
+
+
+## 2026-12-07: Foreign buyer ban reel: Ontario article behind Jonathan instead of the B.C. one
+
+Why: Jonathan said, "Change the background on the buyer ban to an ontario article, not BC". The reel had a Global News headline about the B.C. housing market behind him.
+
+- Re-rendered the reel from his original green-screen clip (same cuts, same punch-in zooms, same audio and timing) over a new background: the CTV News article "New exemption allows foreign buyers to purchase new homes but will it help affordability?: experts" by Michael Serapio (Canadian Press), published Nov. 8, 2026, https://www.ctvnews.ca/canada/article/ottawa-relaxes-rules-on-foreign-buyers-but-affordability-challenges-still-remain/ . It is built from the live page, with a Toronto condo photo and Ontario's 25 per cent foreign buyer tax in the story. The Faris Team banner stays on top as before.
+- Replaced /assets/video/ask/is-the-foreign-buyer-ban-ending.mp4 (720x1280) and the poster /assets/img/ask/is-the-foreign-buyer-ban-ending.jpg in place. Same page, transcript, titles and paths, so no HTML changed.
+
+## 2026-12-07: Small pill buttons under the homepage hero headline
+
+Why: Jonathan asked, "Can the current listings, contact me be smaller buttons?" The links under the hero subline were fairly large underlined text.
+
+- On the homepage hero, "Current listings", "Contact" and "Text me" are now small pill buttons: about 13.4 px Nunito Sans (12.8 px on small phones), 6 px by 14 px padding (6 px by 12 px on small phones), a thin gold (#C9A96A) border, a light dark see-through fill and no underline. They sit on one line on desktop and on a 390 px phone.
+- Labels, links and the rest of the hero are unchanged. No form was touched.
+
+## 2026-12-07: Private page for 17 Henry Ball Court, Oro-Medonte
+
+Why: Jonathan Wallace asked for the landing page.
+- Added /eval/17-henry-ball-court from the supplied folder, unchanged. Opinion is $950,000 to $1,075,000. Suggested list price is not higher than $1,100,000. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-12-07: Home value is the homepage hero; brighter video; thin see-through stats; home-value form in its own section
+
+Why: Jonathan said the homepage video looked "behind a filter", the stats bar was too tall, the home evaluation should be easy to find in the main header, the multi-step form opened into "weird formatting" inside the hero, the site is "too wordy", and two videos in the same suit sat side by side. He asked to merge these fixes.
+
+- Homepage hero is now the home-value hero: eyebrow (Midland, Penetanguishene, Tiny, Tay, Wasaga Beach), h1 "What's my home worth?", "A local read, not a computer's guess.", a small row of links (Current listings, Contact, Text me) and a white card with the address box and the gold "Get my value" button. The old hero buttons are gone ("Price my home" is replaced by the card). Title, meta description and schema are unchanged. The old h1 "Thinking of selling on Georgian Bay?" no longer appears on the page.
+- The hero address box never expands in the header. On the homepage, clicking or tapping the box, pressing Enter, or pressing "Get my value" goes to /home-value.html#start with the cursor in the real address field and the typed address filled in. The address travels in sessionStorage (not the URL). The URL is /home-value.html?src=homepage#start plus any utm_*, gclid and fbclid already on the homepage URL. Keyboard focus alone does not navigate. Without JavaScript the box is a plain GET form to /home-value.html#start. Script: assets/js/hv-hero-go.js. On /home-value.html the same hero box scrolls to the form section below and focuses the field.
+- /home-value.html: the whole wizard (steps 1 to 3, the finish panel and the Friday email box) now sits in a full-width section under the hero (id="start") instead of inside the hero card. The numbered step indicator stays across the top (1 Address, 2 Contact, 3 Sharpen). The forms home-valuation, home-valuation-details and newsletter, every field name, hidden field, the honeypot, the action and assets/js/home-value.js are unchanged and moved as-is.
+- Brighter video: the full-frame dark tint is replaced by a soft left-side scrim behind the headline (stronger on the left, clear on the right and over the water), a small text shadow, and brightness 1.07 / saturate 1.12 on the video and poster. The video crop sits lower (object-position 62%, 58% on mobile) so more water shows. h1, eyebrow, subline and link text measure at least 4.5:1 against the brightest 2 percent of pixels behind them on the worst of 8 frames, with the text shadow ignored.
+- Stats bar: thinner (about 73 px tall on desktop) and semi-transparent (rgba 0.55 with a 6 px blur), laid over the bottom of the video, on both the homepage and /home-value.html. Same four stats and wording on each page. On mobile it is a 2 by 2 grid below the card.
+- Video order: the Straight Answers strip and the /ask/ hub now run foreign buyer ban, septic, price for today's buyer, so the two videos in the tan jacket (foreign buyer ban, price for today's buyer) are no longer side by side. Set in content/ask-videos.json. build_ask.py output was applied as a diff only, so the Google Fonts preconnect lines removed in #330, the /weekly.html link and the extra blank line in llms.txt did not come back.
+- Copy trimmed on the homepage: the home tours paragraph is now "Honest walkthroughs of Georgian Bay homes on YouTube. Here are the newest three." The insights, "Meet Jonathan" and valuation call-to-action paragraphs are shorter. Headings, numbers, buttons and schema are unchanged.
+- /home-value.html: removed the sentence "It is a local read, not a robot's guess." from the finish panel, and changed the hero h1 to "What's my home worth?".
+
+## 2026-12-07: Active listings on /listings/ grouped by town and neighbourhood
+
+Why: Jonathan asked to break the active listings into neighbourhoods so people can search more easily.
+
+- /listings/ now has filter buttons at the top (All, then Midland, Penetanguishene, Tiny, Tay and Nearby areas, each with a count). Picking Tiny or Tay shows its neighbourhood buttons (Lafontaine, Wyevale, Rural Tiny; Port McNicoll, Victoria Harbour, Waubaushene, Rural Tay). Nearby areas splits by town (Barrie, Blue Mountains, Essa, Georgian Bay, Orillia, Oro-Medonte, Severn).
+- Every group is plain HTML with a heading and an anchor, for example /listings/#lafontaine, so the page reads with no JavaScript and a link opens straight to a group. With JavaScript the buttons are real buttons with aria-pressed, and they wrap on mobile.
+- Jonathan's own listings and the Faris Team cards now sit together in the groups (own cards first). The "Featured this week" block and the "More homes from the Faris Team" section are gone. The intro line is now one short sentence.
+- Neighbourhoods come only from the listing's own page (Community fact) or REALTOR.ca (the bracket in town, or the url community). Nothing is guessed. Streets named Lafontaine or Tiny Beaches stay under Rural Tiny.
+- New data: assets/data/own-listings.json, and a neighbourhood field on every entry in assets/data/faris-team-listings.json. New entries without the field are placed from the bracket in town or the REALTOR.ca url.
+- New scripts/build_listings_index.py builds the cards from the two data files (it runs in the Netlify build before check_site.py, and check_site.py fails if listings/index.html is out of date). assets/js/faris-team-listings.js is removed; assets/js/listings-filter.js replaces it. Listing facts, prices and MLS numbers are unchanged. See "How /listings/ is grouped" in README.md.
+- Daily Faris Team sync: keep editing assets/data/faris-team-listings.json, then run python3 scripts/build_listings_index.py and commit listings/index.html with it.
+
+## 2026-12-07: Homepage hero now uses the looping Georgian Bay video
+
+Why: Jonathan liked the two-shot Artlist loop on /home-value.html and asked for it as the banner on the main page.
+
+- The homepage hero background is now the same muted, looping video (wide drift over the bay, then a closer boat with its wake). It reuses the files in assets/video/hv-hero-artlist-* and assets/img/hv-hero-artlist-poster-*.
+- Desktop gets the 1920 by 1080 MP4, mobile (860 px and under) the 720p WebM or MP4. Reduced motion, data saver, or JavaScript off show only the poster still.
+- The existing dark overlay stays, so the text keeps strong contrast. The headline, copy, buttons and links did not change, and "Price my home" stays above the fold on mobile.
+
+## 2026-12-07: Home-value hero, shorter with a looping Georgian Bay video
+
+Why: Jonathan asked for a shorter hero on /home-value.html with a calm, looping background video of Georgian Bay. After seeing the first Artlist clips he said they looked fake and the boats were too fast, but the background looked good. He asked for about 5 seconds at that angle with the camera moving, then a cut to a closer boat driving with its wake behind it. This is a draft for his review. Nothing is merged or live until he approves the clip in his own words.
+
+- The hero no longer fills the screen on desktop. It is now as tall as its content (about 310 px at 1440 by 900, down from about 830 px). On mobile it stays about the same height, and the address field and Get my value button stay above the fold. Jonathan approved this shorter height.
+- The background is a muted, looping 16:9 video (autoplay, playsinline) behind the existing dark overlay. Desktop gets a 1920 by 1080 MP4, mobile (860 px and under) gets a 720p WebM or MP4 chosen by media query on the source tags. A poster JPG shows first.
+- Visitors with reduced motion, data saver on, or JavaScript off see only the poster.
+- The "Get my value" button is slimmer: 46 px tall, an 8 px radius like the address field instead of a full pill, and medium-weight text. Same label, colour and form.
+- The section heading "A local read, not a robot's guess" is now "Someone who knows your street", so it no longer repeats the hero subline.
+- The video is now the two-shot Artlist edit (Kling 4.0), 8.8 seconds:
+  - Shot A, about 5 seconds: the wide aerial angle from Jonathan's reel frame, with a slow sideways camera drift and small boats moving slowly.
+  - Shot B, about 4.6 seconds: a closer aerial of a white motorboat crossing the frame with a white wake behind it, with a granite and pine shoreline.
+  - The two shots are joined by a 0.8 second crossfade. The end dissolves over 0.8 seconds back to the first frame of Shot A, so the loop has no jump.
+  - Files: assets/video/hv-hero-artlist-desktop.mp4, hv-hero-artlist-mobile.mp4, hv-hero-artlist-mobile.webm, and posters assets/img/hv-hero-artlist-poster-1920.jpg and -1280.jpg.
+- The earlier stopgap backup loop (assets/video/hv-hero-backup-*.mp4/.webm, with posters hv-hero-poster-*.jpg) is still in the repo but no longer referenced. To go back to it, point the source data-src values and the poster tags in home-value.html at the backup files.
+- Every form field, name, id and the form action are unchanged from main.
+## 2026-12-07: Three new reels on the site (foreign buyer ban, price for today's buyer, septic)
+
+Why: Jonathan Wallace sent three finished 9:16 talk-to-camera reels and asked for them to be added to the website. Draft only, not merged.
+
+- Three new Straight Answers pages, built from content/ask-videos.json in the same layout as the rest of the library (video, short answer, CTA, full transcript, VideoObject with transcript, FAQPage, Breadcrumb):
+  - /ask/is-the-foreign-buyer-ban-ending (Market, 1:01)
+  - /ask/price-for-todays-buyer (Selling, 0:56)
+  - /ask/septic-pump-out-before-listing (Selling, 1:06)
+- Hub /ask/ and the homepage Straight Answers strip list the three first. The strip shows the six newest, so the CREA forecast, boating and winter-pull videos move off the homepage strip (they stay on /ask/). The "More straight answers" cards on the older /ask pages now lead with the new videos in the same topic.
+- Pricing reel also embedded on /sell.html, in a new section before "Sell your home in your town": video left (about 300px wide), heading, two-sentence description, collapsed transcript, link to the /ask page, plus VideoObject.
+- Septic reel also embedded on /blog-septic-clauses-real-estate-offers.html, after the "For sellers, the smartest move is getting the pump and inspection done before you list" paragraph, same block and VideoObject.
+- Foreign buyer ban reel is on its /ask page, the hub and the homepage strip only. The site has no blog or market page about the ban.
+- Media: assets/video/ask/<slug>.mp4 (H.264 720x1280, 30fps, AAC mono 96k, faststart; 7.0 MB, 6.9 MB and 8.4 MB, down from 80 MB, 84 MB and 148 MB) and posters assets/img/ask/<slug>.jpg from the opening frame.
+- Transcripts are from the video audio, lightly cleaned, Canadian spelling (neighbour).
+- sitemap.xml: added the three /ask pages; lastmod 2026-12-07 on /ask/, the homepage, /sell.html and the septic blog. llms.txt: three new Straight Answers lines.
+- scripts/build_ask.py was not changed. It still adds Google Fonts preconnect lines to /ask pages and a blank line to llms.txt when run; those side effects were left out of this change.
+
+## 2026-12-07: Town page stats layout
+
+Why: Jonathan asked to drop the full-width gold home-evaluation bar on the live town pages, take the source line off the stat cards, and retire the stale county-wide strip. The cards already show each town's October 2026 board figures.
+- Midland, Penetanguishene, Tiny Township, Tay Township, and Wasaga Beach: removed the Book a home evaluation bar and the September 14 to 20 county strip. The header Price My Home button stays.
+- Under the three stat cards, a small text link points at /market-update-latest (the week of November 23 to 29, 2026). The As of October 2026 date stays.
+- The note that Midland and Penetanguishene are reported together, and that Tay and Tiny are reported together, plus that the figures are averages, now sits in small print in the footer with a plain source line. It is not a prominent link and it is not in schema.
+- scripts/render_town_week.py writes the same card and footer note from data/town-market.json.
+
+## 2026-12-07: Home-value hero, review cards, award row, byline crop
+
+Why: Jonathan asked for the home-value tool to be the first thing on the page, the way Faris Team leads with an address field. The same change covers the review cards, the award row, the RateMyAgent figure, and the sign-off photo.
+
+- /home-value.html opens on the North Simcoe hero photo with a short heading, one line of subhead, the address field, and a gold Get my value button. Contact, optional details, the star line, the review cards, the award row, and the byline sit below that first screen or inside the later steps. Form names home-valuation and home-valuation-details, and every existing field name, stay as they were. There is still no instant price.
+- Review cards now follow the shape of a Google review: initial avatar, name, the stars that review actually has (these three are 5 out of 5), the posted date, and the text. The source mark matches the source. Daniel Landry, Rachael Bebb, and Shane and Danielle Steenhoek are RateMyAgent reviews and link to those reviews. The Google G is used only if the Places function returns reviews from Jonathan's Google profile. It currently returns none. No Review or AggregateRating schema was added. A rating on his own page from these testimonials would be self-serving, and the reviews were not written on this site.
+- The four award badges leave the form card. On the home-value page and on seller-valuation they sit in one row on a wide screen and a 2 by 2 grid when the row is narrow.
+- The RateMyAgent profile checked on December 7, 2026 shows 4.97 from 15 verified reviews. assets/data/stats.json is that figure, as of December 2026. The home-value star line, the seller-valuation proof line, and the stat tiles that read the file use it. Older posts that said 4.96 from 16 as of November 2026 were left as dated statements.
+- The round sign-off photo is a new crop of the full headshot, with the head centred and the shoulders in the circle. The gold ring stays. The old 160 pixel crop is no longer used for that circle.
+
+## 2026-12-07: Inside the Numbers with Jonathan Wallace (first post)
+
+Why: Jonathan decided the post should not name or highlight where its national figures come from and that he is the source. He named the series "Inside the Numbers with Jonathan Wallace".
+- Post renamed to /blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026, with Netlify 301s from the old URL (with and without .html). Card image is assets/img/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026-card.jpg: same plate and type layout, headline INSIDE THE NUMBERS with NUMBERS in gold, NORTH SIMCOE kicker, handle at top.
+- Removed every mention of the research report, its publisher and its author from the page, meta and og tags, schema, FAQ, source list, cards and llms.txt. Numbers are framed as Jonathan's read of the national data. The body is rewritten in his voice with a different section order.
+- Series label: add class `series-label series-inside-the-numbers` to the `.kicker` paragraph (`<p class="kicker series-label series-inside-the-numbers">Inside the Numbers &middot; with Jonathan Wallace</p>`), styled in the post's inline style block (bold Nunito Sans, gold underline). Reuse it and the schema `isPartOf` CreativeWorkSeries on future posts in the series.
+- Blog index card, homepage slot, sitemap and llms.txt updated to the new URL and title.
+
+## 2026-12-07: First daily trending blog on the December rate decision
+
+Why: Jonathan Wallace asked for a post on the December 7 national economic and housing numbers. Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block, FAQ with FAQPage JSON-LD, BlogPosting, Person, RealEstateAgent and Breadcrumb schema.
+- New post (later renamed, see the entry above) with a generated scene card image. The data is restated in Jonathan's words and no chart or table is reproduced.
+- Added to blog.html (first card after the latest market update, ItemList), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
+## 2026-12-07: Top 10% of Faris Team Agents
+
+Why: Jonathan asked to add one more Faris Team award beside the three already listed, and to show the awards as a badge row that can hold an image later.
+- The fourth name is Top 10% of Faris Team Agents. The other three stay exactly as written.
+- The badge row is on the home-value trust strip, the seller-valuation proof, the about recognition row, the homepage, the Friday email pages, and the interview proof lists. Each badge has an empty art slot. Drop an image inside `award-badge__art` when the official artwork arrives. The about page keeps the existing Readers' Choice emblem in that slot.
+- Person and RealEstateAgent schema `award` arrays include the new name. The Paul Harris Fellow stays first on the about-page Person entry.
+
+## 2026-12-07: Faris Team Rookie of the Year and Platinum + Masters Club 2026
+
+Why: Jonathan asked to list two Faris Team awards with the existing Readers' Choice award.
+- Trust strip on /home-value.html, the seller-valuation proof line, the Friday email page, and the about and homepage recognition lines now read: 2025 Midland Readers' Choice Best Realtor, Faris Team Rookie of the Year, Platinum + Masters Club 2026. Rookie of the Year has no year added.
+- Person and RealEstateAgent schema `award` is now those three names. The Paul Harris Fellow stays on the about-page Person entry.
+- About copy, the town intros that already named the Readers' Choice award, the interview proof lists, and the stats and brand notes use the same wording.
+
+## 2026-12-07: Faster first paint, home-value steps, town stats, mobile bar, reviews, listing alerts
+
+Why: seven experience fixes, plus a sharper home-value form modelled on the shape of a multi-step evaluation (address, then contact, then optional details) without an automated price.
+
+- Fonts: the site uses Playfair Display and Nunito Sans. Those Latin subsets are now self-hosted in assets/fonts with font-display: swap. Google Fonts stylesheets are gone, including the render-blocking @import in styles.css. The look stays the same families.
+- Images: community and key hero photos have smaller WebP files, srcset, lazy-loaded cards, and explicit dimensions. Homepage and town heroes preload the mobile size.
+- /home-value.html is three steps. Step 1 is the address (Google Places autocomplete through /.netlify/functions/places-address when GOOGLE_PLACES_API_KEY is set for Functions; otherwise the plain address box). Step 2 is the contact gate and posts the existing Netlify form home-valuation. Step 3 is optional tap chips and posts home-valuation-details. Skip still leaves the lead in place. New fields are in the static form markup: normalized_address, lat, lng, postal_code, municipality, waterfront, lot_size, year_built, water_source, sewer, garage, kitchen_year, bathroom_year, roof_year, windows_year, furnace_year, condition, reason, out_of_area, and the UTM / click-id / landing_page / referrer fields. Existing field names are unchanged. Addresses outside Midland, Penetanguishene, Tiny, Tay, Wasaga Beach, Oro-Medonte, Severn, Springwater and Orillia still submit, with out_of_area=yes. Waterfront, 5+ acres, or 3,000+ sq ft shows a note to book an in-home visit. The finish screen uses the first name, explains the 24-hour personal letter, and embeds the existing Calendly in-home evaluation. Honeypot stays. Cloudflare Turnstile is not a Netlify Forms control (honeypot and reCAPTCHA are), so Turnstile was not added. No AggregateRating schema: a self-serving rating on Jonathan's own entity is blocked by the site check, and the reviews are shown as quotes only.
+- Town pages: a dated market box from data/town-market.json (October 2026 averages already on the pages; no median, because the reports do not publish one). Regenerate with scripts/render_town_week.py. Sub-area blurbs use facts already on the site. Listing alerts reuse the newsletter form with a listing_alert field. There were no property-type landing pages in the repo to attach that form to.
+- A phone-only Call / Text / Book bar, with body padding so it does not cover the page, and it lifts if the cookie notice crosses it. data-ga4 events: mobile_bar_call, mobile_bar_text, mobile_bar_book.
+- Sell, buy, and the five town pages show the three RateMyAgent reviews already published on the homepage, copied in full.
+
+## 2026-12-07: Fix December 9 Bank of Canada card subtitle to North Simcoe
+
+Why: standing Oct 9 rule. Multi-community thumbnails never say "Georgian Bay"; they say "North Simcoe." The daily trending blog card at assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg had the subtitle "what a hike means for georgian bay mortgages." The subtitle is now "what a hike means for north simcoe mortgages," with the same casing, font, size, colours and layout. The scene is unchanged. The post title, H1 and body were left alone. Same filename so OG and card references still work.
+
+## 2026-12-07: Daily trending blog: Bank of Canada rate decision, December 9, 2026
+
+Why: daily trending real estate blog routine. The Bank of Canada's December 9 decision is the dominant Canadian housing search topic this week (hike odds at 90%, coverage across The Canadian Press, Reuters and The Globe and Mail), and the site's top Search Console query for November 23 to December 6 was "canadian big six bank predictions" (118 impressions). Built for AEO: question-style title and H2s, a quotable answer block, a dated "as of December 7, 2026" stats block with sources, FAQ with FAQPage JSON-LD, BlogPosting, Person and RealEstateAgent schema.
+- New post /blog-bank-of-canada-rate-decision-december-2026 with card image assets/img/blog-bank-of-canada-rate-decision-december-2026-card.jpg.
+- Card image is newly generated, using today's REALM new listing S14239312 (Port McNicoll, Tay) as a scene reference only. No listing photo or crop is published.
+- Added to blog.html (card and ItemList, now 87 items), sitemap.xml and llms.txt. Homepage slot 2 synced by scripts/sync_home_slots.py.
+
+## 2026-12-06: Faris Team listings drop one
+
+Why: 24 Laurie Crescent, Barrie is no longer on REALTOR.ca. Confirmed 2026-12-06: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.
+- Removed 24 Laurie Crescent, Barrie, MLS S13861836 (REALTOR.ca ID 30364454).
+- Faris Team cards on /listings/ go from 52 to 51. The file updated date is 2026-12-06, and the file note count is 51. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+- No hard-coded card count of 52 on /listings/ or in assets/js/faris-team-listings.js. The cards render from the JSON.
+
+## 2026-12-05: Faris Team listings drop one
+
+Why: 1697 Champlain Road, Tiny is no longer on REALTOR.ca. Confirmed 2026-12-05: the listing page 404s as no longer existing, and MLS and address searches are both empty. No relist.
+- Removed 1697 Champlain Road, Tiny, MLS S13808076 (REALTOR.ca ID 30305231).
+- Faris Team cards on /listings/ go from 53 to 52. The file updated date is 2026-12-05, and the file note count is 52. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+
+## 2026-12-04: 8 Joliet Crescent listing page disabled
+
+Why: MLS S13792562 ($874,900) is no longer on REALTOR.ca (MLS and address searches empty). Reversible disable: page file kept; /listings/8-joliet-crescent-tiny (slash, .html) now 302 to /.
+
+## 2026-12-04: Faris Team listings drop two
+
+Why: daily Faris Team listings sync with REALTOR.ca. Two listings are no longer on REALTOR.ca. MLS and address searches are both empty.
+- Removed 8 Joliet Crescent, Tiny, MLS S13792562 (REALTOR.ca ID 30288163). MLS and address searches are empty.
+- Removed 722 Aberdeen Boulevard, Midland, MLS S13805682 (REALTOR.ca ID 30302716). MLS and address searches are empty.
+- Faris Team cards on /listings/ go from 55 to 53. The file updated date is 2026-12-04, and the file note count is 53. No other listings changed. Jonathan Wallace's own featured listings are unchanged.
+- No hard-coded card count on /listings/ or in assets/js/faris-team-listings.js. The cards render from the JSON.
+
+## 2026-12-02: Disable 2104 Newton Street listing page
+
+Why: scheduled listing pages check. REALTOR.ca MLS S13767534 returns "no longer exists" and an address search finds nothing. Page file kept; /listings/2104-newton-street-tay and .html now 302 to the homepage in netlify.toml. Reversible by restoring the 200 rewrite and 301s. No other site links pointed to the page.
+
+## 2026-12-02: Faris Team listings relist four, drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca. Four listings were relisted under new MLS numbers at the same price. 2104 Newton Street, Tay is gone.
+- Pcl 88-1 Sec M21; Lt 88 Pl M21 Tiny ($179,900, vacant land): MLS S13432212 to S14221566, REALTOR.ca URL now ID 30557732. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- Lt 13 Pl 1207 Tiny ($219,900, vacant land): MLS S13432270 to S14221554, REALTOR.ca URL now ID 30557730. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200. This closes the December 1 note that left these two Tiny lots on the old MLS numbers because the new numbers were not confirmed.
+- Ph7 - 111 Worsley Street, Barrie ($395,000, condo): MLS S13712928 to S14209520, REALTOR.ca URL now ID 30544736. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- 1490 Champlain Road, Tiny ($974,900, house): MLS S14108136 to S14195958, REALTOR.ca URL now ID 30529781. Address, town, price, beds, baths, type and card order unchanged. The new highres photo returns HTTP 200.
+- Removed 2104 Newton Street, Tay, MLS S13767534 (REALTOR.ca ID 30260520). The REALTOR.ca page 404s as no longer existing, and MLS and address searches are empty.
+- Faris Team cards on /listings/ go from 56 to 55. The file updated date is 2026-12-02, and the file note count is 55. No other listings changed.
+
+## 2026-12-01: Weekly market update, November 23 to 29, 2026
+
+Why: weekly Simcoe County market update from the brokerage's weekly stats.
+- Added /blog-market-update-nov-23-29-2026.html ("Midland Real Estate: Fewest New Listings of 2026 as a December Rate Hike Looms"), with card image assets/img/market-nov-23-29-2026-card.jpg (Artlist render styled after Jonathan Wallace's photo).
+- blog.html: new post in the LATEST MARKET UPDATE slot; Nov 16 to 22 moved to the top of MARKET UPDATES ARCHIVE; Blog ItemList JSON-LD rebuilt from the visible card order.
+- Homepage cards synced with scripts/sync_home_slots.py. sitemap.xml, llms.txt and the /market-update-latest redirects point to the new post.
+
+## 2026-12-01: Faris Team listings add one, relist one, drop one
+
+Why: daily Faris Team listings sync with REALTOR.ca.
+- Added 857 Birchwood Drive, Midland. Price $439,900, 3 + 1 bedrooms, 2 bathrooms, House, MLS S14220492, REALTOR.ca ID 30556643. Bedroom count uses the same "n + n" spacing as the other cards. The highres photo returns HTTP 200.
+- 11 Churchlea Mews, Orillia was relisted. MLS S14129834 to S14220444, price $637,500 to $589,900, REALTOR.ca URL now ID 30556525. Still 3 bedrooms, 3 bathrooms, Townhouse. The previous highres photo still returns HTTP 200. The new listing's photo URL could not be read from REALTOR.ca (the page is blocked here), so the existing image URL is unchanged.
+- Removed 1720 Tay Point Road, Penetanguishene, MLS S13844980 (REALTOR.ca ID 30346096). The REALTOR.ca page 404s as no longer existing, and MLS and address searches are empty.
+- Faris Team cards on /listings/ stay at 56 (one added, one removed). The file updated date is 2026-12-01. No other listings changed.
+- Two Tiny vacant-land cards were left as stored. The office search now shows REALTOR.ca IDs 30557732 (PCL 88-1 SEC M21; LT 88 PL M21 TINY, $179,900) and 30557730 (LT 13 PL 1207 TINY, $219,900). The file still points at IDs 29889825 (MLS S13432212) and 29889828 (MLS S13432270). New MLS numbers were not confirmed, so those cards were not edited.
+
+## 2026-11-30: Lot 18 Lakeland Drive comps widened to 10 km
+
+Why: Jonathan Wallace asked for every vacant lot within 10 km of the lot, any size, sold in 2026 or for sale now.
+- Updated /eval/lot-18-lakeland-drive and the comparables PDFs: 10 sales and 40 lots for sale, from REALM, pulled November 30, 2026. Opinion stays $159,900 to $169,900, suggested list price no higher than $179,900. No listing photos on file; cards use the text fallback. Noindex header and pretty-URL redirects unchanged. Jonathan Wallace approved the page as is.
+
+## 2026-11-30: Private page for Lot 18 Lakeland Drive, Tiny
+
+Why: Jonathan Wallace asked for a private letter of opinion page for Tanya Treviranus, in the approved private evaluation format, so she can compare 2026 sales of similar-size lots with the lots for sale.
+- Added /eval/lot-18-lakeland-drive: opinion $159,900 to $169,900, suggested list price no higher than $179,900, November 30, 2026. Nine 2026 sales and 41 lots for sale, from REALM, pulled November 30, 2026. No photos. Letter of opinion, comparables and combined PDFs. Noindex header and pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-11-30: Private page for 254 Macartney Street, Midland
+
+Why: Jonathan Wallace approved the page for Gregory and Bernice Gemmell.
+- Added /eval/254-macartney-st from the supplied folder, unchanged. Opinion is $525,000 to $600,000, November 30, 2026. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-11-30: Private page for 5 Meadowbrook Boulevard, Tiny
+
+Why: Jonathan Wallace approved the page for Faranak Norouzian.
+- Added /eval/5-meadowbrook-blvd from the supplied folder, unchanged. Opinion is $1,050,000 to $1,150,000, November 30, 2026. Added the noindex header and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-11-30: Listing pages vs REALTOR.ca sync
+
+Why: Monday listing check against REALTOR.ca.
+- 20 Rue Eric, Tiny: MLS number S13851424 to S14212288 (relist, price unchanged at $895,000). Updated the page, listing data files and llms.txt.
+- 47 Georgias Walk, Tay (MLS S13839488): no longer on REALTOR.ca by MLS and address search, so the page now 302 redirects to the homepage. The HTML file is kept. Reversible: remove the three 302 rules in netlify.toml and restore the 200 rewrite plus 301s.
+- 775 Ontario Street, Midland is live again on REALTOR.ca as S14147868 at $599,900 under another Faris Team agent. Page stays disabled; no change made.
+
+## 2026-11-30: Faris Team listings add two and drop seven
+
+Why: daily Faris Team listings sync with REALTOR.ca.
+- Added 1780 Methodist Point Road, Tiny. Price $2,050,000, 1 + 2 bedrooms, 4 bathrooms, House, MLS S14203834, REALTOR.ca ID 30538168.
+- Added 46 Fourth Street, Midland. Price $499,900, 3 + 1 bedrooms, 3 bathrooms, House, MLS S14183502, REALTOR.ca ID 30516109. Town labels match the existing Tiny and Midland cards. Bedroom counts use the same "n + n" spacing as the other cards.
+- Removed seven listings confirmed gone from REALTOR.ca by MLS and address search: 107 Stillwater Crescent, Blue Mountains, MLS X14114262 (the file stored the Blue Mountains X prefix; REALTOR.ca ID 30441165); Block C Part 1 Tiny Beaches Road N, Tiny, MLS S14095142 (30420014); 47 Georgias Walk, Tay (Victoria Harbour), MLS S13839488 (30340107); 44 Jeffery Street, Penetanguishene, MLS S13818770 (30316798); 365 Robins Point Road, Tay (Victoria Harbour), MLS S13719356 (30205528); 6 Midves Court, Springwater (Midhurst), MLS S13673582 (30153822); 3870 Darling Island Road, Severn (Port Severn), MLS S13610356 (30084351).
+- Faris Team cards on /listings/ go from 61 to 56. The file updated date is 2026-11-30. Both 301 Concession 4 Road E cards stay (MLS S14175336 Retail and MLS S14170994 Agriculture). No other prices changed. Jonathan Wallace's own featured listings are unchanged.
+
+## 2026-11-29 Giving guide social images
+
+Why: social set for the December giving guide (Facebook, Instagram, Google Business, LinkedIn).
+- `assets/img/social/give-back-dec-2026/`: 4:5 feed card (`-feed-v4.jpg`) and 9:16 story card (`-reel-v3.jpg`), Christmas version of the blog card's volunteer scene. Handle at top centre per `SOPs/blog-thumbnail-sop.md` (DEC-20261129-01: never move an element to fix readability; fix the plate).
+
+## 2026-11-28 Huronia Transition Homes wishlist on the giving guide
+
+Why: Jonathan Wallace asked to add the Huronia Transition Homes (Rosewood) Amazon wishlist.
+- `blog-give-back-north-simcoe-december-2026.html`: new section with the Rosewood Amazon wishlist link, the admin email and phone for item drop-offs, and the donate page. No street address (the shelter does not publish one).
+
+## 2026-11-28 Hospice Huronia wish list on the giving guide
+
+Why: Jonathan Wallace asked to add the Tomkins House Christmas wish list, since Hospice Huronia is looking for donations.
+- `blog-give-back-north-simcoe-december-2026.html`: new section "Fill a Bag for the Hospice Huronia Wish List" (drop-off at 948 Fuller Ave., office hours, call first, items grouped from the hospice's posted list). Hospice line in "A Few More Ways to Help" points to it. New FAQ entry mirrored in FAQPage schema. dateModified and "current as of" moved to November 28.
+
+## 2026-11-27 December giving guide
+
+Why: Jonathan Wallace's newsletter for November 27 is themed on low-cost ways to give back, with full details kept on the site and short lines in the email.
+- New post `blog-give-back-north-simcoe-december-2026.html`: volunteer roles, toy and food drop-offs, Midland Toys for Tickets, FAQ (FAQPage schema matches the visible Q&A). Every listing from Jonathan's verified 2026 list; items he marked not confirmed are left out. No sales asks on the page.
+- Card `assets/img/blog-give-back-north-simcoe-december-2026-card.jpg` (Artlist render styled after Jonathan's food drive photo, no faces, branding or readable signs; lettering in code per the new project SOP `SOPs/blog-thumbnail-sop.md`). Sits after the volunteer section, not as a header (DEC-20261012-01). No shadow or gradient.
+- blog.html: card added after LATEST MARKET UPDATE; ItemList rebuilt from card order. Homepage slot 2 synced by `scripts/sync_home_slots.py`. sitemap.xml, llms.txt and the .html redirect added.
+
+## 2026-11-27 Listing price sync with REALTOR.ca
+
+- 20 Rue Eric (S13851424): list price $937,500 to $895,000 (title, og/twitter titles, JSON-LD, visible price, listings index card, llms.txt, listing data files).
+- 4 Charles Street Penetanguishene (S13853812): list price $589,900 to $599,900 (title, og/twitter titles, JSON-LD, visible price, listing data files).
+- Why: scheduled Monday/Wednesday/Friday check of listing pages against live REALTOR.ca. MLS numbers unchanged.
+
 ## 2026-11-27: FAQ hub for Google AI Mode fan-out, 2026 tax, short-term rental and servicing tables
 
 Why: Google Search now runs more query fan-out and shows more comparison tables. The Chief Of Staff audit (/workspace/chief-of-staff/ai-fanout/audit.md on the bot box, every figure from a municipal, provincial or federal source) found the site had no citeable answers for tax rates, short-term rental rules, Tiny septic re-inspection, well testing, winter roads and similar sub-questions.
@@ -15,19 +693,12 @@ Why: Google Search now runs more query fan-out and shows more comparison tables.
 - Left out on purpose (audit lists them as unverified): waterfront vs inland price tables, town-split days on market and sale-to-list, street-level school catchments, measured drive times, internet speeds by address, Tay short-term rental rules, septic re-inspection outside Tiny, conservation authority jurisdiction.
 - Refresh dates: the Georgian Bay water level figure is for the week ending November 23, 2026, and the Tiny interim control and winter road closure answers reflect Township pages checked November 27, 2026. Re-check them when this page is next edited.
 
-## 2026-11-26: RateMyAgent #1 claim dated with a footnote, live rating, standard proof line
+## 2026-11-26: Seller valuation form logs refusals and accepts in-app browsers with no Origin
 
-Why: Brian Huma (KW Experience) now ranks first on RateMyAgent for Midland and Penetanguishene. Jonathan chose to keep the #1 claim, dated by an asterisk, while he gathers new reviews.
-
-- Every #1 RateMyAgent claim now carries "*" and a visible footnote near it: "*RateMyAgent Midland and Penetanguishene agent rankings, through November 7, 2026." (Midland-only or Penetanguishene-only wording where the claim names one town). JSON-LD, FAQ schema and llms.txt carry the period inline ("rated #1 ... through November 7, 2026"), no asterisks.
-- Period evidence (saved RateMyAgent captures from the Signal Monitor runs in the bot workspace): the Midland and Penetanguishene ranking pages list Jonathan first from the "Last Updated October 1, 2026" pages (captured Oct 2) through Midland "Last Updated November 5, 2026" and Penetanguishene "November 1, 2026" (captured Nov 5), and the profile shows "#1 Midland, #1 Penetanguishene". The Nov 9 capture (pages "Last Updated November 8, 2026") lists Brian Huma first and the profile shows #2 in both. No capture before Oct 2 exists. Jonathan confirmed on Nov 26 that he held #1 for longer than that (the captures only started Oct 1), so the footnote gives no start date and reads "through November 7, 2026". The Wayback Machine returned no snapshots.
-- The Nov 23 note in PR #287 ("number one in both towns") was wrong: the saved captures show #2 from Nov 8.
-- Rating updated to the live profile, checked Nov 26, 2026 at 8:27 AM ET: 4.97 out of 5 from 15 reviews, shown with "as of November 2026". Penetanguishene review count is now four (live profile).
-- Standard proof line: "$350M+ in career sales volume, 500+ families served, and the 2025 Midland Readers' Choice Award for Best Realtor." Schema award values match.
-- stats.json: rank "#1*" with rankScope, rankPeriodEnd 2026-11-07 and rankFootnote (no rankPeriodStart); ratingAsOf and ratingSource added.
-- Homepage RateMyAgent badge kept, with an asterisk, a past-tense caption ("Was rated #1 in Midland and Penetanguishene on RateMyAgent*") and the same footnote. Its alt text is past tense with the dates.
-- Past tense only: visible copy says "was rated #1" or "Was the top-rated agent" (stat cards) and "Was rated in Midland and Penetanguishene on RateMyAgent" (post proof cards). FAQ answers for "Who is the top rated realtor in Midland/Penetanguishene?" are past tense with the dates. Nothing says or implies he is #1 now. Check with /workspace/rma-cleanup-notes/check_tense.py on the bot box.
-- Rule going forward: no undated #1 claim. Extend the period only after a new capture shows #1 again. Refresh the rating and as-of date from the live profile.
+Why: Meta Ad A sent 214 landing page views from Nov 20 to 26 with zero leads reaching Make, and the function refused or held back posts without leaving any record.
+- /.netlify/functions/seller now writes one log line (no names, emails or phones) for every refused or held-back post: origin, rate limit, bad body, honeypot, too fast, Make error or timeout.
+- A post with no Origin, or Origin "null", is accepted when Sec-Fetch-Site is same-origin or the Referer is jonathanwallace.ca, so Facebook/Instagram in-app browsers and strict privacy settings are not refused. Other origins are still refused.
+- The page-1 honeypot input is marked to be skipped by browser autofill and password managers (autocomplete new-password, LastPass, 1Password, Bitwarden ignore attributes).
 
 ## 2026-11-25: 688 Victoria Street range raised to $465,000
 
@@ -387,6 +1058,8 @@ Why: Visited evaluation for Michael Cory Denholm and Vanessa West. Jonathan view
 - `scripts/test_ai30.mjs`: the pace-lock check used fixed Nov 10 timestamps, so from Nov 11 the lock had expired, the test failed and every Netlify deploy failed (PR #237 deploy preview and its production deploy). The check now uses timestamps relative to the build time. No site behaviour changed. Reason: unblock deploys so the Faris Team listings removal from PR #237 goes live.
 
 ## Standing rules for anyone editing the site
+- Blog sources (Jonathan Wallace, Dec 10, 2026): never use or name another real estate brokerage as a source in a blog post (REMAX, Royal LePage, Century 21 and so on: no reports, surveys, outlooks or agent quotes). National and local news are fine. If a topic depends on a brokerage's report, pick another topic. Brokerage attribution on listing pages stays.
+- Blog writing (Jonathan Wallace, Dec 9 and 10, 2026): write for everyday people, not engineers. Story first, short sentences, common words, easy real-life examples. Avoid percentages; say it in dollars or plain words. No stats box in a regular post. This applies to the daily trending blog too. Full version: project SOP SOPs/blog-building-sop.md.
 - Brand: Midnight Estate. Charcoal #1B1B1B, champagne gold #C9A96A (accent only), ivory #F7F3EC. No pure white (#fff); ivory is the lightest tone. Headlines in Playfair Display only (DEC-20261022-01), body and labels in Nunito Sans. No Source Serif or Inter.
 - Blog card thumbnails are never a header at the top of an article (DEC-20261012-01). The article opens on kicker, title, byline and intro; the card can sit lower in the body.
 - Byline is "Jonathan Wallace, REALTOR®" (DEC-20261022-02). No em dashes in headers or written copy (DEC-20261021-13). Footer column titles are p.footer__h, not h4, so page headings stay in order.

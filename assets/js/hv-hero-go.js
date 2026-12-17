@@ -10,7 +10,7 @@
   var CARRY = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"];
 
   function track(extra) {
-    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: "hv_hero_go", hv_has_address: input.value.trim() ? "yes" : "no", hv_from: local ? "home-value" : "homepage" }); } catch (e) {}
+    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: "hv_hero_go", hv_has_address: input.value.trim() ? "yes" : "no", hv_from: local ? "home-value" : (f.getAttribute("data-src") || "homepage") }); } catch (e) {}
   }
   function openHere(text) {
     var sec = document.getElementById("start");
@@ -29,7 +29,7 @@
     try { sessionStorage.setItem(KEY, text); } catch (e) {}
     var cur = new URLSearchParams(location.search);
     var q = new URLSearchParams();
-    q.set("src", "homepage");
+    q.set("src", f.getAttribute("data-src") || "homepage");
     CARRY.forEach(function (k) { if (cur.get(k)) q.set(k, cur.get(k)); });
     location.href = "/home-value.html?" + q.toString() + "#start";
   }
@@ -39,7 +39,7 @@
 
   if (local) {
     var q = new URLSearchParams(location.search);
-    if (q.get("src") === "homepage" || q.get("address")) {
+    if (q.get("src") || q.get("address")) {
       var pre = "";
       try { pre = sessionStorage.getItem(KEY) || ""; sessionStorage.removeItem(KEY); } catch (e) {}
       if (!pre) pre = q.get("address") || "";

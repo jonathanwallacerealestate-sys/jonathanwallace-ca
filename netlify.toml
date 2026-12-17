@@ -5,7 +5,7 @@
 [build]
   publish = "."
   # Homepage cards sync from blog.html, then the pre-deploy check stops the deploy if a publish step was skipped (see scripts/check_site.py)
-  command = "python3 scripts/sync_home_slots.py && python3 scripts/build_listings_index.py && python3 scripts/check_site.py && node scripts/test_ai30.mjs"
+  command = "python3 scripts/sync_home_slots.py && python3 scripts/build_listings_index.py && python3 scripts/check_site.py && node scripts/test_ai30.mjs && (python3 scripts/finalize_build.py || echo finalize_build skipped)"
   functions = "netlify/functions"
 
 # Pretty URLs / basic hardening headers
@@ -15,6 +15,7 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), payment=(), usb=()"
 
 # Self-hosted fonts. Filenames change when the files change.
 [[headers]]
@@ -27,12 +28,6 @@
   for = "/.netlify/functions/latest-videos"
   [headers.values]
     Cache-Control = "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400"
-
-# Cache the Google reviews API at the edge (refresh daily, serve stale meanwhile)
-[[headers]]
-  for = "/.netlify/functions/google-reviews"
-  [headers.values]
-    Cache-Control = "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
 
 # Keep llms.txt readable as plain text at both the root and well-known paths
 [[headers]]
@@ -51,6 +46,100 @@
 #   to = "https://your-idx-provider.example/search"
 #   status = 302
 
+# Keep Netlify from rewriting about.html links to /about, which then 301s back to about.html
+# on every click. scripts/finalize_build.py points links at the canonical URL instead.
+[build.processing.html]
+  pretty_urls = false
+
+# Photo resizing (scripts/finalize_build.py). REALTOR.ca photos on /listings/ are allowed as a source.
+[images]
+  remote_images = ["https://cdn\\.realtor\\.ca/.*"]
+
+# Internal working files live in this repo but are not website pages.
+[[redirects]]
+  from = "/CHANGELOG.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/HANDOFF.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/STRATEGY-BLUEPRINT.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tests/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/content/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/watches/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/data/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # NOTE: Netlify Forms are auto-detected from the data-netlify="true" attribute
 # on each <form>. Submissions appear in the Netlify dashboard under "Forms".
 # Wire an outgoing webhook (Netlify > Forms > form > Settings > Outgoing webhook)
@@ -61,13 +150,13 @@
 # Change both "to" lines when a new market update is published.
 [[redirects]]
   from = "/market-update-latest"
-  to = "/blog-market-update-nov-23-29-2026.html"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 302
   force = true
 
 [[redirects]]
   from = "/market-update-latest/"
-  to = "/blog-market-update-nov-23-29-2026.html"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 302
   force = true
 
@@ -541,19 +630,20 @@
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay"
-  to = "/listings/7-dock-lane-tay.html"
-  status = 200
+  to = "/"
+  status = 302
+  force = true
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay/"
-  to = "/listings/7-dock-lane-tay"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/listings/7-dock-lane-tay.html"
-  to = "/listings/7-dock-lane-tay"
-  status = 301
+  to = "/"
+  status = 302
   force = true
 
 [[redirects]]
@@ -938,6 +1028,12 @@
 [[redirects]]
   from = "/blog-market-update-january-may-2026"
   to = "/blog-market-update-january-may-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-2026-year-in-review"
+  to = "/blog-market-update-2026-year-in-review.html"
   status = 301
   force = true
 
@@ -1340,6 +1436,12 @@
 [[redirects]]
   from = "/which-real-estate-agent-should-you-interview-in-tay-township.html"
   to = "/which-real-estate-agent-should-you-interview-in-tay-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay.html"
+  to = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay"
   status = 301
   force = true
 
@@ -1860,5 +1962,65 @@
 [[redirects]]
   from = "/eval/17-henry-ball-court/index.html"
   to = "/eval/17-henry-ball-court"
+  status = 301
+  force = true
+
+# Private client evaluation (425 Farquhar Street, Gravenhurst).
+# Do not add this URL to the nav, sitemap.xml, or llms.txt. The page is noindex.
+# Private client evaluation (15 Meadows Avenue, Waubaushene).
+# force is on because eval/15-meadows-avenue/ is a real directory (the PDFs live there).
+[[redirects]]
+  from = "/eval/15-meadows-avenue"
+  to = "/eval/15-meadows-avenue/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/15-meadows-avenue/"
+  to = "/eval/15-meadows-avenue"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/15-meadows-avenue/index.html"
+  to = "/eval/15-meadows-avenue"
+  status = 301
+  force = true
+
+# force is on because eval/425-farquhar-street/ is a real directory (the PDFs live there).
+[[redirects]]
+  from = "/eval/425-farquhar-street"
+  to = "/eval/425-farquhar-street/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/425-farquhar-street/"
+  to = "/eval/425-farquhar-street"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/425-farquhar-street/index.html"
+  to = "/eval/425-farquhar-street"
+  status = 301
+  force = true
+
+# Private client page (2 Joshua Court, Orillia).
+[[redirects]]
+  from = "/eval/2-joshua-court"
+  to = "/eval/2-joshua-court/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/2-joshua-court/"
+  to = "/eval/2-joshua-court"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/2-joshua-court/index.html"
+  to = "/eval/2-joshua-court"
   status = 301
   force = true

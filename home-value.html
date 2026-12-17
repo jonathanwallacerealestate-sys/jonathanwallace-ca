@@ -7,8 +7,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" as="image" href="/assets/img/hv-hero-artlist-poster-1280.jpg" media="(max-width:860px)" fetchpriority="high">
-<link rel="preload" as="image" href="/assets/img/hv-hero-artlist-poster-1920.jpg" media="(min-width:861px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img/hv-hero-artlist-poster-1280.webp" media="(max-width:860px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img/hv-hero-artlist-poster-1920.webp" media="(min-width:861px)" fetchpriority="high">
 <script>document.documentElement.classList.add("js");</script>
 <noscript><style>#hvTownWrap{display:block !important}.hv-hero__bg{display:none !important}.hv-hero__poster{display:block !important}</style></noscript>
 <!-- Google Tag Manager -->
@@ -216,15 +216,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <section class="hv-hero" id="valuation">
-<video class="hv-hero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/img/hv-hero-artlist-poster-1920.jpg" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+<picture class="hv-hero__poster" aria-hidden="true">
+<source srcset="assets/img/hv-hero-artlist-poster-1280.webp" media="(max-width:860px)">
+<img src="assets/img/hv-hero-artlist-poster-1920.webp" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+</picture>
+<video class="hv-hero__bg" autoplay muted loop playsinline preload="metadata" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
 <source data-src="assets/video/hv-hero-artlist-mobile.webm" type="video/webm" media="(max-width:860px)">
 <source data-src="assets/video/hv-hero-artlist-mobile.mp4" type="video/mp4" media="(max-width:860px)">
 <source data-src="assets/video/hv-hero-artlist-desktop.mp4" type="video/mp4">
 </video>
-<picture class="hv-hero__poster" aria-hidden="true">
-<source srcset="assets/img/hv-hero-artlist-poster-1280.jpg" media="(max-width:860px)">
-<img src="assets/img/hv-hero-artlist-poster-1920.jpg" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
-</picture>
   <div class="wrap hv-hero__grid">
     <div class="hv-hero__intro">
       <h1>What's my home worth?</h1>
@@ -252,7 +252,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div><div class="stat__num" data-stat="families">500+</div><div class="stat__label">Families served</div></div>
       <div><div class="stat__num" data-stat="rating">4.97★</div><div class="stat__label">RateMyAgent, as of December 2026</div></div>
       <div><div class="stat__num" data-stat="rank">#1</div><div class="stat__label">Agent in Midland &amp; Penetanguishene, as rated on RateMyAgent*</div></div>
-    </div><p class="jw-fn">*Based on RateMyAgent's Midland agent ranking. Rankings update regularly.</p>
+    </div><p class="jw-fn">*Based on RateMyAgent's Midland agent ranking, through November 7, 2026. Rankings update regularly.</p>
   </div>
 </section>
 </section>
@@ -544,6 +544,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </form>
 
 
+<section class="section jw-hv-intro">
+  <div class="wrap center">
+    <h2 style="font-size:clamp(1.3rem,2.5vw,1.75rem);max-width:30em;margin-left:auto;margin-right:auto;">Home values in Midland, by Jonathan Wallace, REALTOR®, Faris Team Real Estate Brokerage</h2>
+    <p style="max-width:62ch;margin:14px auto 0;font-size:1.05rem;line-height:1.65;">Tell me your address and I will send you what homes like yours have sold for in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach. I look at recent sales near you myself, so you get a local number instead of a computer's guess.</p>
+  </div>
+</section>
+
 <section class="section section--sand">
   <div class="wrap center"><p class="eyebrow">Why it's better than an algorithm</p><h2>Someone who knows your street</h2></div>
   <div class="wrap grid grid--3" style="margin-top:40px;">
@@ -562,11 +569,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="review-source-line"><strong>4.97</strong> on <a href="https://www.rate-my-agent.com/jonathan-wallace-ratings-midland-121710" target="_blank" rel="noopener">RateMyAgent</a>, 15 verified reviews, as of December 2026.</p>
     <div class="award-band">
       <ul class="award-row award-row--bar" aria-label="Awards">
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
-        <li class="award-badge"><span class="award-badge__art"></span><span class="award-badge__name">Certified Luxury Agent</span></li>
+        <li class="award-badge"><span class="award-badge__art"><img src="/assets/img/emblem-readers-choice-2025.jpg" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span class="award-badge__name">2025 Midland Readers' Choice Best Realtor</span></li>
+        <li class="award-badge"><span class="award-badge__art"><img src="/assets/img/emblem-rookie-of-the-year.jpg" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span class="award-badge__name">Faris Team Rookie of the Year</span></li>
+        <li class="award-badge"><span class="award-badge__art"><img src="/assets/img/emblem-platinum-masters-club.jpg" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span class="award-badge__name">Platinum + Masters Club 2026</span></li>
+        <li class="award-badge"><span class="award-badge__art"><img src="/assets/img/emblem-top-10-percent.jpg" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span class="award-badge__name">Top 10% of Faris Team Agents</span></li>
+        <li class="award-badge"><span class="award-badge__art"><img src="/assets/img/emblem-certified-luxury-agent.jpg" alt="" width="72" height="72" loading="lazy" decoding="async"></span><span class="award-badge__name">Certified Luxury Agent</span></li>
       </ul>
     </div>
     <div class="review-row" data-review-pool="home">

@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-18: Blog: 5 things to check before buying a new build; MG Homes page updates
+
+Why: Jonathan Wallace asked for a general new-build buying post (not a "Meet the Builder" post, to avoid narrowing the newsletter audience) that introduces Tony Marcelli of MG Homes in one section, written in the "we" voice with Sabrina Staunton. Linked from the December 18 newsletter.
+- New post /blog-buying-new-build-home-simcoe-county: five checks (Tarion and the HCRA Ontario Builder Directory, job site visit, floor plan, HST plus rebates, who is on site). Tony section from Jonathan's own notes (Harleys with his wife Raylene, at his request). REALTOR.ca links to the four MG Homes listings and /mg-homes. FAQPage, BlogPosting, Person, RealEstateAgent and BreadcrumbList schema. No brokerage sources.
+- Card assets/img/blog-buying-new-build-home-simcoe-county-card.jpg per the blog thumbnail SOP: Artlist Nano Banana 2 I2I styled after the 96 Scarlett Line street rendering (blue hour, no snow, no water, no house number), lettering in code (handle, gold kicker, Playfair headline, Cormorant italic tagline), no gradient or shadow.
+- blog.html card, ItemList JSON-LD rebuilt from the visible order, sitemap.xml and llms.txt updated.
+- /mg-homes: Sabrina Staunton's bio rewritten from the bio Jonathan supplied (23+ years, 19+ with Faris Team, 30+ personal property deals, land development, leadership and mentoring, Tiny Township) plus Midland Readers' Choice Best Broker 2020 and 2025 (confirmed on faristeam.ca/our-team). Her photo replaced with her colour headshot from her faristeam.ca profile, at Jonathan's request.
+
 ## 2026-12-18: MG Homes partnership band on the homepage and new /mg-homes landing page
 
 Why: Jonathan Wallace asked for a Faris Team x MG Homes collaboration section right under the homepage valuation hero (styled after his reference: logo, bold x, logo on black), linking to a landing page with all four MG Homes builds and their renderings, a section on Tony Marcelli, a Jonathan Wallace + Sabrina Staunton contact block, and a name/phone/email information form.

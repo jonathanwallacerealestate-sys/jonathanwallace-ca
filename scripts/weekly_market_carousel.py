@@ -38,9 +38,9 @@ def chg(arrow, val, tail='vs last week'):
 slides={}
 slides[1]=page(1,"""
 <div class='pf' style='position:absolute;left:82px;top:330px;font-size:122px;line-height:1.04'>Georgian Bay<br>Market Update</div>
-<div style='position:absolute;left:84px;top:600px;font-size:36px'>November 23 to 29, 2026</div>
+<div style='position:absolute;left:84px;top:600px;font-size:36px'>December 7 to 13, 2026</div>
 <div class='rule' style='position:absolute;left:82px;top:690px'></div>
-<div class='big' style='position:absolute;left:78px;top:655px;font-size:340px'>9.3</div>
+<div class='big' style='position:absolute;left:78px;top:655px;font-size:340px'>8.7</div>
 <div style='position:absolute;left:84px;top:1150px;font-size:44px'>months of inventory</div>
 <div style='position:absolute;left:82px;top:1222px;height:72px;padding:0 40px;border-radius:36px;background:#C9A96A;color:#fff;font-weight:800;font-size:28px;letter-spacing:6px;line-height:72px'>BUYER&rsquo;S MARKET</div>
 """)
@@ -50,7 +50,7 @@ def arc(a0,a1,col):
     p0=(cx+r*math.cos(math.radians(a0)),cy-r*math.sin(math.radians(a0)))
     p1=(cx+r*math.cos(math.radians(a1)),cy-r*math.sin(math.radians(a1)))
     return f"<path d='M{p0[0]:.1f},{p0[1]:.1f} A{r},{r} 0 0 1 {p1[0]:.1f},{p1[1]:.1f}' stroke='{col}' stroke-width='76' fill='none'/>"
-ang=18
+ang=25
 nx,ny=cx+260*math.cos(math.radians(ang)),cy-260*math.sin(math.radians(ang))
 svg=f"""<svg width='1080' height='1350' style='position:absolute;left:0;top:0'>
 {arc(180,124,'#E8DCC8')}{arc(119,61,'#E0CFB0')}{arc(56,0,'#C9A96A')}
@@ -63,23 +63,23 @@ svg=f"""<svg width='1080' height='1350' style='position:absolute;left:0;top:0'>
 slides[2]=page(2, "<div class='eb'>MARKET CONDITIONS</div>"+svg+"""
 <div class='pf' style='position:absolute;left:0;width:1080px;text-align:center;top:900px;font-size:84px'>Buyer&rsquo;s market</div>
 <div style='position:absolute;left:0;width:1080px;text-align:center;top:1018px;font-size:30px;color:#777'>6+ months of inventory</div>
-<div style='position:absolute;left:0;width:1080px;text-align:center;top:1110px;font-size:38px;line-height:1.5'>New listings fell to the lowest of 2026.<br>Months of inventory climbed to 9.3.</div>
+<div style='position:absolute;left:0;width:1080px;text-align:center;top:1110px;font-size:38px;line-height:1.5'>Sales fell 34.1% to 87 homes.<br>Months of inventory rose to 8.7.</div>
 """)
 def pair(n, eb, a, b):
     def blk(lab, val, ch, note, size):
         return f"<div><div class='lab' style='font-size:36px'>{lab}</div><div class='big' style='font-size:{int(size*1.3)}px;margin-top:0'>{val}</div><div style='font-size:34px;margin-top:4px'>{ch}</div>{note}</div>"
     return page(n, f"<div class='eb'>{eb}</div><div style='position:absolute;left:82px;right:82px;top:410px;bottom:70px;display:flex;flex-direction:column;justify-content:space-around'>"+blk(*a)+"<div class='rule' style='margin:28px 0'></div>"+blk(*b)+"</div>")
 slides[3]=pair(3,'SALES AND PRICES',
-  ('Sales','113',chg(DN,'2.6%'),'',170),
-  ('Average sale price',"<span style='font-size:70px;vertical-align:75px'>$</span>692,413",chg(DN,'4.5%'),'',150))
+  ('Sales','87',chg(DN,'34.1%'),'',170),
+  ('Average sale price',"<span style='font-size:70px;vertical-align:75px'>$</span>666,844",chg(UP,'0.7%'),'',150))
 slides[4]=pair(4,'LISTINGS',
-  ('New listings','280',chg(DN,'26.1%'),"<div class='note'>The lowest weekly total of 2026</div>",150),
-  ('Active listings','4,549',chg(DN,'89','from last week'),"<div class='note'>151 more listings expired on December 1</div>",135))
+  ('New listings','254',chg(DN,'15.1%'),"<div class='note'>The lowest weekly total of 2026</div>",150),
+  ('Active listings','4,110',chg(DN,'87','from last week'),"<div class='note'>Seventh straight weekly decline</div>",135))
 slides[5]=pair(5,'RATIOS',
-  ('Sales-to-new-listings ratio',"40<span style='font-size:100px'>%</span>",chg(UP,'9 pts'),"<div class='note'>40 sales for every 100 new listings</div>",140),
-  ('List-to-sale price ratio',"95<span style='font-size:100px'>%</span>",chg('','No change'),"<div class='note'>Fifth straight week at 95% of asking. Sellers are holding the line.</div>",140))
+  ('Sales-to-new-listings ratio',"34<span style='font-size:100px'>%</span>",chg(DN,'10 pts'),"<div class='note'>34 sales for every 100 new listings</div>",140),
+  ('List-to-sale price ratio',"95<span style='font-size:100px'>%</span>",chg(DN,'1 pt'),"<div class='note'>Buyers paid 95% of asking, down from 96%.</div>",140))
 def trend(n,title,vals,yf,note,line6=False):
-    xs=[112+i*168 for i in range(6)]; labels=['Oct 19','Oct 26','Nov 2','Nov 9','Nov 16','Nov 23']
+    xs=[112+i*168 for i in range(6)]; labels=['Nov 2','Nov 9','Nov 16','Nov 23','Nov 30','Dec 7']
     pts=[(x,yf(v)) for x,v in zip(xs,vals)]
     s="<svg width='1080' height='1350' style='position:absolute;left:0;top:0'>"
     if line6:
@@ -95,14 +95,14 @@ def trend(n,title,vals,yf,note,line6=False):
     for x,l in zip(xs,labels): s+=f"<text x='{x}' y='1165' text-anchor='middle' font-family='NS' font-size='27' fill='#777'>{l}</text>"
     s+="</svg>"
     return page(n, "<div class='eb'>TREND WATCH</div>"+f"<div class='pf' style='position:absolute;left:82px;top:395px;font-size:76px'>{title}</div><div style='position:absolute;left:83px;top:495px;font-size:28px;color:#777'>Last six weeks, by week starting</div>"+s+f"<div style='position:absolute;left:83px;top:1225px;font-size:34px;right:82px'>{note}</div>")
-slides[6]=trend(6,'Months of inventory',[9.2,7.9,8.5,8.3,8.7,9.3],lambda v:912-(v-6)*61.6,'Up to 9.3 this week, from 7.9 at the end of October.',True)
-slides[7]=trend(7,'Days on market',[40,50,60,57,55,57],lambda v:1020-(v-30)*13.5,'57 days this week, up 2 from the week before.')
+slides[6]=trend(6,'Months of inventory',[8.5,8.3,8.7,9.2,8.4,8.7],lambda v:912-(v-6)*61.6,'Up to 8.7 this week, from 8.4 the week before.',True)
+slides[7]=trend(7,'Days on market',[60,57,55,55,48,67],lambda v:1020-(v-30)*13.5,'67 days this week, the highest since January.')
 slides[8]=page(8,"""<div class='eb'>WHAT IT MEANS</div>
 <div style='position:absolute;left:82px;top:405px;width:916px'>
 <div style='font-size:28px;font-weight:800;letter-spacing:4px'>FOR SELLERS</div>
-<div class='pf' style='font-size:66px;line-height:1.15;margin-top:14px'>Fewest new listings of 2026. Less competition if you list now.</div>
+<div class='pf' style='font-size:66px;line-height:1.15;margin-top:14px'>Fewest new listings of 2026. Price it right and you stand out.</div>
 <div style='font-size:28px;font-weight:800;letter-spacing:4px;margin-top:48px'>FOR BUYERS</div>
-<div class='pf' style='font-size:66px;line-height:1.15;margin-top:14px'>A rate hike looks likely on December 9. Get a rate hold now.</div>
+<div class='pf' style='font-size:66px;line-height:1.15;margin-top:14px'>Homes are taking 67 days to sell. You have room to negotiate.</div>
 <div class='rule' style='margin-top:44px'></div>
 <div style='font-size:40px;line-height:1.4;margin-top:36px'>Thinking about a move in Midland, Penetanguishene, Tiny, Tay or Wasaga Beach? Send me a message.</div>
 </div>""")

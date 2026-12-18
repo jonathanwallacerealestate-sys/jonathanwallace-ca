@@ -9,14 +9,14 @@ from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
 PLATE, OUT = sys.argv[1], sys.argv[2]
 F = "/home/claude/fonts/"
-WEEK = "Week of November 23 to 29, 2026"
-SUMMARY = "Fewest new listings of 2026. Sellers held at 95%."
-KICKER = "BUYER’S MARKET · 9.3 MONTHS OF INVENTORY"
+WEEK = "Week of December 7 to 13, 2026"
+SUMMARY = "Sales fell 34%. Homes took 67 days to sell."
+KICKER = "BUYER’S MARKET · 8.7 MONTHS OF INVENTORY"
 STATS = [  # label, value, change, direction (True up, False down, None no change)
-    ("SALES", "113", "2.6%", False), ("AVERAGE PRICE", "$692,413", "4.5%", False),
-    ("NEW LISTINGS", "280", "26.1%", False), ("ACTIVE LISTINGS", "4,549", "89", False),
-    ("SALES TO NEW LISTINGS", "40%", "9 pts", True), ("MONTHS OF INVENTORY", "9.3", "0.6", True),
-    ("DAYS ON MARKET", "57", "2 days", True), ("LIST TO SALE", "95%", "no change", None),
+    ("SALES", "87", "34.1%", False), ("AVERAGE PRICE", "$666,844", "0.7%", True),
+    ("NEW LISTINGS", "254", "15.1%", False), ("ACTIVE LISTINGS", "4,110", "87", False),
+    ("SALES TO NEW LISTINGS", "34%", "10 pts", False), ("MONTHS OF INVENTORY", "8.7", "0.3", True),
+    ("DAYS ON MARKET", "67", "19 days", True), ("LIST TO SALE", "95%", "1 pt", False),
 ]
 IVORY, GOLD, GREY, RULE = (247, 236, 228), (201, 169, 106), (150, 142, 134), (176, 150, 112)
 UPC, DNC = (236, 200, 128), (214, 206, 198)  # arrows: brighter gold up, light warm grey down (contrast fix 2026-11-17)

@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-17: Weekly market update, December 7 to 13, 2026
+
+Why: Jeff Barr's Simcoe County weekly report for December 7 to 13 arrived December 17. Jonathan Wallace asked for the social set and then for the post to go live.
+- New post /blog-market-update-dec-7-13-2026, built from last week's post file (byline, subscribe blocks and disclaimer unchanged, card in the body). Figures are Jeff's, including his week-over-week changes. Six Q&A with matching FAQPage schema; national context from CREA's December 15 release (Canadian Press via BNN Bloomberg).
+- Card assets/img/market-dec-7-13-2026-card.jpg: Artlist Nano Banana 2 image-to-image render styled after Jonathan's photo (winter dusk, no water, house number removed), "GEORGIAN BAY MARKET UPDATE" in ivory Playfair caps, gold rule, week line. No shadow or gradient.
+- blog.html: new card in the LATEST MARKET UPDATE slot; the 2026 year in review moved to the top of the archive. ItemList JSON-LD rebuilt from the visible card order (102). sitemap.xml, llms.txt and netlify.toml (/market-update-latest and the trailing-slash form) updated. Homepage synced by scripts/sync_home_slots.py.
+- Instagram carousel slides in assets/img/social/market-update-dec-7-13-2026/.
+
 ## 2026-12-17: Faris Team listings drop 1 Hallen Drive
 
 Why: 1 Hallen Drive, Penetanguishene is no longer on REALTOR.ca. MLS search for S14085416 lands on a 404 page ("listing no longer exists", REALTOR.ca ID 30409860), and the address search is empty with no relist. Confirmed 2026-12-17.

@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-18: Affordability post updated with the January outlook
+
+Why: Jonathan Wallace asked to update /blog-why-homes-still-unaffordable-midland-north-simcoe with his own read on where the market is heading, to match the December 18 newsletter.
+- New section "What am I watching heading into 2027?" in his first-person voice: the January 27 Bank of Canada decision (big six split: RBC, Scotiabank, National Bank expect a hike; BMO, CIBC, TD a pause), early-2022 five-year renewals (Ratehub.ca: up to 19% payment jump), and Ontario's enhanced new home HST rebate (up to $130,000, sign by March 31, 2027, not extended per the finance minister on Global News). Buyer and seller actions; link to the new-build post.
+- Five sources added. Byline, dateModified and the "current as of" note moved to December 18.
+
 ## 2026-12-18: Blog: 5 things to check before buying a new build; MG Homes page updates
 
 Why: Jonathan Wallace asked for a general new-build buying post (not a "Meet the Builder" post, to avoid narrowing the newsletter audience) that introduces Tony Marcelli of MG Homes in one section, written in the "we" voice with Sabrina Staunton. Linked from the December 18 newsletter.

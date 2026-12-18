@@ -10,6 +10,7 @@ Why: Jonathan Wallace asked for a general new-build buying post (not a "Meet the
 - Card assets/img/blog-buying-new-build-home-simcoe-county-card.jpg per the blog thumbnail SOP: Artlist Nano Banana 2 I2I styled after the 96 Scarlett Line street rendering (blue hour, no snow, no water, no house number), lettering in code (handle, gold kicker, Playfair headline, Cormorant italic tagline), no gradient or shadow.
 - blog.html card, ItemList JSON-LD rebuilt from the visible order, sitemap.xml and llms.txt updated.
 - /mg-homes: Sabrina Staunton's bio rewritten from the bio Jonathan supplied (23+ years, 19+ with Faris Team, 30+ personal property deals, land development, leadership and mentoring, Tiny Township) plus Midland Readers' Choice Best Broker 2020 and 2025 (confirmed on faristeam.ca/our-team). Her photo replaced with her colour headshot from her faristeam.ca profile, at Jonathan's request.
+- Homepage footer: the RateMyAgent footnote ("*Based on RateMyAgent's Midland agent ranking, through November 7, 2026. Rankings update regularly.") added at the very bottom of the page, under the copyright line, at Jonathan's request. The existing footnotes beside each claim stay.
 
 ## 2026-12-18: MG Homes partnership band on the homepage and new /mg-homes landing page
 

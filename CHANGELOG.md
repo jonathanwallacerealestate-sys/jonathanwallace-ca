@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-18: Affordability post switched to minimum-down-payment math
+
+Why: Jonathan Wallace asked for the payment and income examples to use the minimum down payment with CMHC insurance instead of 20% down ("nobody has 20%"), matching the December 18 newsletter.
+- Average $512,568: minimum down about $26,300 (5% of the first $500,000, 10% of the rest), 4% CMHC premium (about $19,500) added to the loan, Ontario sales tax on the premium (about $1,560) at closing. Payment about $2,860 a month at 4.73% over 25 years vs about $3,110 a year earlier ($579,000 at 4.40%). Income needed about $106,000 at the 6.73% stress test and a 39% housing-cost limit.
+- Updated in the body, the visible FAQ and the FAQPage JSON-LD, the "In short" line (about $250 lower) and the method note.
+
 ## 2026-12-18: Affordability post updated with the January outlook
 
 Why: Jonathan Wallace asked to update /blog-why-homes-still-unaffordable-midland-north-simcoe with his own read on where the market is heading, to match the December 18 newsletter.

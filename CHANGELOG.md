@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-18: MG Homes partnership band on the homepage and new /mg-homes landing page
+
+Why: Jonathan Wallace asked for a Faris Team x MG Homes collaboration section right under the homepage valuation hero (styled after his reference: logo, bold x, logo on black), linking to a landing page with all four MG Homes builds and their renderings, a section on Tony Marcelli, a Jonathan Wallace + Sabrina Staunton contact block, and a name/phone/email information form.
+- Homepage: new black band (assets/css/mg-homes.css) after the hero stats and before Straight Answers. Faris Team logo, white rounded x, MG Homes logo, one line of copy and a "See the homes" pill. Whole band links to /mg-homes. Solid colours, no gradient, no shadow.
+- New page /mg-homes (mg-homes.html): hero with the same logo lockup; jump links; one block per home (96 Scarlett Line, 18 Rumble Court, 12 Greenlaw Court, 9 Swan Lane) with the four approved listing photos from the shared Drive folder (PHOTO 1 to 4, each carrying its "AI-assisted rendering" tag), thumbnail switcher and lightbox, specs from the CLEAN floor plans and the render SOP, no prices and no stock model names; Meet the builder (Tony Marcelli, "we" framing); Your agents (Jonathan Wallace 705-433-2525, Sabrina Staunton, Broker, 705-241-9009 / sabrina@faristeam.ca, from her email signature); Netlify form mg-homes-interest (name, phone, email, optional home checkboxes, CASL); FAQ with FAQPage JSON-LD, plus WebPage, HomeAndConstructionBusiness and ItemList of SingleFamilyResidence schema.
+- Phone numbers appear in the agent cards on this page by Jonathan's request (exception to the footer-only phone rule, this page only).
+- main.js lead beacon: mg-homes-interest adds the "MG Homes" tag and "MG Home: <addresses>" in Follow Up Boss; Intent: Buyer comes from the topic field as usual.
+- Images in assets/img/mg-homes/ (1800 px and 800 px WebP; one JPG for og:image). Tony's photo and the MG Homes / Faris Team logos come from the October 29 Scarlett Estates pitch repo.
+- sitemap.xml and llms.txt updated.
+
 ## 2026-12-17: Weekly market update, December 7 to 13, 2026
 
 Why: Jeff Barr's Simcoe County weekly report for December 7 to 13 arrived December 17. Jonathan Wallace asked for the social set and then for the post to go live.

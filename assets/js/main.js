@@ -261,6 +261,7 @@ jwOnIdle(function () {
       }
       if (formName === 'home-valuation') tags.push('Seller Valuation');
       if (formName === 'newsletter') tags.push('Newsletter: Weekly');
+      if (formName === 'mg-homes-interest') { tags.push('MG Homes'); if (data.homes) tags.push('MG Home: ' + String(fd.getAll('homes').join(', ')).slice(0, 120)); }
       if (data.listing_alert) tags.push('Listing alert: ' + String(data.listing_alert).slice(0, 80));
       if (String(data.out_of_area || '') === 'yes') tags.push('out_of_area');
       if (data.loc) tags.push('Poster: ' + data.loc);

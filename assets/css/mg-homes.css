@@ -1,0 +1,93 @@
+/* MG Homes partnership: homepage band + /mg-homes landing page (2026-12-18).
+   Solid colours only. No gradients, no drop shadows (brand rule). */
+
+/* ---------- Homepage band: FARIS TEAM  ×  MG HOMES ---------- */
+.mg-band{background:#000;color:#F7F3EC;padding:clamp(34px,5vw,60px) 0;}
+.mg-band a.mg-band__link{display:block;color:inherit;text-decoration:none;}
+.mg-band__eyebrow{font-family:var(--sans);font-weight:600;text-transform:uppercase;letter-spacing:.22em;font-size:.76rem;color:#C9A96A;text-align:center;margin:0 0 clamp(20px,3vw,34px);}
+.mg-band__logos{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(18px,4vw,64px);max-width:980px;margin:0 auto;}
+.mg-band__logo{display:flex;align-items:center;justify-content:center;}
+.mg-band__logo--faris img{width:clamp(130px,20vw,240px);height:auto;}
+.mg-band__logo--mg img{width:clamp(170px,30vw,380px);height:auto;}
+.mg-band__x{width:clamp(44px,6vw,76px);height:clamp(44px,6vw,76px);display:block;transition:transform .35s ease;}
+.mg-band a.mg-band__link:hover .mg-band__x{transform:rotate(90deg);}
+.mg-band__line{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);color:#FDFBF7;text-align:center;margin:clamp(22px,3vw,36px) auto 6px;max-width:34ch;line-height:1.25;}
+.mg-band__sub{text-align:center;color:rgba(247,243,236,.72);font-size:.98rem;margin:0 auto 20px;max-width:52ch;}
+.mg-band__cta{display:flex;justify-content:center;}
+.mg-band__cta > span{display:inline-flex;align-items:center;gap:10px;background:#C9A96A;color:#1B1B1B;font-weight:700;padding:13px 26px;border-radius:999px;font-size:1rem;}
+.mg-band a.mg-band__link:hover .mg-band__cta > span{background:#B3945A;}
+@media (max-width:560px){
+  .mg-band__logos{gap:14px;}
+  .mg-band__logo--faris img{width:104px;}
+  .mg-band__logo--mg img{width:150px;}
+}
+
+/* ---------- Landing page ---------- */
+.mg-hero{background:#000;color:#F7F3EC;padding:clamp(30px,5vw,56px) 0 clamp(36px,5vw,60px);}
+.mg-hero .mg-band__logos{max-width:760px;}
+.mg-hero h1{color:#FDFBF7;text-align:center;font-size:clamp(2rem,4.6vw,3.3rem);margin:clamp(26px,4vw,40px) auto 12px;max-width:20ch;}
+.mg-hero__lead{text-align:center;color:rgba(247,243,236,.8);font-size:1.12rem;max-width:58ch;margin:0 auto 22px;}
+.mg-hero__ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+
+.mg-jump{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0;padding:0;list-style:none;}
+.mg-jump a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:600;color:var(--navy);background:#FDFBF7;}
+.mg-jump a:hover{border-color:#C9A96A;}
+
+.mg-home{padding:clamp(30px,4vw,50px) 0;border-top:1px solid var(--line);}
+.mg-home:first-of-type{border-top:0;}
+.mg-home__grid{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(22px,3.5vw,44px);align-items:start;}
+.mg-home__main{position:relative;border-radius:var(--radius);overflow:hidden;background:#141414;aspect-ratio:3/2;cursor:zoom-in;border:0;padding:0;width:100%;display:block;}
+.mg-home__main img{width:100%;height:100%;object-fit:cover;}
+.mg-home__thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px;}
+.mg-home__thumbs button{border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;background:#141414;cursor:pointer;aspect-ratio:3/2;}
+.mg-home__thumbs button img{width:100%;height:100%;object-fit:cover;}
+.mg-home__thumbs button[aria-pressed="true"]{border-color:#C9A96A;}
+.mg-home__place{font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--copper-dark);margin:0 0 8px;}
+.mg-home h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:.35em;}
+.mg-specs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 18px;padding:0;list-style:none;}
+.mg-specs li{background:var(--sand);border-radius:10px;padding:10px 14px;font-size:.95rem;}
+.mg-specs strong{display:block;font-family:var(--serif);font-size:1.25rem;color:var(--navy);font-weight:600;line-height:1.2;}
+.mg-home__note{font-size:.84rem;color:var(--muted);margin-top:10px;}
+
+.mg-tony{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.mg-tony__photo{border-radius:var(--radius);overflow:hidden;}
+.mg-tony__photo img{width:100%;height:auto;}
+.mg-tony ul{margin:0 0 1em;padding-left:1.1em;}
+.mg-tony li{margin-bottom:.45em;}
+
+.mg-duo{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.5vw,26px);margin:0 auto 18px;}
+.mg-duo img{width:clamp(84px,11vw,120px);height:auto;border-radius:50%;border:3px solid #C9A96A;}
+.mg-duo svg{width:30px;height:30px;}
+
+.mg-form-wrap{max-width:720px;margin:0 auto;}
+.mg-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:4px 0 16px;padding:0;border:0;}
+.mg-checks legend{font-weight:600;font-size:.9rem;color:var(--navy);margin-bottom:8px;padding:0;}
+.mg-checks label{display:flex;gap:10px;align-items:center;font-size:.95rem;}
+.mg-checks input{width:18px;height:18px;}
+
+.mg-faq details{border-top:1px solid var(--line);padding:14px 0;}
+.mg-faq summary{cursor:pointer;font-weight:700;color:var(--navy);}
+.mg-faq p{margin:10px 0 0;}
+
+.mg-lightbox{border:0;padding:0;background:transparent;max-width:min(96vw,1700px);max-height:94vh;}
+.mg-lightbox::backdrop{background:rgba(0,0,0,.88);}
+.mg-lightbox img{max-width:100%;max-height:90vh;border-radius:10px;}
+.mg-lightbox button{position:fixed;top:14px;right:16px;background:#F7F3EC;color:#1B1B1B;border:0;border-radius:999px;width:44px;height:44px;font-size:1.5rem;cursor:pointer;}
+
+@media (max-width:860px){
+  .mg-home__grid,.mg-tony{grid-template-columns:1fr;}
+  .mg-checks{grid-template-columns:1fr;}
+}
+
+/* Agents: Jonathan Wallace + Sabrina Staunton */
+.mg-agents{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,32px);margin-top:22px;}
+.mg-agent{background:#FDFBF7;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;}
+.mg-agent img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid #C9A96A;}
+.mg-agent h3{margin:0 0 2px;}
+.mg-agent__role{font-size:.86rem;color:var(--muted);font-weight:600;margin:0 0 12px;}
+.mg-agent p{font-size:.97rem;}
+.mg-agent__contact{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none;}
+.mg-agent__contact a{display:inline-block;border:1px solid var(--navy);color:var(--navy);border-radius:999px;padding:7px 14px;font-size:.9rem;font-weight:700;}
+.mg-agent__contact a:hover{background:var(--navy);color:#F7F3EC;}
+@media (max-width:860px){.mg-agents{grid-template-columns:1fr;}}
+@media (max-width:480px){.mg-agent{grid-template-columns:1fr;}.mg-agent img{width:96px;height:96px;}}

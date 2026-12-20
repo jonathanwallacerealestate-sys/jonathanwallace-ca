@@ -16,6 +16,24 @@ Why: the December 20, 2026 Search Console and codebase audit found duplicate tow
 - Homepage RealEstateAgent `areaServed` now includes Orillia, Springwater and Severn. The mixed-case RateMyAgent URL on the homepage now matches the lowercase URL used sitewide.
 - Empty image alts on public pages were filled, decorative hero posters kept `alt=""`, and oversized site images were compressed in place without renaming files.
 
+## 2026-12-20: Mortgage calculator goes live
+
+Why: Jonathan asked for the mortgage calculator to be deployed. It was designed and reviewed on December 7 and 12 (branches cursor/mortgage-calculator-3bbe and claude/mortgage-calculator-v2, PR #329) but never merged.
+- Brought the claude/mortgage-calculator-v2 work onto current main unchanged: /mortgage-calculator.html, assets/css/mortgage-calculator.css, assets/js/mortgage-calculator.js, scripts/check_mortgage_math.mjs, plus the links from resources, buy, find-your-home, the Penetanguishene first-time buyer guide, the waterfront guide and the December 9 Bank of Canada post, and the sitemap.xml, llms.txt and netlify.toml entries.
+- What it does: payment with semi-annual compounding, minimum down payment, CMHC premium (Home Start on 30-year insured), 8% Ontario tax on the premium, Ontario land transfer tax with the $4,000 first-time refund, editable closing costs, new-build HST relief, FHSA and Home Buyers' Plan, stress-test payment, and cash to close.
+- Closed the December 12 open item: the Ontario land transfer tax brackets (0.5% to $55,000, 1% to $250,000, 1.5% to $400,000, 2% to $2,000,000, 2.5% above) and the $4,000 first-time refund were rechecked; each bracket break gives the same tax from both formulas.
+- scripts/check_mortgage_math.mjs and scripts/check_site.py pass. Checked at 390 px and 1400 px: no script errors, no sideways scroll.
+## 2026-12-20: Sabrina's MG Homes header bubble cropped to match
+
+Why: Jonathan Wallace asked for Sabrina to appear the same size in her bubble as he and Tony do.
+- New assets/img/mg-homes/sabrina-staunton-duo.webp: a tighter crop of her square headshot (about 1.3x zoom, head raised in frame), used only in the .mg-duo header on /mg-homes. Her agent card keeps sabrina-staunton-square.webp.
+
+## 2026-12-20: MG Homes form header shows Jonathan + Sabrina × Tony
+
+Why: Jonathan Wallace asked for Sabrina Staunton's headshot in the "Want to know more?" header on /mg-homes, so it reads Jonathan + Sabrina × Tony.
+- /mg-homes: the .mg-duo row above the info form now holds Jonathan's and Sabrina's square headshots as an overlapping pair, then the gold ×, then Tony Marcelli. Uses the existing sabrina-staunton-square.webp.
+- assets/css/mg-homes.css: new .mg-duo__pair (overlap) and the circle minimum drops from 84px to 78px so three fit on a 390px phone.
+
 ## 2026-12-20: Faris Team listings relist 51 Beck Boulevard and drop two gone listings
 
 Why: daily Faris Team listings sync with REALTOR.ca. Confirmed 2026-12-20.

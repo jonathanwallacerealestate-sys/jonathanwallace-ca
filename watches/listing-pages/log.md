@@ -2,6 +2,16 @@
 
 What each Faris Team listing sync found, when, and what changed. Newest first. One entry per run.
 
+## 2026-12-20
+
+Daily Faris Team sync with REALTOR.ca: one listing relisted and repriced, two listings gone.
+- Relisted 51 Beck Boulevard, Penetanguishene. Old MLS S14095000 / REALTOR.ca ID 30419655, $649,900. Page 404s and MLS search is empty. Same address active again as S14264484 / REALTOR.ca ID 30602434. House, $614,900, 3 + 1 bed, 2 bath. Address, town and neighbourhood unchanged. Highres photo returns HTTP 200. Updated in place.
+- Removed 308 Russell Street, Midland. MLS S14163240 / REALTOR.ca ID 30494675. House, $349,900. Listing page 404s; MLS search and address search are both empty.
+- Removed 277 Gloucester Street, Midland. MLS S13799550 / REALTOR.ca ID 30295682. House, $419,000. Listing page 404s; MLS search and address search are both empty.
+- Count: 48 -> 46.
+- Did not add Jonathan Wallace's own listings from the office search (549 Barnes Avenue S14266110, Lot 4 18 Rumble Court S14265860, Lot 14 12 Greenlaw Court S14265880, Lot 9 9 Swan Lane S14265334, Lot 7 96 Scarlett Line S14265232). 47 Georgias Walk S14229432 stays skipped. Both 301 Concession 4 Road E entries (S14175336 and S14170994) stay.
+- Jonathan Wallace's own listings were left unchanged.
+
 ## 2026-12-13
 
 Daily Faris Team sync with REALTOR.ca: one listing gone, one relisted under a new MLS number.

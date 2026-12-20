@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: Sabrina's MG Homes header bubble cropped to match
+
+Why: Jonathan Wallace asked for Sabrina to appear the same size in her bubble as he and Tony do.
+- New assets/img/mg-homes/sabrina-staunton-duo.webp: a tighter crop of her square headshot (about 1.3x zoom, head raised in frame), used only in the .mg-duo header on /mg-homes. Her agent card keeps sabrina-staunton-square.webp.
+
 ## 2026-12-20: MG Homes form header shows Jonathan + Sabrina × Tony
 
 Why: Jonathan Wallace asked for Sabrina Staunton's headshot in the "Want to know more?" header on /mg-homes, so it reads Jonathan + Sabrina × Tony.

@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: Mortgage calculator goes live
+
+Why: Jonathan asked for the mortgage calculator to be deployed. It was designed and reviewed on December 7 and 12 (branches cursor/mortgage-calculator-3bbe and claude/mortgage-calculator-v2, PR #329) but never merged.
+- Brought the claude/mortgage-calculator-v2 work onto current main unchanged: /mortgage-calculator.html, assets/css/mortgage-calculator.css, assets/js/mortgage-calculator.js, scripts/check_mortgage_math.mjs, plus the links from resources, buy, find-your-home, the Penetanguishene first-time buyer guide, the waterfront guide and the December 9 Bank of Canada post, and the sitemap.xml, llms.txt and netlify.toml entries.
+- What it does: payment with semi-annual compounding, minimum down payment, CMHC premium (Home Start on 30-year insured), 8% Ontario tax on the premium, Ontario land transfer tax with the $4,000 first-time refund, editable closing costs, new-build HST relief, FHSA and Home Buyers' Plan, stress-test payment, and cash to close.
+- Closed the December 12 open item: the Ontario land transfer tax brackets (0.5% to $55,000, 1% to $250,000, 1.5% to $400,000, 2% to $2,000,000, 2.5% above) and the $4,000 first-time refund were rechecked; each bracket break gives the same tax from both formulas.
+- scripts/check_mortgage_math.mjs and scripts/check_site.py pass. Checked at 390 px and 1400 px: no script errors, no sideways scroll.
 ## 2026-12-20: Sabrina's MG Homes header bubble cropped to match
 
 Why: Jonathan Wallace asked for Sabrina to appear the same size in her bubble as he and Tony do.

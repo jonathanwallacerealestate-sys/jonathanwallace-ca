@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: Daily trending blog: fixed vs variable mortgage rates
+
+Why: Daily trending blog: fixed vs variable mortgage rates (RBC and Scotia fixed-rate hikes, 5-year bond yield 3.40%).
+- New post /blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027 with card image assets/img/blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027-card.jpg.
+- Card image converted from the supplied Artlist plate to 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-18: Affordability post switched to minimum-down-payment math
 
 Why: Jonathan Wallace asked for the payment and income examples to use the minimum down payment with CMHC insurance instead of 20% down ("nobody has 20%"), matching the December 18 newsletter.

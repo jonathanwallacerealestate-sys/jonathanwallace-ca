@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: MG Homes form header shows Jonathan + Sabrina × Tony
+
+Why: Jonathan Wallace asked for Sabrina Staunton's headshot in the "Want to know more?" header on /mg-homes, so it reads Jonathan + Sabrina × Tony.
+- /mg-homes: the .mg-duo row above the info form now holds Jonathan's and Sabrina's square headshots as an overlapping pair, then the gold ×, then Tony Marcelli. Uses the existing sabrina-staunton-square.webp.
+- assets/css/mg-homes.css: new .mg-duo__pair (overlap) and the circle minimum drops from 84px to 78px so three fit on a 390px phone.
+
 ## 2026-12-20: Faris Team listings relist 51 Beck Boulevard and drop two gone listings
 
 Why: daily Faris Team listings sync with REALTOR.ca. Confirmed 2026-12-20.

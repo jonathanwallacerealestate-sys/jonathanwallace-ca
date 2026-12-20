@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: Market-history citation blocks and five written Straight Answers
+
+Why: the December 20, 2026 AEO playbook asked for quotable, attributed local market references and high-intent town answers that AI engines can cite.
+- The five market-history pages now open with a dated December 2026 summary drawn only from each page's year table, a source line ("Source: Jonathan Wallace, REALTOR®, from board data"), and a cross-market comparison table covering Midland and Penetanguishene, Tay and Tiny, Wasaga Beach, Severn and Simcoe County. Board figures on the tables are unchanged. Midland with Penetanguishene, and Tay with Tiny, stay combined because that is how the board reports them.
+- Five written `/ask/` pages, with no duplicate slugs: selling a Tiny Township waterfront cottage; how long homes take to sell in Penetanguishene; Midland vs Penetanguishene; downsizing in North Simcoe and Tay Township; buying or selling in Springwater and Orillia. Each has a 40 to 60 word short answer, FAQPage, Person and BreadcrumbList schema, and links to the matching town guide, market-history page and valuation CTA. Added to the `/ask/` index, sitemap.xml, llms.txt and netlify.toml. Titles stay at or under 65 characters and meta descriptions at or under 165.
+
 ## 2026-12-20: Technical and on-page SEO consolidation
 
 Why: the December 20, 2026 Search Console and codebase audit found duplicate town and `.html` URLs, a stale Bank of Canada title, long titles and meta descriptions, missing image alt text, and host/scheme variants still showing in Search Console.

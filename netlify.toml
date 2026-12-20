@@ -2249,6 +2249,61 @@
   force = true
 
 [[redirects]]
+  from = "/ask/selling-waterfront-cottage-tiny-township"
+  to = "/ask/selling-waterfront-cottage-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/selling-waterfront-cottage-tiny-township.html"
+  to = "/ask/selling-waterfront-cottage-tiny-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/how-long-homes-take-to-sell-penetanguishene"
+  to = "/ask/how-long-homes-take-to-sell-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/how-long-homes-take-to-sell-penetanguishene.html"
+  to = "/ask/how-long-homes-take-to-sell-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/midland-vs-penetanguishene-real-estate"
+  to = "/ask/midland-vs-penetanguishene-real-estate.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/midland-vs-penetanguishene-real-estate.html"
+  to = "/ask/midland-vs-penetanguishene-real-estate"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/downsizing-north-simcoe-tay-township"
+  to = "/ask/downsizing-north-simcoe-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/downsizing-north-simcoe-tay-township.html"
+  to = "/ask/downsizing-north-simcoe-tay-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/buying-selling-springwater-orillia"
+  to = "/ask/buying-selling-springwater-orillia.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/buying-selling-springwater-orillia.html"
+  to = "/ask/buying-selling-springwater-orillia"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-bank-of-canada-rate-decision-december-2026"
   to = "/blog-bank-of-canada-rate-decision-december-2026.html"
   status = 200

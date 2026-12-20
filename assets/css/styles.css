@@ -553,6 +553,7 @@ a.listing *{pointer-events:none;}
 .hv-hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(100deg,rgba(14,20,26,.7) 0%,rgba(14,20,26,.64) 48%,rgba(14,20,26,.3) 62%,rgba(14,20,26,0) 80%);}
 .hv-hero__grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,440px);gap:32px;align-items:center;align-content:center;width:100%;flex:1 1 auto;padding-top:40px;padding-bottom:36px;}
 .hv-hero h1{color:#F7F3EC;font-size:clamp(2.1rem,4.4vw,3.5rem);margin:0 0 10px;line-height:1.08;text-shadow:0 2px 14px rgba(0,0,0,.45),0 1px 2px rgba(0,0,0,.5);}
+.hv-hero h1 .hv-hero__id{display:block;font-family:var(--sans);font-size:.34em;font-weight:700;letter-spacing:.08em;line-height:1.25;text-transform:uppercase;color:#EBD9AE;margin:0 0 8px;}
 .hv-hero__intro p{margin:0;color:#F7F3EC;font-size:1.08rem;line-height:1.4;max-width:28ch;text-shadow:0 1px 10px rgba(0,0,0,.5),0 1px 2px rgba(0,0,0,.5);}
 .hv-hero__intro .eyebrow{color:#EBD9AE;font-size:.76rem;letter-spacing:.14em;max-width:none;margin:0 0 10px;text-shadow:0 1px 8px rgba(0,0,0,.6),0 1px 2px rgba(0,0,0,.6);}
 /* Small secondary pill links under the hero subline. */

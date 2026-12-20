@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (48 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
+  "note": "Full Faris Team set on /listings/ (46 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
     {
       "address": "1780 Methodist Point Road",
@@ -76,18 +76,6 @@
       "mls": "S14164054",
       "url": "https://www.realtor.ca/real-estate/30495744/2087-rumney-road-tay-rural-tay",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639298351700830000/reb82/highres/4/s14164054_1.jpg"
-    },
-    {
-      "address": "308 Russell Street",
-      "town": "Midland",
-      "neighbourhood": "",
-      "price": 349900,
-      "beds": "3",
-      "baths": "1",
-      "type": "House",
-      "mls": "S14163240",
-      "url": "https://www.realtor.ca/real-estate/30494675/308-russell-street-midland",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639298262015170000/reb82/highres/0/s14163240_1.jpg"
     },
     {
       "address": "54 Maple Street",
@@ -249,13 +237,13 @@
       "address": "51 Beck Boulevard",
       "town": "Penetanguishene",
       "neighbourhood": "",
-      "price": 649900,
+      "price": 614900,
       "beds": "3 + 1",
       "baths": "2",
       "type": "House",
-      "mls": "S14095000",
-      "url": "https://www.realtor.ca/real-estate/30419655/51-beck-boulevard-penetanguishene",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639280209376330000/reb82/highres/0/s14095000_1.jpg"
+      "mls": "S14264484",
+      "url": "https://www.realtor.ca/real-estate/30602434/51-beck-boulevard-penetanguishene",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639331234034530000/reb82/highres/4/s14264484_1.jpg"
     },
     {
       "address": "421 Midland Avenue",
@@ -448,18 +436,6 @@
       "mls": "S13803174",
       "url": "https://www.realtor.ca/real-estate/30299724/1-bay-moorings-boulevard-penetanguishene",
       "imageUrl": "https://cdn.realtor.ca/listings/TS639253367396100000/reb82/highres/4/s13803174_1.jpg"
-    },
-    {
-      "address": "277 Gloucester Street",
-      "town": "Midland",
-      "neighbourhood": "",
-      "price": 419000,
-      "beds": "3",
-      "baths": "2",
-      "type": "House",
-      "mls": "S13799550",
-      "url": "https://www.realtor.ca/real-estate/30295682/277-gloucester-street-midland",
-      "imageUrl": "https://cdn.realtor.ca/listings/TS639252630756470000/reb82/highres/0/s13799550_1.jpg"
     },
     {
       "address": "1520 Rosemount Road",

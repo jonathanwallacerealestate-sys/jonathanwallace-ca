@@ -1,0 +1,5 @@
+# Host and scheme consolidation. Path rules stay in netlify.toml.
+# :splat keeps the requested path; the homepage is covered by the same splat.
+http://jonathanwallace.ca/*    https://jonathanwallace.ca/:splat    301!
+http://www.jonathanwallace.ca/*    https://jonathanwallace.ca/:splat    301!
+https://www.jonathanwallace.ca/*    https://jonathanwallace.ca/:splat    301!

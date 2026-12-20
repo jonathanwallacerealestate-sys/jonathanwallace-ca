@@ -3,6 +3,19 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-20: Technical and on-page SEO consolidation
+
+Why: the December 20, 2026 Search Console and codebase audit found duplicate town and `.html` URLs, a stale Bank of Canada title, long titles and meta descriptions, missing image alt text, and host/scheme variants still showing in Search Console.
+- Forced HTTPS apex in `_redirects`, `netlify.toml` and `_headers`, with HSTS `max-age=31536000; includeSubDomains`. Live `http://www` had been taking two hops.
+- Town pages keep the trailing-slash canonical already indexed by Google. An edge function 301s the non-slash form, because Netlify redirect rules cannot add or remove a trailing slash.
+- Non-canonical `.html` and pretty-URL aliases now 301 to each page's canonical. Internal links point at those canonicals.
+- `sitemap.xml` now lists `/listings` (the listings canonical) plus the eight indexable listing pages, with lastmod updated where pages changed.
+- Homepage `<h1>` now names Jonathan Wallace, REALTOR® for Midland and Penetanguishene, and still leads with "What's my home worth?"
+- December 9 Bank of Canada post title, H1 and cards now state the 2.75% hike instead of the pre-decision question.
+- Titles over 65 characters and meta descriptions over 165 characters were tightened. Proof numbers, the RateMyAgent #1 wording, asterisk and dated footnote are unchanged.
+- Homepage RealEstateAgent `areaServed` now includes Orillia, Springwater and Severn. The mixed-case RateMyAgent URL on the homepage now matches the lowercase URL used sitewide.
+- Empty image alts on public pages were filled, decorative hero posters kept `alt=""`, and oversized site images were compressed in place without renaming files.
+
 ## 2026-12-20: Faris Team listings relist 51 Beck Boulevard and drop two gone listings
 
 Why: daily Faris Team listings sync with REALTOR.ca. Confirmed 2026-12-20.

@@ -16,6 +16,28 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "geolocation=(), payment=(), usb=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+
+# Force one HTTPS apex host. Netlify already upgrades HTTP, but http://www
+# currently takes two hops (HTTP www -> HTTPS www -> HTTPS apex). These
+# rules collapse every host/scheme variant onto https://jonathanwallace.ca.
+[[redirects]]
+  from = "http://jonathanwallace.ca/*"
+  to = "https://jonathanwallace.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.jonathanwallace.ca/*"
+  to = "https://jonathanwallace.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.jonathanwallace.ca/*"
+  to = "https://jonathanwallace.ca/:splat"
+  status = 301
+  force = true
 
 # Self-hosted fonts. Filenames change when the files change.
 [[headers]]
@@ -2024,3 +2046,1158 @@
   to = "/eval/2-joshua-court"
   status = 301
   force = true
+
+# 2026-12-20: 301 every non-canonical .html / pretty alias to the page canonical.
+[[redirects]]
+  from = "/about/"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/bank-of-canada-rate-hike-what-it-means"
+  to = "/ask/bank-of-canada-rate-hike-what-it-means.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/bank-of-canada-rate-hike-what-it-means.html"
+  to = "/ask/bank-of-canada-rate-hike-what-it-means"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/buy-before-you-sell"
+  to = "/ask/buy-before-you-sell.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/buy-before-you-sell.html"
+  to = "/ask/buy-before-you-sell"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/crea-forecast-where-are-ontario-prices-headed"
+  to = "/ask/crea-forecast-where-are-ontario-prices-headed.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/crea-forecast-where-are-ontario-prices-headed.html"
+  to = "/ask/crea-forecast-where-are-ontario-prices-headed"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/did-the-rate-hike-make-buying-more-expensive"
+  to = "/ask/did-the-rate-hike-make-buying-more-expensive.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/did-the-rate-hike-make-buying-more-expensive.html"
+  to = "/ask/did-the-rate-hike-make-buying-more-expensive"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/helping-aging-parents-plan-a-move"
+  to = "/ask/helping-aging-parents-plan-a-move.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/helping-aging-parents-plan-a-move.html"
+  to = "/ask/helping-aging-parents-plan-a-move"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/index.html"
+  to = "/ask/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/is-now-a-good-time-to-sell-waterfront"
+  to = "/ask/is-now-a-good-time-to-sell-waterfront.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/is-now-a-good-time-to-sell-waterfront.html"
+  to = "/ask/is-now-a-good-time-to-sell-waterfront"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/is-the-foreign-buyer-ban-ending"
+  to = "/ask/is-the-foreign-buyer-ban-ending.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/is-the-foreign-buyer-ban-ending.html"
+  to = "/ask/is-the-foreign-buyer-ban-ending"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/price-for-todays-buyer"
+  to = "/ask/price-for-todays-buyer.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/price-for-todays-buyer.html"
+  to = "/ask/price-for-todays-buyer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/septic-pump-out-before-listing"
+  to = "/ask/septic-pump-out-before-listing.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/septic-pump-out-before-listing.html"
+  to = "/ask/septic-pump-out-before-listing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/should-i-sell-as-is-where-is"
+  to = "/ask/should-i-sell-as-is-where-is.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/should-i-sell-as-is-where-is.html"
+  to = "/ask/should-i-sell-as-is-where-is"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/should-i-take-my-house-off-the-market-for-winter"
+  to = "/ask/should-i-take-my-house-off-the-market-for-winter.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/should-i-take-my-house-off-the-market-for-winter.html"
+  to = "/ask/should-i-take-my-house-off-the-market-for-winter"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/should-i-wait-until-spring-to-sell"
+  to = "/ask/should-i-wait-until-spring-to-sell.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/should-i-wait-until-spring-to-sell.html"
+  to = "/ask/should-i-wait-until-spring-to-sell"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/sold-sign-is-up-what-happens-before-closing"
+  to = "/ask/sold-sign-is-up-what-happens-before-closing.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/sold-sign-is-up-what-happens-before-closing.html"
+  to = "/ask/sold-sign-is-up-what-happens-before-closing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/what-is-boating-like-in-midland-and-tiny"
+  to = "/ask/what-is-boating-like-in-midland-and-tiny.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/what-is-boating-like-in-midland-and-tiny.html"
+  to = "/ask/what-is-boating-like-in-midland-and-tiny"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/what-to-do-with-a-lowball-offer"
+  to = "/ask/what-to-do-with-a-lowball-offer.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/what-to-do-with-a-lowball-offer.html"
+  to = "/ask/what-to-do-with-a-lowball-offer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/why-isnt-my-house-selling"
+  to = "/ask/why-isnt-my-house-selling.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/why-isnt-my-house-selling.html"
+  to = "/ask/why-isnt-my-house-selling"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-decision-december-2026"
+  to = "/blog-bank-of-canada-rate-decision-december-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-decision-december-2026.html"
+  to = "/blog-bank-of-canada-rate-decision-december-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-decision-october-2026"
+  to = "/blog-bank-of-canada-rate-decision-october-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-hike-big-six-banks-november-2026"
+  to = "/blog-bank-of-canada-rate-hike-big-six-banks-november-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-hold-july-2026/"
+  to = "/blog-bank-of-canada-rate-hold-july-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-bank-of-canada-rate-hold-september-2026/"
+  to = "/blog-bank-of-canada-rate-hold-september-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-buying-new-build-home-simcoe-county"
+  to = "/blog-buying-new-build-home-simcoe-county.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-buying-new-build-home-simcoe-county.html"
+  to = "/blog-buying-new-build-home-simcoe-county"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-buying-vacant-land-simcoe-county/"
+  to = "/blog-buying-vacant-land-simcoe-county.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-buying-waterfront-georgian-bay/"
+  to = "/blog-buying-waterfront-georgian-bay.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-canada-economy-losing-steam-november-2026"
+  to = "/blog-canada-economy-losing-steam-november-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-car-affordability-georgian-bay"
+  to = "/blog-car-affordability-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-case-study-midland-point-waterfront-estate-trustee/"
+  to = "/blog-case-study-midland-point-waterfront-estate-trustee.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-case-study-penetanguishene-multigen-upgrade/"
+  to = "/blog-case-study-penetanguishene-multigen-upgrade.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-case-study-penetanguishene-sold-bought/"
+  to = "/blog-case-study-penetanguishene-sold-bought.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-case-study-wahnekewening-beach-three-season-cottage/"
+  to = "/blog-case-study-wahnekewening-beach-three-season-cottage.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-conditions-warranties-ontario-offer"
+  to = "/blog-conditions-warranties-ontario-offer.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-cost-to-build-penetanguishene/"
+  to = "/blog-cost-to-build-penetanguishene.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-dock-permit-georgian-bay-north-simcoe"
+  to = "/blog-dock-permit-georgian-bay-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-dock-permit-georgian-bay-north-simcoe.html"
+  to = "/blog-dock-permit-georgian-bay-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-downsizing-midland-north-simcoe"
+  to = "/blog-downsizing-midland-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-downsizing-midland-north-simcoe.html"
+  to = "/blog-downsizing-midland-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-eight-years-500-families-georgian-bay-real-estate/"
+  to = "/blog-eight-years-500-families-georgian-bay-real-estate.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-first-time-buyer-midland-buy-now-or-wait"
+  to = "/blog-first-time-buyer-midland-buy-now-or-wait.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-first-time-buyer-midland-buy-now-or-wait.html"
+  to = "/blog-first-time-buyer-midland-buy-now-or-wait"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-first-time-buyers-guide-penetanguishene/"
+  to = "/blog-first-time-buyers-guide-penetanguishene.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-fixed-or-variable-mortgage-fall-2026"
+  to = "/blog-fixed-or-variable-mortgage-fall-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-fixed-rates-confidence-georgian-bay-september-2026/"
+  to = "/blog-fixed-rates-confidence-georgian-bay-september-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027"
+  to = "/blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027.html"
+  to = "/blog-fixed-vs-variable-mortgage-midland-north-simcoe-2027"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-full-mortgage-approval-midland-2027"
+  to = "/blog-full-mortgage-approval-midland-2027.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-full-mortgage-approval-midland-2027.html"
+  to = "/blog-full-mortgage-approval-midland-2027"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-get-home-ready-for-winter-georgian-bay"
+  to = "/blog-get-home-ready-for-winter-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-give-back-north-simcoe-december-2026"
+  to = "/blog-give-back-north-simcoe-december-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-how-your-home-gets-sold/"
+  to = "/blog-how-your-home-gets-sold.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026"
+  to = "/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026.html"
+  to = "/blog-inside-the-numbers-bank-of-canada-decision-economists-december-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026"
+  to = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026.html"
+  to = "/blog-inside-the-numbers-bank-of-canada-rate-hike-december-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-is-georgian-bay-part-of-muskoka"
+  to = "/blog-is-georgian-bay-part-of-muskoka.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-is-tiny-township-a-good-place-to-live/"
+  to = "/blog-is-tiny-township-a-good-place-to-live.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-labatte-house-crossing-georgian-bay"
+  to = "/blog-labatte-house-crossing-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-lowball-offer-midland-north-simcoe"
+  to = "/blog-lowball-offer-midland-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-lowball-offer-midland-north-simcoe.html"
+  to = "/blog-lowball-offer-midland-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-2025-year-in-review/"
+  to = "/blog-market-update-2025-year-in-review.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-2026-year-in-review/"
+  to = "/blog-market-update-2026-year-in-review.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-aug-10-16-2026/"
+  to = "/blog-market-update-aug-10-16-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-aug-17-23-2026/"
+  to = "/blog-market-update-aug-17-23-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-aug-24-30-2026/"
+  to = "/blog-market-update-aug-24-30-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-aug-3-9-2026/"
+  to = "/blog-market-update-aug-3-9-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-aug-31-sep-6-2026/"
+  to = "/blog-market-update-aug-31-sep-6-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-august-2026/"
+  to = "/blog-market-update-august-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-dec-7-13-2026"
+  to = "/blog-market-update-dec-7-13-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-dec-7-13-2026/"
+  to = "/blog-market-update-dec-7-13-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-january-may-2026/"
+  to = "/blog-market-update-january-may-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jul-13-19-2026/"
+  to = "/blog-market-update-jul-13-19-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jul-20-26-2026/"
+  to = "/blog-market-update-jul-20-26-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jul-27-aug-2-2026/"
+  to = "/blog-market-update-jul-27-aug-2-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jul-6-12-2026/"
+  to = "/blog-market-update-jul-6-12-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-july-2026/"
+  to = "/blog-market-update-july-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jun-15-21-2026/"
+  to = "/blog-market-update-jun-15-21-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jun-22-28-2026/"
+  to = "/blog-market-update-jun-22-28-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jun-29-jul-5-2026/"
+  to = "/blog-market-update-jun-29-jul-5-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-jun-8-14-2026/"
+  to = "/blog-market-update-jun-8-14-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-june-2026/"
+  to = "/blog-market-update-june-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-16-22-2026"
+  to = "/blog-market-update-nov-16-22-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-16-22-2026/"
+  to = "/blog-market-update-nov-16-22-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-2-8-2026"
+  to = "/blog-market-update-nov-2-8-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-2-8-2026/"
+  to = "/blog-market-update-nov-2-8-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-23-29-2026"
+  to = "/blog-market-update-nov-23-29-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-23-29-2026/"
+  to = "/blog-market-update-nov-23-29-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-30-dec-6-2026"
+  to = "/blog-market-update-nov-30-dec-6-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-30-dec-6-2026/"
+  to = "/blog-market-update-nov-30-dec-6-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-9-15-2026"
+  to = "/blog-market-update-nov-9-15-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-nov-9-15-2026/"
+  to = "/blog-market-update-nov-9-15-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-november-2026"
+  to = "/blog-market-update-november-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-november-2026/"
+  to = "/blog-market-update-november-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-12-18-2026"
+  to = "/blog-market-update-oct-12-18-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-12-18-2026/"
+  to = "/blog-market-update-oct-12-18-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-19-25-2026/"
+  to = "/blog-market-update-oct-19-25-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-26-nov-1-2026/"
+  to = "/blog-market-update-oct-26-nov-1-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-5-11-2026"
+  to = "/blog-market-update-oct-5-11-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-oct-5-11-2026/"
+  to = "/blog-market-update-oct-5-11-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-october-2026/"
+  to = "/blog-market-update-october-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-14-20-2026/"
+  to = "/blog-market-update-sep-14-20-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-21-27-2026"
+  to = "/blog-market-update-sep-21-27-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-21-27-2026/"
+  to = "/blog-market-update-sep-21-27-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-28-oct-4-2026"
+  to = "/blog-market-update-sep-28-oct-4-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-28-oct-4-2026/"
+  to = "/blog-market-update-sep-28-oct-4-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-sep-7-13-2026/"
+  to = "/blog-market-update-sep-7-13-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-market-update-september-2026/"
+  to = "/blog-market-update-september-2026.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-midland-official-plan-investing-guide"
+  to = "/blog-midland-official-plan-investing-guide.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-midland-restaurant-picks"
+  to = "/blog-midland-restaurant-picks.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-midland-vs-penetanguishene/"
+  to = "/blog-midland-vs-penetanguishene.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-missed-mortgage-payments-ontario"
+  to = "/blog-missed-mortgage-payments-ontario.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-moving-to-georgian-bay/"
+  to = "/blog-moving-to-georgian-bay.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-offer-conditional-on-sale-of-buyers-property/"
+  to = "/blog-offer-conditional-on-sale-of-buyers-property.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-ontario-new-home-hst-rebate-2027"
+  to = "/blog-ontario-new-home-hst-rebate-2027.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-ontario-new-home-hst-rebate-2027.html"
+  to = "/blog-ontario-new-home-hst-rebate-2027"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-penetanguishene-1100-new-homes"
+  to = "/blog-penetanguishene-1100-new-homes.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-property-tax-increase-2027-north-simcoe"
+  to = "/blog-property-tax-increase-2027-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-property-tax-increase-2027-north-simcoe.html"
+  to = "/blog-property-tax-increase-2027-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-questions-to-ask-midland-real-estate-agent/"
+  to = "/blog-questions-to-ask-midland-real-estate-agent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-rental-vacancy-rate-midland-2026"
+  to = "/blog-rental-vacancy-rate-midland-2026.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-rental-vacancy-rate-midland-2026.html"
+  to = "/blog-rental-vacancy-rate-midland-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-research-georgian-bay-homes-before-you-visit/"
+  to = "/blog-research-georgian-bay-homes-before-you-visit.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-right-time-to-buy-or-sell-midland/"
+  to = "/blog-right-time-to-buy-or-sell-midland.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-selling-your-home-in-midland/"
+  to = "/blog-selling-your-home-in-midland.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-septic-clauses-real-estate-offers/"
+  to = "/blog-septic-clauses-real-estate-offers.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-top-rated-realtor-midland-ratemyagent/"
+  to = "/blog-top-rated-realtor-midland-ratemyagent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-west-end-vs-east-end-midland"
+  to = "/blog-west-end-vs-east-end-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-what-boat-for-georgian-bay"
+  to = "/blog-what-boat-for-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-what-makes-jonathan-wallace-different/"
+  to = "/blog-what-makes-jonathan-wallace-different.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-whats-it-take/"
+  to = "/blog-whats-it-take.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-when-home-stops-working-retirement-living"
+  to = "/blog-when-home-stops-working-retirement-living.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-who-owns-the-beach-tiny-township/"
+  to = "/blog-who-owns-the-beach-tiny-township.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-why-homes-still-unaffordable-midland-north-simcoe"
+  to = "/blog-why-homes-still-unaffordable-midland-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-why-homes-still-unaffordable-midland-north-simcoe.html"
+  to = "/blog-why-homes-still-unaffordable-midland-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-wills-executors-powers-of-attorney"
+  to = "/blog-wills-executors-powers-of-attorney.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/"
+  to = "/blog.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/farlain-lake-suspected-spill-october-2026/index.html"
+  to = "/blog/farlain-lake-suspected-spill-october-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/north-simcoe-election-results-2026/index.html"
+  to = "/blog/north-simcoe-election-results-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/north-simcoe-votes-2026/index.html"
+  to = "/blog/north-simcoe-votes-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/buy/"
+  to = "/buy.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/"
+  to = "/communities.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/midland/"
+  to = "/midland-real-estate/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/penetanguishene/"
+  to = "/penetanguishene-real-estate/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/tay-township/"
+  to = "/tay-township-real-estate/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/tiny-township/"
+  to = "/tiny-township-real-estate/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/communities/wasaga-beach/"
+  to = "/wasaga-beach-real-estate/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact/"
+  to = "/contact.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cost-to-sell-a-home-midland"
+  to = "/cost-to-sell-a-home-midland.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cost-to-sell-a-home-midland/"
+  to = "/cost-to-sell-a-home-midland.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq/"
+  to = "/faq.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/farlain-lake-high-water"
+  to = "/farlain-lake-high-water.html"
+  status = 200
+
+[[redirects]]
+  from = "/home-tours/"
+  to = "/home-tours.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/home-value/"
+  to = "/home-value.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-midland-penetanguishene"
+  to = "/market-history-midland-penetanguishene.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-midland-penetanguishene/"
+  to = "/market-history-midland-penetanguishene.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-severn"
+  to = "/market-history-severn.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-severn/"
+  to = "/market-history-severn.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-simcoe-county"
+  to = "/market-history-simcoe-county.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-simcoe-county/"
+  to = "/market-history-simcoe-county.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-tay-tiny"
+  to = "/market-history-tay-tiny.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-tay-tiny/"
+  to = "/market-history-tay-tiny.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-wasaga-beach"
+  to = "/market-history-wasaga-beach.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/market-history-wasaga-beach/"
+  to = "/market-history-wasaga-beach.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mg-homes"
+  to = "/mg-homes.html"
+  status = 200
+
+[[redirects]]
+  from = "/mg-homes.html"
+  to = "/mg-homes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/newsletter"
+  to = "/newsletter.html"
+  status = 200
+
+[[redirects]]
+  from = "/resources"
+  to = "/resources.html"
+  status = 200
+
+[[redirects]]
+  from = "/sell-midland/"
+  to = "/sell-your-home-in-midland"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sell-penetanguishene/"
+  to = "/sell-your-home-in-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sell-tay-township/"
+  to = "/sell-your-home-in-tay-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sell-tiny-township/"
+  to = "/sell-your-home-in-tiny-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sell-wasaga-beach/"
+  to = "/sell-your-home-in-wasaga-beach"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sell/"
+  to = "/sell.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/seller-valuation/index.html"
+  to = "/seller-valuation/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/vendors"
+  to = "/vendors.html"
+  status = 200
+
+[[redirects]]
+  from = "/weekly/"
+  to = "/weekly.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-in-midland"
+  to = "/which-real-estate-agent-should-you-interview-in-midland.html"
+  status = 200
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-in-penetanguishene"
+  to = "/which-real-estate-agent-should-you-interview-in-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-in-tay-township"
+  to = "/which-real-estate-agent-should-you-interview-in-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-in-tiny-township"
+  to = "/which-real-estate-agent-should-you-interview-in-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-in-wasaga-beach"
+  to = "/which-real-estate-agent-should-you-interview-in-wasaga-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay"
+  to = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay.html"
+  status = 200
+

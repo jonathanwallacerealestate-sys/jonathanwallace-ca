@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-21: Daily trending blog: underwater mortgages and negative equity in Ontario (Equifax Q3 2026)
+
+Why: Daily trending blog: underwater mortgages and negative equity in Ontario (Equifax Q3 2026).
+- New post /blog-underwater-mortgage-midland-north-simcoe-2027 with card image assets/img/blog-underwater-mortgage-midland-north-simcoe-2027-card.jpg.
+- Card image converted from the supplied Artlist plate to 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-20: Market-history citation blocks and five written Straight Answers
 
 Why: the December 20, 2026 AEO playbook asked for quotable, attributed local market references and high-intent town answers that AI engines can cite.

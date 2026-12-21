@@ -2882,6 +2882,17 @@
   force = true
 
 [[redirects]]
+  from = "/blog-underwater-mortgage-midland-north-simcoe-2027"
+  to = "/blog-underwater-mortgage-midland-north-simcoe-2027.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-underwater-mortgage-midland-north-simcoe-2027.html"
+  to = "/blog-underwater-mortgage-midland-north-simcoe-2027"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-west-end-vs-east-end-midland"
   to = "/blog-west-end-vs-east-end-midland.html"
   status = 200

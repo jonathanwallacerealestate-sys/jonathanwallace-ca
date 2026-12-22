@@ -2482,6 +2482,17 @@
   status = 200
 
 [[redirects]]
+  from = "/blog-low-ratio-mortgage-rules-2027-north-simcoe"
+  to = "/blog-low-ratio-mortgage-rules-2027-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-low-ratio-mortgage-rules-2027-north-simcoe.html"
+  to = "/blog-low-ratio-mortgage-rules-2027-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-lowball-offer-midland-north-simcoe"
   to = "/blog-lowball-offer-midland-north-simcoe.html"
   status = 200

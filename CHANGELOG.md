@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: 11 Mackenzie Court evaluation page: homes from Jonathan's REALM list
+
+Why: Jonathan emailed himself a REALM list of comparable homes and asked for the page to be published.
+- Sold is now 4 Charles St, 13 Charles St, 491 Shewfelt Cres (Midland), 44 Byrnes Cres and 133 Oxley Dr, all from that list. They are the closest matches on style, size, age and double garage.
+- Added 9 Mackenzie Crt next door ($675,000, May 30, 2025) as a sixth sold home after Jonathan raised it. It is older than the others.
+- For sale is now 495 Shewfelt Cres (Midland, from the list), 16 Brule St, 126 Robert St W, 61 Byrnes Cres and 86 Oxley Dr, with REALM details as of December 23, 2026.
+- Removed 53 Therrien Crt, 24 Marchand Dr, 27 Beausoleil Dr and 71 Edward St. Added photos for 4 Charles St and 13 Charles St from images already on the site.
+
 ## 2026-12-23: Private evaluation page for 11 Mackenzie Court, Penetanguishene
 
 Why: Jonathan Wallace asked for a landing page with five sold and five for-sale homes for his appointment.

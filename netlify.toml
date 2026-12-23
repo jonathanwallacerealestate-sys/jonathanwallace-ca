@@ -2378,6 +2378,17 @@
   force = true
 
 [[redirects]]
+  from = "/blog-fhsa-december-31-deadline-north-simcoe"
+  to = "/blog-fhsa-december-31-deadline-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-fhsa-december-31-deadline-north-simcoe.html"
+  to = "/blog-fhsa-december-31-deadline-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-first-time-buyer-midland-buy-now-or-wait"
   to = "/blog-first-time-buyer-midland-buy-now-or-wait.html"
   status = 200

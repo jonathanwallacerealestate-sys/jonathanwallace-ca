@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers
+
+Why: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers.
+- New post /blog-fhsa-december-31-deadline-north-simcoe with card image assets/img/blog-fhsa-december-31-deadline-north-simcoe-card.jpg.
+- Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-22: Daily trending blog: Canada low-ratio mortgage insurance rules ($1.5M cap and 30-year amortization, Feb 1 2027)
 
 Why: Daily trending blog: Canada low-ratio mortgage insurance rules ($1.5M cap and 30-year amortization, Feb 1 2027).

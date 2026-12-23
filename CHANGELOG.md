@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: 11 Mackenzie Court evaluation page: new price range
+
+Why: Jonathan raised the range after reviewing the May 2025 sale of 9 Mackenzie Crt next door.
+- Expected sale price is now $600,000 to $650,000 (was $550,000 to $625,000), in the hero and the page descriptions.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: homes from Jonathan's REALM list
 
 Why: Jonathan emailed himself a REALM list of comparable homes and asked for the page to be published.

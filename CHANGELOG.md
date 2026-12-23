@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
+
+Why: Jonathan asked for the buttons at the bottom to be like the rest.
+- Your Copies now has the same four buttons as 425 Farquhar Street: letter of opinion, sold comparables, both, and share with a friend.
+- Added sold-comparables.pdf (the six sold homes on the page) and letter-and-sold-comparables.pdf. The disclaimers moved under the buttons, in the standard wording.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: letter of opinion download
 
 Why: Jonathan asked for the letter of opinion on the page, at the lower end of the value.

@@ -3,6 +3,11 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: 11 Mackenzie Court evaluation page: photos for every home
+
+Why: Jonathan asked for all the photos to be on the page.
+- Added ten REALM listing photos each for 491 Shewfelt, 44 Byrnes, 133 Oxley, 9 Mackenzie, 495 Shewfelt, 16 Brule, 126 Robert, 61 Byrnes and 86 Oxley. All 11 homes now have photos.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: new price range
 
 Why: Jonathan raised the range after reviewing the May 2025 sale of 9 Mackenzie Crt next door.

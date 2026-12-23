@@ -2021,6 +2021,25 @@
   status = 301
   force = true
 
+# Private client page (11 Mackenzie Court, Penetanguishene).
+[[redirects]]
+  from = "/eval/11-mackenzie-court"
+  to = "/eval/11-mackenzie-court/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/11-mackenzie-court/"
+  to = "/eval/11-mackenzie-court"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/11-mackenzie-court/index.html"
+  to = "/eval/11-mackenzie-court"
+  status = 301
+  force = true
+
 # force is on because eval/425-farquhar-street/ is a real directory (the PDFs live there).
 [[redirects]]
   from = "/eval/425-farquhar-street"

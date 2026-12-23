@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: 11 Mackenzie Court evaluation page: letter of opinion download
+
+Why: Jonathan asked for the letter of opinion on the page, at the lower end of the value.
+- Added letter-of-opinion.pdf ($585,000 to $600,000, as of December 23, 2026) and a download button at the bottom of the page.
+- The range at the top of the page stays at $600,000 to $650,000, at Jonathan's direction.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: photos for every home
 
 Why: Jonathan asked for all the photos to be on the page.

@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-23: Private evaluation page for 11 Mackenzie Court, Penetanguishene
+
+Why: Jonathan Wallace asked for a landing page with five sold and five for-sale homes for his appointment.
+- New page at /eval/11-mackenzie-court, same card layout as 425 Farquhar Street. Shows his expected sale price, $550,000 to $625,000, as of December 23, 2026. No client name, letter of opinion or PDFs.
+- Sold: 4 Charles St, 13 Charles St, 53 Therrien Crt, 24 Marchand Dr, 27 Beausoleil Dr, from the December 22 REALM pull. For sale: 126 Robert St W, 71 Edward St, 16 Brule St, 61 Byrnes Cres, 86 Oxley Dr.
+- The unvisited disclosure sits at the bottom; remove it once Jonathan has walked the home.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
 ## 2026-12-23: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers
 
 Why: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers.

@@ -144,13 +144,13 @@ export function lockedPage(slug, wrongCode) {
 ${wrongCode ? '<p class="error" id="error" role="alert" style="margin:10px 0 0">That code doesn\'t match this page. Check it and try again.</p>' : ""}
 <button type="submit">Open the page</button>
 </form>
-<p style="margin-top:28px">No code? Call or text Jonathan at <a href="tel:+17054332525">705-433-2525</a>.</p>
+<p style="margin-top:28px">No code? Call or text Jonathan at <a href="tel:+17054332525" style="white-space:nowrap">705-433-2525</a>.</p>
 </main>`, wrongCode ? 403 : 401);
 }
 
 export function closedPage() {
   return page("Private page | Jonathan Wallace", `<main><h1>This page is private</h1>
-<p>It can't be opened right now. Call or text Jonathan at <a href="tel:+17054332525">705-433-2525</a>.</p></main>`, 503);
+<p>It can't be opened right now. Call or text Jonathan at <a href="tel:+17054332525" style="white-space:nowrap">705-433-2525</a>.</p></main>`, 503);
 }
 
 export async function ownerPage(secret, slugs) {

@@ -27,6 +27,49 @@ data = json.load(open(os.path.join(ROOT, "content/ask-videos.json"), encoding="u
 LIVE = data["live"]
 VIDEOS = data["videos"]
 CATS = ["Selling", "Buying", "Market", "Living here"]
+# Written Straight Answers pages. HTML is maintained by hand; this list keeps
+# the hub, sitemap and llms.txt from dropping them if the video library is rebuilt.
+WRITTEN = [
+    {
+        "slug": "selling-waterfront-cottage-tiny-township",
+        "question": "How do I sell a waterfront cottage in Tiny Township?",
+        "card": "Selling a Tiny Township waterfront cottage",
+        "category": "Selling",
+        "short": "Price the pocket, not the township. As of August 2026, Tiny waterfront ran from about $750,000 on Farlain Lake to more than $10,000,000 at Thunder Beach. Buyers ask who owns the beach, whether the septic and well are documented, and whether the road is kept open in winter.",
+    },
+    {
+        "slug": "how-long-homes-take-to-sell-penetanguishene",
+        "question": "How long do homes take to sell in Penetanguishene?",
+        "card": "How long homes take to sell in Penetang",
+        "category": "Market",
+        "short": "The board reports Midland and Penetanguishene as one market. Homes that sold there averaged 44 days in 2025, 49 days from January to October 2026, and 51 days in November 2026.",
+    },
+    {
+        "slug": "midland-vs-penetanguishene-real-estate",
+        "question": "Should I buy in Midland or Penetanguishene?",
+        "card": "Midland or Penetanguishene?",
+        "category": "Living here",
+        "short": "Midland and Penetanguishene share one board market. In 2025 the combined average sale price was $579,953. Midland is the amenity town. Penetanguishene has more homes on the water.",
+    },
+    {
+        "slug": "downsizing-north-simcoe-tay-township",
+        "question": "Where can I downsize in North Simcoe and Tay Township?",
+        "card": "Downsizing in Tay and North Simcoe",
+        "category": "Selling",
+        "short": "Tay Township is often where downsizers look when Midland or Tiny is stretched. In November 2026, Tiny and Tay homes sold at an average of $558,407, in 87 days, at 93.9 percent of asking.",
+    },
+    {
+        "slug": "buying-selling-springwater-orillia",
+        "question": "Can I buy or sell a home in Springwater or Orillia with Jonathan Wallace?",
+        "card": "Buying or selling in Springwater or Orillia",
+        "category": "Buying",
+        "short": "Jonathan Wallace covers Springwater and Orillia as well as the Georgian Bay towns. In November 2026 Orillia sold 43 homes at an average of $597,401, in 53 days, and was balanced at 4.6 months of inventory.",
+    },
+]
+# Answer-First written pages (scripts/build_ask_answers.py builds the HTML from the same JSON).
+_aa = json.load(open(os.path.join(ROOT, "content/ask-answers.json"), encoding="utf-8"))
+for _p in _aa["pages"]:
+    WRITTEN.append({"slug": _p["slug"], "question": _p["question"], "card": _p["card"], "category": _p["category"], "short": _p["quick"], "date": _aa["date"]})
 # Bump when posters are re-cut, so the 7-day image cache serves the new ones.
 POSTER_V = "2"
 # Per-video overrides when one poster or video file is swapped in place.
@@ -275,7 +318,7 @@ def build_hub():
                     "@type": "ItemList",
                     "itemListElement": [
                         {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/ask/{v['slug']}", "name": v["question"]}
-                        for i, v in enumerate(VIDEOS)
+                        for i, v in enumerate(VIDEOS + WRITTEN)
                     ],
                 },
             },
@@ -292,6 +335,14 @@ def build_hub():
         f'<button class="ask-chip" data-filter="{c}">{c}</button>' for c in CATS if any(v["category"] == c for v in VIDEOS)
     )
     cards = "\n".join(card(v, "h2") for v in VIDEOS)
+    written_cards = "\n".join(
+        f'''<a class="ask-card ask-card--text" href="/ask/{w["slug"]}" data-cat="{w["category"]}" data-ga4="ask_card_{w["slug"]}">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">{w["category"]}</span>
+  <h2 class="ask-card__q">{esc(w["card"])}</h2>
+</a>'''
+        for w in WRITTEN
+    )
     page = head(
         "Straight Answers: Georgian Bay Real Estate Questions | Jonathan Wallace",
         "Short, unscripted videos where Jonathan Wallace answers the questions buyers and sellers in Midland, Penetanguishene, Tiny, Tay and Wasaga Beach are asking right now.",
@@ -305,7 +356,7 @@ def build_hub():
   <div class="wrap">
     <p class="eyebrow">Straight Answers</p>
     <h1>The questions people are asking me right now.</h1>
-    <p>Short videos, no script, my honest read. Each one answers a real question from a buyer or seller on Georgian Bay. If yours is not here, <a href="/contact.html">ask me directly</a>.</p>
+    <p>Short videos, no script, my honest read, plus written answers to the town questions buyers and sellers ask. If yours is not here, <a href="/contact.html">ask me directly</a>.</p>
   </div>
 </section>
 
@@ -315,13 +366,19 @@ def build_hub():
     <div class="ask-grid" id="askGrid">
 {cards}
     </div>
+    <div class="ask-written">
+      <h2>Written answers</h2>
+      <div class="ask-grid" id="askWritten">
+{written_cards}
+      </div>
+    </div>
   </div>
 </main>
 
 {FOOTER}
 <script src="/assets/js/main.js"></script>
 <script>
-(function(){{var chips=document.querySelectorAll('.ask-chip'),cards=document.querySelectorAll('#askGrid .ask-card');
+(function(){{var chips=document.querySelectorAll('.ask-chip'),cards=document.querySelectorAll('#askGrid .ask-card, #askWritten .ask-card');
 chips.forEach(function(c){{c.addEventListener('click',function(){{var f=c.getAttribute('data-filter');
 chips.forEach(function(x){{x.classList.toggle('is-on',x===c);}});
 cards.forEach(function(k){{k.hidden=!(f==='all'||k.getAttribute('data-cat')===f);}});}});}});}})();
@@ -367,6 +424,7 @@ def build_index_files():
         today = max(v["date"] for v in VIDEOS)
         urls = [f"  <url><loc>{SITE}/ask/</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>"]
         urls += [f"  <url><loc>{SITE}/ask/{v['slug']}</loc><lastmod>{v['date']}</lastmod><priority>0.7</priority></url>" for v in VIDEOS]
+        urls += [f"  <url><loc>{SITE}/ask/{w['slug']}</loc><lastmod>{w.get('date', '2026-12-20')}</lastmod><priority>0.7</priority></url>" for w in WRITTEN]
         sm = sm.replace("</urlset>", "  <!-- ASK:START -->\n" + "\n".join(urls) + "\n  <!-- ASK:END -->\n</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write(sm)
@@ -375,6 +433,7 @@ def build_index_files():
     if LIVE:
         lines = [f"- [Straight Answers video library]({SITE}/ask/): short unscripted videos where Jonathan Wallace answers the questions Georgian Bay buyers and sellers are asking, each with a written answer and full transcript."]
         lines += [f"- [{v['question']}]({SITE}/ask/{v['slug']}): {v['short']}" for v in VIDEOS]
+        lines += [f"- [{w['question']}]({SITE}/ask/{w['slug']}): {w['short']}" for w in WRITTEN]
         block = "## Straight Answers (video)\n" + "\n".join(lines) + "\n"
         ll = ll.replace("\n## Weekly and monthly market updates", "\n" + block + "\n## Weekly and monthly market updates", 1)
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as fh:

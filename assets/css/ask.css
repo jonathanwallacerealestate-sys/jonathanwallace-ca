@@ -70,3 +70,28 @@
 .ask-checklist li{font-size:1.05rem;line-height:1.7;margin:0 0 12px;}
 .ask-checklist li::marker{color:var(--copper-dark);font-weight:700;}
 .ask-checklist__note{font-size:.95rem;color:var(--charcoal);opacity:.8;font-style:italic;}
+
+/* Written Straight Answers pages (no video) */
+.ask-q--text .ask-q__body{max-width:760px;}
+.ask-q--text .ask-transcript{margin-top:clamp(24px,4vw,40px);}
+.ask-transcript h3{font-size:1.15rem;margin:1.4em 0 .4em;}
+.ask-cite{font-size:.9rem;color:var(--muted);margin-top:1.4em;}
+.ask-card--text .ask-card__frame{aspect-ratio:auto;min-height:148px;background:#F7F3EC;border:1px solid #EAE4D8;padding:18px 16px;display:flex;align-items:flex-end;}
+.ask-card--text .ask-card__label{font:700 .75rem/1.35 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--copper-dark);}
+.ask-written{margin-top:40px;}
+.ask-written h2{margin:0 0 18px;}
+
+/* Answer-First written pages: Quick Answer card, dated local stats strip, proof band */
+.ask-quick{background:#F7F3EC;border:1px solid #EAE4D8;border-left:4px solid #C9A96A;border-radius:var(--radius);padding:20px 22px;margin:0 0 24px;}
+.ask-quick__label{font:700 .75rem/1 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--copper-dark);margin:0 0 10px;}
+.ask-quick p:last-child{font-size:1.2rem;line-height:1.55;margin:0;color:var(--charcoal);}
+.ask-stats{background:#1B1B1B;color:#F7F3EC;border-radius:var(--radius);padding:20px 22px;margin:0 0 24px;}
+.ask-stats__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;text-align:center;}
+.ask-stat__num{font-family:var(--serif);font-size:clamp(1.15rem,2.4vw,1.6rem);font-weight:600;line-height:1.1;color:#F7F3EC;}
+.ask-stat__label{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(247,243,236,.72);margin-top:8px;line-height:1.35;}
+.ask-stats__note{font-size:.82rem;line-height:1.5;color:rgba(247,243,236,.8);margin:16px 0 0;}
+.ask-stats__note a{color:#F7F3EC;text-decoration-color:#C9A96A;}
+.ask-cta__more{font-size:.95rem;margin:14px 0 0;}
+.ask-q--answer .ask-q__body{max-width:760px;}
+.ask-proof{max-width:760px;margin-top:clamp(28px,4vw,44px);}
+@media (max-width:640px){.ask-stats__grid{grid-template-columns:repeat(2,minmax(0,1fr));}}

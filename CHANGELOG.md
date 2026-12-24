@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: AEO phase 2: micro-neighbourhood and condo guide pages (draft PR, not published)
+
+Why: bridge job bridge-2026-12-23-0035. Jonathan wants pages one level below the town hubs so AI answers and Google can cite the site for specific pockets.
+- Eight new pages, built by scripts/build_neighbourhoods.py into communities/: Balm Beach, Lafontaine and Wahnekewening Beach (under /tiny-township-real-estate/), Victoria Harbour and Port McNicoll (under /tay-township-real-estate/), Midland Point and Bayport (under /midland-real-estate/), and /condo-communities-midland-penetanguishene.
+- Each has an answer-first summary, at-a-glance table, FAQ with FAQPage, Place and BreadcrumbList schema, the proof band, dated market block (November 2026), and CTAs to the Calendly evaluation, /home-value.html and /seller-valuation/.
+- Every fact comes from pages already on the site. Wahnekewening Beach is placed in Tiny Township because the site's case study and Tiny hub do; the job brief said Tay (flagged for Jonathan).
+- Added netlify.toml pretty-URL rewrites, sitemap.xml and llms.txt entries. Town hubs and /communities.html link to the new pages, and each page links back.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
 
 Why: Jonathan asked for the buttons at the bottom to be like the rest.

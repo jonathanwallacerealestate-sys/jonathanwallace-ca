@@ -66,6 +66,10 @@ WRITTEN = [
         "short": "Jonathan Wallace covers Springwater and Orillia as well as the Georgian Bay towns. In November 2026 Orillia sold 43 homes at an average of $597,401, in 53 days, and was balanced at 4.6 months of inventory.",
     },
 ]
+# Answer-First written pages (scripts/build_ask_answers.py builds the HTML from the same JSON).
+_aa = json.load(open(os.path.join(ROOT, "content/ask-answers.json"), encoding="utf-8"))
+for _p in _aa["pages"]:
+    WRITTEN.append({"slug": _p["slug"], "question": _p["question"], "card": _p["card"], "category": _p["category"], "short": _p["quick"], "date": _aa["date"]})
 # Bump when posters are re-cut, so the 7-day image cache serves the new ones.
 POSTER_V = "2"
 # Per-video overrides when one poster or video file is swapped in place.
@@ -420,7 +424,7 @@ def build_index_files():
         today = max(v["date"] for v in VIDEOS)
         urls = [f"  <url><loc>{SITE}/ask/</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>"]
         urls += [f"  <url><loc>{SITE}/ask/{v['slug']}</loc><lastmod>{v['date']}</lastmod><priority>0.7</priority></url>" for v in VIDEOS]
-        urls += [f"  <url><loc>{SITE}/ask/{w['slug']}</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>" for w in WRITTEN]
+        urls += [f"  <url><loc>{SITE}/ask/{w['slug']}</loc><lastmod>{w.get('date', '2026-12-20')}</lastmod><priority>0.7</priority></url>" for w in WRITTEN]
         sm = sm.replace("</urlset>", "  <!-- ASK:START -->\n" + "\n".join(urls) + "\n  <!-- ASK:END -->\n</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write(sm)

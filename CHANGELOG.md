@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Answer-First template for /ask/ and the first 10 long-tail written answers (draft, not published)
+
+Why: Phase 1 of 3 of the long-tail AI-search plan. Jonathan approved a review PR only (bridge job bridge-2026-12-23-0034).
+- New reusable template, built by scripts/build_ask_answers.py from content/ask-answers.json: Quick Answer card above the fold (40 to 60 words, names Jonathan Wallace, Faris Team Real Estate Brokerage and the town), dated local stats strip with source, question-matched call to action (sellers: home evaluation; buyers: private home search), hub and related links, full answer, Common questions that match the FAQPage schema, dated source line, and the four-card proof band with the static RateMyAgent footnote.
+- Ten new pages under /ask/: estate home in Penetanguishene, septic and well in Tiny, three-season cottages, Midland condo fees and status certificates, Tay Township shoreline rules, downsizing in Midland and Penetanguishene, vacant land in North Simcoe, winter and spring prep, power of sale buying, and moving from the GTA.
+- Based on PR #414's branch (its written ask-q--text layout and build_ask.py WRITTEN list). Registered in /ask/ index, sitemap.xml, llms.txt and netlify.toml. New styles added to the end of assets/css/ask.css.
+- Facts come only from pages already on this site and the board market-history figures. Open items for Jonathan are listed in the PR description.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
 
 Why: Jonathan asked for the buttons at the bottom to be like the rest.

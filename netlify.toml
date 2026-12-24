@@ -3320,3 +3320,112 @@
   to = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay.html"
   status = 200
 
+[[redirects]]
+  from = "/ask/selling-estate-home-penetanguishene"
+  to = "/ask/selling-estate-home-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/selling-estate-home-penetanguishene.html"
+  to = "/ask/selling-estate-home-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/septic-well-inspection-tiny-township"
+  to = "/ask/septic-well-inspection-tiny-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/septic-well-inspection-tiny-township.html"
+  to = "/ask/septic-well-inspection-tiny-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/three-season-cottage-georgian-bay"
+  to = "/ask/three-season-cottage-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/three-season-cottage-georgian-bay.html"
+  to = "/ask/three-season-cottage-georgian-bay"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/midland-condo-fees-status-certificate"
+  to = "/ask/midland-condo-fees-status-certificate.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/midland-condo-fees-status-certificate.html"
+  to = "/ask/midland-condo-fees-status-certificate"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/shoreline-waterfront-buying-rules-tay-township"
+  to = "/ask/shoreline-waterfront-buying-rules-tay-township.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/shoreline-waterfront-buying-rules-tay-township.html"
+  to = "/ask/shoreline-waterfront-buying-rules-tay-township"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/downsizing-midland-penetanguishene"
+  to = "/ask/downsizing-midland-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/downsizing-midland-penetanguishene.html"
+  to = "/ask/downsizing-midland-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/buying-vacant-land-north-simcoe"
+  to = "/ask/buying-vacant-land-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/buying-vacant-land-north-simcoe.html"
+  to = "/ask/buying-vacant-land-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/pre-listing-prep-winter-spring-sellers"
+  to = "/ask/pre-listing-prep-winter-spring-sellers.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/pre-listing-prep-winter-spring-sellers.html"
+  to = "/ask/pre-listing-prep-winter-spring-sellers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/power-of-sale-buyer-simcoe-county"
+  to = "/ask/power-of-sale-buyer-simcoe-county.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/power-of-sale-buyer-simcoe-county.html"
+  to = "/ask/power-of-sale-buyer-simcoe-county"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/moving-from-gta-to-georgian-bay"
+  to = "/ask/moving-from-gta-to-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/ask/moving-from-gta-to-georgian-bay.html"
+  to = "/ask/moving-from-gta-to-georgian-bay"
+  status = 301
+  force = true

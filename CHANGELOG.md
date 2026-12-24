@@ -3,15 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
-## 2026-12-24: Client valuation pages open with a private link or a code
+## 2026-12-24: Midland and Penetanguishene living guides
 
-Why: Jonathan asked for the client valuation files to be protected so strangers can't download them. Until now anyone who guessed the street address in the link could open the page and PDFs. Jonathan chose private links for new emails and a code for links already sent.
-- Everything under /eval/ (pages, photos and PDFs) is locked by netlify/edge-functions/eval-gate.js. A private link ends in ?k= and opens directly. The plain address asks for a 6-character code, checked by eval-code.js.
-- One visit with the link or code keeps that page open on that device for 180 days. It opens only that client's page.
-- Links and codes come from the EVAL_SECRET variable in Netlify. Never put EVAL_SECRET, a private link or a code in this repo, a pull request or an issue. Changing EVAL_SECRET replaces every link and code.
-- Jonathan's private list at /eval shows every page with its link and code. New pages appear there after they deploy.
-- When you send a client a page, use the private link from that list, never the plain address. New /eval pages need no extra setup.
-- "Share with a friend" on the page now sends the private link.
+Why: next two evergreen guides from the AEO audit, in Jonathan's own words. Jonathan approved publishing both on December 24, 2026.
+- New pages /blog-is-midland-a-good-place-to-live.html and /blog-is-penetanguishene-a-good-place-to-live.html, same format as the Tiny guide, each with matching FAQPage schema. They use the existing community photos.
+- Added to the blog index, sitemap, llms.txt, redirects, both community pages and the comparison post.
+- Midland vs Penetanguishene: corrected the line that said Penetanguishene has no library or community centre. It has both.
+- Language is described as a fact about each town, never as a reason to live there or not.
 
 ## 2026-12-24: New thumbnail for the Tiny Township living guide
 - Jonathan asked for an estate-style home with a triple car garage, not on the water, made in Artlist, and approved publishing it without a further look.
@@ -49,6 +47,16 @@ Why: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outl
 - New post /blog-2027-rate-hike-outlook-north-simcoe with card image assets/img/blog-2027-rate-hike-outlook-north-simcoe-card.jpg.
 - Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
 - Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-24: Client valuation pages open with a private link or a code
+
+Why: Jonathan asked for the client valuation files to be protected so strangers can't download them. Until now anyone who guessed the street address in the link could open the page and PDFs. Jonathan chose private links for new emails and a code for links already sent.
+- Everything under /eval/ (pages, photos and PDFs) is locked by netlify/edge-functions/eval-gate.js. A private link ends in ?k= and opens directly. The plain address asks for a 6-character code, checked by eval-code.js.
+- One visit with the link or code keeps that page open on that device for 180 days. It opens only that client's page.
+- Links and codes come from the EVAL_SECRET variable in Netlify. Never put EVAL_SECRET, a private link or a code in this repo, a pull request or an issue. Changing EVAL_SECRET replaces every link and code.
+- Jonathan's private list at /eval shows every page with its link and code. New pages appear there after they deploy.
+- When you send a client a page, use the private link from that list, never the plain address. New /eval pages need no extra setup.
+- "Share with a friend" on the page now sends the private link.
 
 ## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
 

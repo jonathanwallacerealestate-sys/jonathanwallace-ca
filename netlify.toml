@@ -940,6 +940,18 @@
   force = true
 
 [[redirects]]
+  from = "/blog-is-midland-a-good-place-to-live"
+  to = "/blog-is-midland-a-good-place-to-live.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-is-penetanguishene-a-good-place-to-live"
+  to = "/blog-is-penetanguishene-a-good-place-to-live.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-is-tiny-township-a-good-place-to-live"
   to = "/blog-is-tiny-township-a-good-place-to-live.html"
   status = 301
@@ -2510,6 +2522,18 @@
   from = "/blog-is-georgian-bay-part-of-muskoka"
   to = "/blog-is-georgian-bay-part-of-muskoka.html"
   status = 200
+
+[[redirects]]
+  from = "/blog-is-midland-a-good-place-to-live/"
+  to = "/blog-is-midland-a-good-place-to-live.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-is-penetanguishene-a-good-place-to-live/"
+  to = "/blog-is-penetanguishene-a-good-place-to-live.html"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/blog-is-tiny-township-a-good-place-to-live/"

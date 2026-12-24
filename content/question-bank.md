@@ -14,7 +14,7 @@ Towns use exact names everywhere: Midland, Penetanguishene, Tiny Township, Tay T
 ## Living here / lifestyle
 
 1. What's it like to live in Midland, Ontario? → `/midland-real-estate/` § What's it like to live in Midland
-2. Is Midland a good place to live? → `/midland-real-estate/` FAQ + § What's it like to live
+2. Is Midland a good place to live? → `/blog-is-midland-a-good-place-to-live.html` + `/midland-real-estate/` FAQ + § What's it like to live
 3. What's it like to live in Penetanguishene? → `/penetanguishene-real-estate/` § What's it like to live
 4. Is Penetanguishene a French town? → `/penetanguishene-real-estate/` FAQ
 5. Where is Tiny Township? → `/tiny-township-real-estate/` FAQ + § What's it like to live

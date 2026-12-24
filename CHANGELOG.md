@@ -3,11 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
-## 2026-12-24: AEO audit fixes: ranking footnote, legal fee figure, related guides
+## 2026-12-24: AEO audit fixes: ranking claim, legal fee figure, related guides
 
 Why: Jonathan asked for the AEO audit findings that could be fixed to be fixed now.
-- 14 blog posts showed "#1 Rated in Midland and Penetanguishene" without the asterisk and dated footnote Jonathan approved on December 17. Both added. The claim wording itself is unchanged.
-- Standing proof line below updated to the current figures and now requires the footnote, so new posts carry it.
+- RateMyAgent ranking claim now names Penetanguishene only, on every page, in structured data, llms.txt and the content/ source files. Jonathan chose this on December 24, 2026, replacing the December 17 decision to keep "#1 in Midland". RateMyAgent's December 19 page lists him third in Midland and first in Penetanguishene.
+- New footnote everywhere the claim appears: "*Based on RateMyAgent's Penetanguishene agent ranking, as of December 19, 2026. Rankings update regularly." 14 blog posts that had no asterisk or footnote now have both.
+- Do not write "#1 in Midland" on new pages. Standing proof line below updated to match.
 - Selling guide for Midland: the legal fee range now matches the cost to sell page (often about $1,000 to $2,000).
 - New build post: phone written as 705-433-2525, like the rest of the site.
 - Keep reading links added to five evergreen guides, pointing to related guides and answers that had few links.
@@ -1245,7 +1246,7 @@ Why: Visited evaluation for Michael Cory Denholm and Vanessa West. Jonathan view
 - Blog card thumbnails are never a header at the top of an article (DEC-20261012-01). The article opens on kicker, title, byline and intro; the card can sit lower in the body.
 - Byline is "Jonathan Wallace, REALTOR®" (DEC-20261022-02). No em dashes in headers or written copy (DEC-20261021-13). Footer column titles are p.footer__h, not h4, so page headings stay in order.
 - Title is always "REALTOR®". Always write "Jonathan Wallace" in full. No em dashes. No cliches (nestled, turnkey, cozy, stunning, dream home, and similar).
-- Proof line: $350M+ career sales, 500+ families served, 4.97 stars on RateMyAgent across 15 verified reviews, number one rated agent in Midland and Penetanguishene on RateMyAgent*, 2025 Midland Readers' Choice Award Best Realtor. The #1 claim always carries the asterisk and the dated footnote from the 2026-12-17 entry, new posts included.
+- Proof line: $350M+ career sales, 500+ families served, 4.97 stars on RateMyAgent across 15 verified reviews, number one rated agent in Penetanguishene on RateMyAgent*, 2025 Midland Readers' Choice Award Best Realtor. The #1 claim always carries the asterisk and the dated footnote from the 2026-12-24 AEO entry, new posts included.
 - Resources was removed from the top menu on purpose (Oct 30, Jonathan Wallace's request). It lives in the footer only. Do not restore it to the top menu.
 - Listing pages must match REALTOR.ca. Listings that come off REALTOR.ca get disabled with a redirect to the homepage.
 - Listing descriptions stay word for word as they appear on REALTOR.ca, including words the voice rules otherwise ban (stunning, cozy and similar). Do not rewrite them (Jonathan Wallace, Nov 3, DEC-20261103-listing-copy-matches-realtor-ca).

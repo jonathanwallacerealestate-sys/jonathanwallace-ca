@@ -2021,6 +2021,25 @@
   status = 301
   force = true
 
+# Private client page (11 Mackenzie Court, Penetanguishene).
+[[redirects]]
+  from = "/eval/11-mackenzie-court"
+  to = "/eval/11-mackenzie-court/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/eval/11-mackenzie-court/"
+  to = "/eval/11-mackenzie-court"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eval/11-mackenzie-court/index.html"
+  to = "/eval/11-mackenzie-court"
+  status = 301
+  force = true
+
 # force is on because eval/425-farquhar-street/ is a real directory (the PDFs live there).
 [[redirects]]
   from = "/eval/425-farquhar-street"
@@ -2433,6 +2452,17 @@
   force = true
 
 [[redirects]]
+  from = "/blog-fhsa-december-31-deadline-north-simcoe"
+  to = "/blog-fhsa-december-31-deadline-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-fhsa-december-31-deadline-north-simcoe.html"
+  to = "/blog-fhsa-december-31-deadline-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-first-time-buyer-midland-buy-now-or-wait"
   to = "/blog-first-time-buyer-midland-buy-now-or-wait.html"
   status = 200
@@ -2535,6 +2565,17 @@
   from = "/blog-labatte-house-crossing-georgian-bay"
   to = "/blog-labatte-house-crossing-georgian-bay.html"
   status = 200
+
+[[redirects]]
+  from = "/blog-low-ratio-mortgage-rules-2027-north-simcoe"
+  to = "/blog-low-ratio-mortgage-rules-2027-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-low-ratio-mortgage-rules-2027-north-simcoe.html"
+  to = "/blog-low-ratio-mortgage-rules-2027-north-simcoe"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/blog-lowball-offer-midland-north-simcoe"

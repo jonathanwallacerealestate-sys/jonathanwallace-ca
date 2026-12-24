@@ -1,0 +1,25 @@
+// Written by scripts/build_eval_pages.py on every deploy.
+export const EVAL_PAGES = [
+  "11-mackenzie-court",
+  "15-meadows-avenue",
+  "17-henry-ball-court",
+  "188-old-mill-road",
+  "19-rugman-crescent",
+  "2-joshua-court",
+  "2-oneida-crescent",
+  "25-maria-street",
+  "254-macartney-st",
+  "38-rue-eric",
+  "41-brule-street",
+  "425-farquhar-street",
+  "47-beck-boulevard",
+  "479-margaret-street",
+  "493-margaret-street",
+  "5-meadowbrook-blvd",
+  "610-concession-14-west",
+  "684-concession-road-18-west",
+  "688-victoria-street",
+  "73-maple-street",
+  "899-tiny-beaches-road-south",
+  "lot-18-lakeland-drive"
+];

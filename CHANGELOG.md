@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Website forms: leads reach Make and Follow Up Boss again
+
+Why: Jonathan asked for an end to end test of the Meta ad lead flow. The form saved to Netlify, but browsers blocked the copy sent to Make, so no contact, text or email followed.
+- main.js and find-your-home.html now send leads with a keepalive fetch without credentials instead of navigator.sendBeacon. Make replies with a wildcard CORS header, which browsers reject for beacons carrying JSON.
+- Covers every form that uses the shared webhook, the vendor intro alert and known-lead PDF downloads. Do not switch these back to sendBeacon.
+
 ## 2026-12-24: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook
 
 Why: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook.

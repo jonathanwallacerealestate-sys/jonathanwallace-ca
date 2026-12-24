@@ -328,9 +328,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           casl_consent:(form.elements['casl_consent']&&form.elements['casl_consent'].checked)?'yes':'',
           source_page:'find-your-home'}};
       var url='https://hook.us2.make.com/tcs6ih6kkol4mpni1umeh2v59i2krlg9';
-      var blob=new Blob([JSON.stringify(payload)],{type:'application/json'});
-      if(navigator.sendBeacon){navigator.sendBeacon(url,blob);}
-      else{fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true});}
+      /* No sendBeacon: it sends credentials, which Make's wildcard CORS reply does not allow. */
+      fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',keepalive:true}).catch(function(){});
     }catch(e){}
   });
 })();

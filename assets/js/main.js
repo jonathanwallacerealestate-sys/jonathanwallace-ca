@@ -130,15 +130,23 @@ jwOnIdle(function () {
     if (/(buyer|buying|\bbuy\b)/i.test(hay)) return 'Intent: Buyer';
     return '';
   }
-  function send(obj) {
-    var payload = JSON.stringify(obj);
+  /* 2026-12-24 fix: do not use navigator.sendBeacon for these webhooks. A beacon always
+     sends credentials, and Make answers with Access-Control-Allow-Origin: *, so browsers
+     block the JSON preflight and the lead never leaves the page. A keepalive fetch without
+     credentials is allowed, and still finishes if the page navigates away. */
+  function postJson(url, payload) {
     try {
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(HOOK, new Blob([payload], { type: 'application/json' }));
-      } else {
-        fetch(HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true });
-      }
+      fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: payload,
+        credentials: 'omit',
+        keepalive: true
+      }).catch(function () {});
     } catch (e) {}
+  }
+  function send(obj) {
+    postJson(HOOK, JSON.stringify(obj));
   }
   window.__jwSend = send;
 
@@ -205,11 +213,7 @@ jwOnIdle(function () {
         email_subject_escaped: jsonEscapeFragment(subject),
         email_body_escaped: jsonEscapeFragment(body)
       });
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(VENDOR_ALERT_HOOK, new Blob([payload], { type: 'application/json' }));
-      } else {
-        fetch(VENDOR_ALERT_HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true });
-      }
+      postJson(VENDOR_ALERT_HOOK, payload);
     } catch (e) {}
   }
 

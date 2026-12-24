@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Midland and Penetanguishene living guides
+
+Why: next two evergreen guides from the AEO audit, in Jonathan's own words. Jonathan approved publishing both on December 24, 2026.
+- New pages /blog-is-midland-a-good-place-to-live.html and /blog-is-penetanguishene-a-good-place-to-live.html, same format as the Tiny guide, each with matching FAQPage schema. They use the existing community photos.
+- Added to the blog index, sitemap, llms.txt, redirects, both community pages and the comparison post.
+- Midland vs Penetanguishene: corrected the line that said Penetanguishene has no library or community centre. It has both.
+- Language is described as a fact about each town, never as a reason to live there or not.
+
 ## 2026-12-24: New thumbnail for the Tiny Township living guide
 - Jonathan asked for an estate-style home with a triple car garage, not on the water, made in Artlist, and approved publishing it without a further look.
 - New image `assets/img/blog-is-tiny-township-a-good-place-to-live-card.jpg` replaces the Balm Beach photo in the article body, on the blog index card and in the link preview and schema image. The house is generated, not a real listing.

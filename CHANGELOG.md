@@ -13,6 +13,10 @@ Why: Jonathan asked for the client valuation files to be protected so strangers 
 - When you send a client a page, use the private link from that list, never the plain address. New /eval pages need no extra setup.
 - "Share with a friend" on the page now sends the private link.
 
+## 2026-12-24: New thumbnail for the Tiny Township living guide
+- Jonathan asked for an estate-style home with a triple car garage, not on the water, made in Artlist, and approved publishing it without a further look.
+- New image `assets/img/blog-is-tiny-township-a-good-place-to-live-card.jpg` replaces the Balm Beach photo in the article body, on the blog index card and in the link preview and schema image. The house is generated, not a real listing.
+
 ## 2026-12-24: Tiny Township living guide rebuilt in Jonathan's own words
 
 Why: The AEO audit named "Is Tiny Township a good place to live?" as the first evergreen guide to rebuild. Jonathan gave his own take and approved the draft for publishing on December 24, 2026.

@@ -3,6 +3,66 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook
+
+Why: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook.
+- New post /blog-2027-rate-hike-outlook-north-simcoe with card image assets/img/blog-2027-rate-hike-outlook-north-simcoe-card.jpg.
+- Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
+
+Why: Jonathan asked for the buttons at the bottom to be like the rest.
+- Your Copies now has the same four buttons as 425 Farquhar Street: letter of opinion, sold comparables, both, and share with a friend.
+- Added sold-comparables.pdf (the six sold homes on the page) and letter-and-sold-comparables.pdf. The disclaimers moved under the buttons, in the standard wording.
+
+## 2026-12-23: 11 Mackenzie Court evaluation page: letter of opinion download
+
+Why: Jonathan asked for the letter of opinion on the page, at the lower end of the value.
+- Added letter-of-opinion.pdf ($585,000 to $600,000, as of December 23, 2026) and a download button at the bottom of the page.
+- The range at the top of the page stays at $600,000 to $650,000, at Jonathan's direction.
+
+## 2026-12-23: 11 Mackenzie Court evaluation page: photos for every home
+
+Why: Jonathan asked for all the photos to be on the page.
+- Added ten REALM listing photos each for 491 Shewfelt, 44 Byrnes, 133 Oxley, 9 Mackenzie, 495 Shewfelt, 16 Brule, 126 Robert, 61 Byrnes and 86 Oxley. All 11 homes now have photos.
+
+## 2026-12-23: 11 Mackenzie Court evaluation page: new price range
+
+Why: Jonathan raised the range after reviewing the May 2025 sale of 9 Mackenzie Crt next door.
+- Expected sale price is now $600,000 to $650,000 (was $550,000 to $625,000), in the hero and the page descriptions.
+
+## 2026-12-23: 11 Mackenzie Court evaluation page: homes from Jonathan's REALM list
+
+Why: Jonathan emailed himself a REALM list of comparable homes and asked for the page to be published.
+- Sold is now 4 Charles St, 13 Charles St, 491 Shewfelt Cres (Midland), 44 Byrnes Cres and 133 Oxley Dr, all from that list. They are the closest matches on style, size, age and double garage.
+- Added 9 Mackenzie Crt next door ($675,000, May 30, 2025) as a sixth sold home after Jonathan raised it. It is older than the others.
+- For sale is now 495 Shewfelt Cres (Midland, from the list), 16 Brule St, 126 Robert St W, 61 Byrnes Cres and 86 Oxley Dr, with REALM details as of December 23, 2026.
+- Added the "Prepared for The Estate of" line above the address, at Jonathan's request.
+- Removed 53 Therrien Crt, 24 Marchand Dr, 27 Beausoleil Dr and 71 Edward St. Added photos for 4 Charles St and 13 Charles St from images already on the site.
+
+## 2026-12-23: Private evaluation page for 11 Mackenzie Court, Penetanguishene
+
+Why: Jonathan Wallace asked for a landing page with five sold and five for-sale homes for his appointment.
+- New page at /eval/11-mackenzie-court, same card layout as 425 Farquhar Street. Shows his expected sale price, $550,000 to $625,000, as of December 23, 2026. No client name, letter of opinion or PDFs.
+- Sold: 4 Charles St, 13 Charles St, 53 Therrien Crt, 24 Marchand Dr, 27 Beausoleil Dr, from the December 22 REALM pull. For sale: 126 Robert St W, 71 Edward St, 16 Brule St, 61 Byrnes Cres, 86 Oxley Dr.
+- The unvisited disclosure sits at the bottom; remove it once Jonathan has walked the home.
+- Added the noindex headers and the pretty-URL redirects. Not in the nav, sitemap.xml, or llms.txt.
+
+## 2026-12-23: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers
+
+Why: Daily trending blog: FHSA December 31, 2026 deadline for first-time buyers.
+- New post /blog-fhsa-december-31-deadline-north-simcoe with card image assets/img/blog-fhsa-december-31-deadline-north-simcoe-card.jpg.
+- Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
+## 2026-12-22: Daily trending blog: Canada low-ratio mortgage insurance rules ($1.5M cap and 30-year amortization, Feb 1 2027)
+
+Why: Daily trending blog: Canada low-ratio mortgage insurance rules ($1.5M cap and 30-year amortization, Feb 1 2027).
+- New post /blog-low-ratio-mortgage-rules-2027-north-simcoe with card image assets/img/blog-low-ratio-mortgage-rules-2027-north-simcoe-card.jpg.
+- Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says Mortgages and North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-21: Daily trending blog: underwater mortgages and negative equity in Ontario (Equifax Q3 2026)
 
 Why: Daily trending blog: underwater mortgages and negative equity in Ontario (Equifax Q3 2026).

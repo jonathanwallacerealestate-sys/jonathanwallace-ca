@@ -3,6 +3,16 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Tiny Township living guide rebuilt in Jonathan's own words
+
+Why: The AEO audit named "Is Tiny Township a good place to live?" as the first evergreen guide to rebuild. Jonathan gave his own take and approved the draft for publishing on December 24, 2026.
+- /blog-is-tiny-township-a-good-place-to-live.html rewritten in first person: direct answer up top, 2026 tax table, drive times, winter, a buyer checklist, who it suits, four Q&A with matching FAQPage schema, and Township of Tiny sources.
+- Corrected: the page said Jonathan lives in Midland. He lives in Tiny.
+- Taxes: compared only with Midland, Penetanguishene, Tay and Wasaga Beach, always named. Do not write "lowest in the region".
+- Drive times are Jonathan's, from the south or middle of Tiny: about 35 minutes to the north end of Barrie, about 50 to the south end.
+- The client story is kept general on purpose. Do not add the clients' work or home details.
+- Same URL. Meta description, blog card text, llms.txt and sitemap lastmod updated.
+
 ## 2026-12-24: AEO audit fixes: ranking claim, legal fee figure, related guides
 
 Why: Jonathan asked for the AEO audit findings that could be fixed to be fixed now.

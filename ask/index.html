@@ -138,6 +138,36 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.crossOrigin='an
             "position": 16,
             "url": "https://jonathanwallace.ca/ask/what-to-do-with-a-lowball-offer",
             "name": "What should I do with a lowball offer on my home?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "url": "https://jonathanwallace.ca/ask/selling-waterfront-cottage-tiny-township",
+            "name": "How do I sell a waterfront cottage in Tiny Township?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "url": "https://jonathanwallace.ca/ask/how-long-homes-take-to-sell-penetanguishene",
+            "name": "How long do homes take to sell in Penetanguishene?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "url": "https://jonathanwallace.ca/ask/midland-vs-penetanguishene-real-estate",
+            "name": "Should I buy in Midland or Penetanguishene?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "url": "https://jonathanwallace.ca/ask/downsizing-north-simcoe-tay-township",
+            "name": "Where can I downsize in North Simcoe and Tay Township?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "url": "https://jonathanwallace.ca/ask/buying-selling-springwater-orillia",
+            "name": "Can I buy or sell a home in Springwater or Orillia with Jonathan Wallace?"
           }
         ]
       }
@@ -183,7 +213,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <p class="eyebrow">Straight Answers</p>
     <h1>The questions people are asking me right now.</h1>
-    <p>Short videos, no script, my honest read. Each one answers a real question from a buyer or seller on Georgian Bay. If yours is not here, <a href="/contact.html">ask me directly</a>.</p>
+    <p>Short videos, no script, my honest read, plus written answers to the town questions buyers and sellers ask. If yours is not here, <a href="/contact.html">ask me directly</a>.</p>
   </div>
 </section>
 
@@ -272,6 +302,36 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="ask-card__q">What do I do with a lowball offer?</h2>
 </a>
     </div>
+    <div class="ask-written">
+      <h2>Written answers</h2>
+      <div class="ask-grid" id="askWritten">
+<a class="ask-card ask-card--text" href="/ask/selling-waterfront-cottage-tiny-township" data-cat="Selling" data-ga4="ask_card_selling-waterfront-cottage-tiny-township">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">Selling</span>
+  <h2 class="ask-card__q">Selling a Tiny Township waterfront cottage</h2>
+</a>
+<a class="ask-card ask-card--text" href="/ask/how-long-homes-take-to-sell-penetanguishene" data-cat="Market" data-ga4="ask_card_how-long-homes-take-to-sell-penetanguishene">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">Market</span>
+  <h2 class="ask-card__q">How long homes take to sell in Penetang</h2>
+</a>
+<a class="ask-card ask-card--text" href="/ask/midland-vs-penetanguishene-real-estate" data-cat="Living here" data-ga4="ask_card_midland-vs-penetanguishene-real-estate">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">Living here</span>
+  <h2 class="ask-card__q">Midland or Penetanguishene?</h2>
+</a>
+<a class="ask-card ask-card--text" href="/ask/downsizing-north-simcoe-tay-township" data-cat="Selling" data-ga4="ask_card_downsizing-north-simcoe-tay-township">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">Selling</span>
+  <h2 class="ask-card__q">Downsizing in Tay and North Simcoe</h2>
+</a>
+<a class="ask-card ask-card--text" href="/ask/buying-selling-springwater-orillia" data-cat="Buying" data-ga4="ask_card_buying-selling-springwater-orillia">
+  <span class="ask-card__frame"><span class="ask-card__label">Written answer</span></span>
+  <span class="ask-card__cat">Buying</span>
+  <h2 class="ask-card__q">Buying or selling in Springwater or Orillia</h2>
+</a>
+      </div>
+    </div>
   </div>
 </main>
 
@@ -292,7 +352,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 <script src="/assets/js/main.js"></script>
 <script>
-(function(){var chips=document.querySelectorAll('.ask-chip'),cards=document.querySelectorAll('#askGrid .ask-card');
+(function(){var chips=document.querySelectorAll('.ask-chip'),cards=document.querySelectorAll('#askGrid .ask-card, #askWritten .ask-card');
 chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-filter');
 chips.forEach(function(x){x.classList.toggle('is-on',x===c);});
 cards.forEach(function(k){k.hidden=!(f==='all'||k.getAttribute('data-cat')===f);});});});})();

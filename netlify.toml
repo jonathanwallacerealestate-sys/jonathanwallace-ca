@@ -3265,3 +3265,92 @@
   to = "/which-real-estate-agent-should-you-interview-to-sell-a-waterfront-cottage-on-georgian-bay.html"
   status = 200
 
+# 2026-12-24: micro-neighbourhood and condo guides (AEO phase 2)
+
+[[redirects]]
+  from = "/tiny-township-real-estate/balm-beach"
+  to = "/communities/balm-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/balm-beach.html"
+  to = "/tiny-township-real-estate/balm-beach"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/midland-real-estate/midland-point"
+  to = "/communities/midland-point.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/midland-point.html"
+  to = "/midland-real-estate/midland-point"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/midland-real-estate/bayport"
+  to = "/communities/bayport.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/bayport.html"
+  to = "/midland-real-estate/bayport"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tiny-township-real-estate/lafontaine"
+  to = "/communities/lafontaine.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/lafontaine.html"
+  to = "/tiny-township-real-estate/lafontaine"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tiny-township-real-estate/wahnekewening-beach"
+  to = "/communities/wahnekewening-beach.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/wahnekewening-beach.html"
+  to = "/tiny-township-real-estate/wahnekewening-beach"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tay-township-real-estate/victoria-harbour"
+  to = "/communities/victoria-harbour.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/victoria-harbour.html"
+  to = "/tay-township-real-estate/victoria-harbour"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tay-township-real-estate/port-mcnicoll"
+  to = "/communities/port-mcnicoll.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/port-mcnicoll.html"
+  to = "/tay-township-real-estate/port-mcnicoll"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/condo-communities-midland-penetanguishene"
+  to = "/communities/condo-communities-midland-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/communities/condo-communities-midland-penetanguishene.html"
+  to = "/condo-communities-midland-penetanguishene"
+  status = 301
+  force = true

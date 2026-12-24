@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "source": "REALTOR.ca Faris Team organization listings",
   "attribution": "Listed by Faris Team Real Estate Brokerage",
   "batch": 3,
-  "note": "Full Faris Team set on /listings/ (46 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
+  "note": "Full Faris Team set on /listings/ (47 after skipping Jonathan's own). Each entry has town (REALTOR.ca town) and neighbourhood (REALTOR.ca community, empty when none); /listings/ groups on them.",
   "listings": [
+    {
+      "address": "45 Sheppard Street",
+      "town": "Severn (Coldwater)",
+      "neighbourhood": "Coldwater",
+      "price": 899900,
+      "beds": "3 + 2",
+      "baths": "3",
+      "type": "House",
+      "mls": "S14272140",
+      "url": "https://www.realtor.ca/real-estate/30610431/45-sheppard-street-severn-coldwater",
+      "imageUrl": "https://cdn.realtor.ca/listings/TS639336129554430000/reb82/highres/0/s14272140_1.jpg"
+    },
     {
       "address": "1780 Methodist Point Road",
       "town": "Tiny",

@@ -2141,6 +2141,67 @@
   force = true
 
 [[redirects]]
+  from = "/local-pros/index.html"
+  to = "/local-pros/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-pros/real-estate-lawyers-midland-penetanguishene"
+  to = "/local-pros/real-estate-lawyers-midland-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-pros/real-estate-lawyers-midland-penetanguishene.html"
+  to = "/local-pros/real-estate-lawyers-midland-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-pros/septic-well-inspectors-tiny-tay"
+  to = "/local-pros/septic-well-inspectors-tiny-tay.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-pros/septic-well-inspectors-tiny-tay.html"
+  to = "/local-pros/septic-well-inspectors-tiny-tay"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-pros/home-inspectors-midland-penetanguishene-north-simcoe"
+  to = "/local-pros/home-inspectors-midland-penetanguishene-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-pros/home-inspectors-midland-penetanguishene-north-simcoe.html"
+  to = "/local-pros/home-inspectors-midland-penetanguishene-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-pros/home-stagers-midland-penetanguishene"
+  to = "/local-pros/home-stagers-midland-penetanguishene.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-pros/home-stagers-midland-penetanguishene.html"
+  to = "/local-pros/home-stagers-midland-penetanguishene"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-pros/contractors-dock-builders-georgian-bay"
+  to = "/local-pros/contractors-dock-builders-georgian-bay.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-pros/contractors-dock-builders-georgian-bay.html"
+  to = "/local-pros/contractors-dock-builders-georgian-bay"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/ask/index.html"
   to = "/ask/"
   status = 301

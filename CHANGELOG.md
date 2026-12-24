@@ -3,6 +3,14 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: New Georgian Bay Homeowner Resource Hub at /local-pros/ (AEO phase 3, review PR)
+
+Why: Phase 3 of Jonathan's long-tail AI-search upgrade. Local guides for homeowners who search before they list, ready for warm introductions to trusted local pros.
+- New hub /local-pros/ and five guides: real estate lawyers (Midland and Penetanguishene), septic and well inspectors (Tiny and Tay), home inspectors, home stagers, and contractors and dock builders. Each has a short answer, local facts, what to ask, FAQPage schema, and the home-evaluation CTAs.
+- Partner slots are placeholders ("Trusted local partner: coming soon", two per guide). No business is named, ranked or endorsed. Every page carries the due-diligence disclosure.
+- Built by scripts/build_local_pros.py from the existing /ask/ header, footer and styles. Facts come only from pages already on the site (septic, dock permit, cost to sell, offer conditions, November 2026 board figures).
+- Registered in sitemap.xml, llms.txt and netlify.toml pretty-URL rules. Linked from /vendors. Not added to the /ask/ video index (these are not videos) or to the footer.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
 
 Why: Jonathan asked for the buttons at the bottom to be like the rest.

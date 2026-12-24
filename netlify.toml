@@ -2268,6 +2268,17 @@
   force = true
 
 [[redirects]]
+  from = "/blog-2027-rate-hike-outlook-north-simcoe"
+  to = "/blog-2027-rate-hike-outlook-north-simcoe.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-2027-rate-hike-outlook-north-simcoe.html"
+  to = "/blog-2027-rate-hike-outlook-north-simcoe"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-bank-of-canada-rate-decision-december-2026"
   to = "/blog-bank-of-canada-rate-decision-december-2026.html"
   status = 200

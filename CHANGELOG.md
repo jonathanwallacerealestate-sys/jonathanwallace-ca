@@ -3,6 +3,13 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook
+
+Why: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook.
+- New post /blog-2027-rate-hike-outlook-north-simcoe with card image assets/img/blog-2027-rate-hike-outlook-north-simcoe-card.jpg.
+- Card image copied verbatim from the supplied 1920 x 1080 JPEG. Kicker says North Simcoe, not Georgian Bay.
+- Added to blog.html (card and ItemList rebuilt from the visible order), sitemap.xml and llms.txt. Homepage slot synced by scripts/sync_home_slots.py.
+
 ## 2026-12-23: 11 Mackenzie Court evaluation page: bottom buttons match the other evaluation pages
 
 Why: Jonathan asked for the buttons at the bottom to be like the rest.

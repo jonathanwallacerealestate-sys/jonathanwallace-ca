@@ -3,6 +3,12 @@
 What changed on the site, when, and why. Newest first. Times are America/Toronto.
 Any assistant (Claude, Cursor agents, Grok Bot teammates) should read this before editing the site, and add an entry after every change.
 
+## 2026-12-24: Faris Team listings add relisted 45 Sheppard Street
+
+Why: daily Faris Team listings sync with REALTOR.ca. Confirmed 2026-12-24.
+- Added 45 Sheppard Street, Severn (Coldwater), MLS S14272140 (REALTOR.ca ID 30610431), $899,900, 3 + 2 beds, 3 baths, House. Listing agents on REALTOR.ca are Mark Faris and Sabrina Staunton, not Jonathan Wallace. This is a relist of the earlier MLS S14149548 (REALTOR.ca ID 30479865, $949,900), which was removed when that listing left REALTOR.ca.
+- Faris Team cards on /listings/ go from 46 to 47. The file updated date is 2026-12-24, and the file note count is 47. No price changes and no removals. Both 301 Concession 4 Road E entries (S14175336 and S14170994) stay. listings/index.html rebuilt from the data file. Jonathan Wallace's own listings are unchanged.
+
 ## 2026-12-24: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook
 
 Why: Daily trending blog: 2027 Bank of Canada rate hikes and housing market outlook.
